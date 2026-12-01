@@ -1,0 +1,88 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Coverage/medicaid-coverage-example-1> a fhir:Coverage ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "medicaid-coverage-example-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.org/fhir/us/core/StructureDefinition/us-core-coverage|6.1.0" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.org/fhir/us/core/StructureDefinition/us-core-coverage|6.1.0>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Coverage medicaid-coverage-example-1</b></p><a name=\"medicaid-coverage-example-1\"> </a><a name=\"hcmedicaid-coverage-example-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/us/core/STU6.1/StructureDefinition-us-core-coverage.html\">US Core Coverage Profile</a> version: 6.1.0</p></div><p><b>identifier</b>: Member Number/88800933501</p><p><b>status</b>: Active</p><p><b>type</b>: <span title=\"Codes:{https://nahdo.org/sopt 2}\">Medicaid</span></p><p><b>subscriberId</b>: 888009335</p><p><b>beneficiary</b>: <a href=\"ig-technical_artifacts-artifacts-example-bh-patient-example.html\">James Wolff  Male, DoB: 1961-07-16 ( Medical Record Number: 1032702 (use: usual))</a></p><p><b>relationship</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/subscriber-relationship self}\">Self</span></p><p><b>period</b>: 2024-01-01 --&gt; (ongoing)</p><p><b>payor</b>: <a href=\"ig-technical_artifacts-artifacts-example-fl-medicaid-example-1.html\">MyACCESS - Florida Medicaid</a></p><h3>Classes</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Type</b></td><td><b>Value</b></td></tr><tr><td style=\"display: none\">*</td><td><span title=\"Codes:{http://terminology.hl7.org/CodeSystem/coverage-class group}\">Group</span></td><td>Union Group Plan</td></tr></table></div>"
+  ] ;
+  fhir:Coverage.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "MB" ] ;
+         fhir:Coding.display [ fhir:value "Member Number" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "http://example.org/fhir/memberidentifier" ] ;
+     fhir:Identifier.value [ fhir:value "88800933501" ]
+  ] ;
+  fhir:Coverage.status [ fhir:value "active"] ;
+  fhir:Coverage.type [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "https://nahdo.org/sopt" ] ;
+       fhir:Coding.code [ fhir:value "2" ] ;
+       fhir:Coding.display [ fhir:value "Medicaid" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Medicaid" ]
+  ] ;
+  fhir:Coverage.subscriberId [ fhir:value "888009335"] ;
+  fhir:Coverage.beneficiary [
+     fhir:link <http://fhir.org/guides/onc/bhp/Patient/bh-patient-example> ;
+     fhir:Reference.reference [ fhir:value "Patient/bh-patient-example" ]
+  ] ;
+  fhir:Coverage.relationship [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/subscriber-relationship" ] ;
+       fhir:Coding.code [ fhir:value "self" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Self" ]
+  ] ;
+  fhir:Coverage.period [
+     fhir:Period.start [ fhir:value "2024-01-01"^^xsd:date ]
+  ] ;
+  fhir:Coverage.payor [
+     fhir:index -1 ;
+     fhir:link <http://fhir.org/guides/onc/bhp/Organization/fl-medicaid-example-1> ;
+     fhir:Reference.reference [ fhir:value "Organization/fl-medicaid-example-1" ] ;
+     fhir:Reference.display [ fhir:value "MyACCESS - Florida Medicaid" ]
+  ] ;
+  fhir:Coverage.class [
+     fhir:index -1 ;
+     fhir:Coverage.class.type [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/coverage-class" ] ;
+         fhir:Coding.code [ fhir:value "group" ] ;
+         fhir:Coding.display [ fhir:value "Group" ]
+       ] ;
+       fhir:CodeableConcept.text [ fhir:value "Group" ]
+     ] ;
+     fhir:Coverage.class.value [ fhir:value "Union Group Plan" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Coverage/medicaid-coverage-example-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>package:fhir.onc.bhp@0.2.0 | example-food-insecurity-example-1 - FHIR R4</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <!-- FAVICONS -->
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-144.png" sizes="144x144"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-114.png" sizes="114x114"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-72.png" sizes="72x72"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="static/styles/custom-simplifier-hl7-fhir/images/favicon.png"/>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+    <link href="static/styles/dependencies/bootstrap@3.4.1/bootstrap-fhir.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/jqueryui@1.11.1/jquery-ui.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/prism@1.21.0/prism.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/rendering/rendering.min.css" rel="stylesheet"/>
+
+    <script src="static/styles/dependencies/jquery@3.7.0/jquery.min.js"></script>
+    <script src="static/styles/dependencies/bootstrap@3.4.1/bootstrap.min.js"></script>
+    <script src="static/styles/dependencies/rendering/stu3TreeTable.min.js"></script>
+    <script src="static/styles/dependencies/rendering/baseTreetable.min.js"></script>
+     
+    <!-- HL7 BASE TEMPLATE THEME + FIXES FOR COLLISION WITH SIMPLIFIER STYLE -->
+    <link href="static/styles/custom-simplifier-hl7-fhir/style.css?v=1dd5a428a8fb880" rel="stylesheet"/>
+
+</head>
+
+<body onload="document.body.style.opacity='1'">
+
+    <!-- HEADER -->
+    <div id="segment-header" class="segment">
+        <div class="container">
+
+            <div id="hl7-nav">
+                <a id="hl7-logo" no-external="true" href="http://hl7.org">
+                    <img height="50" alt="Visit the HL7 website" src="static/styles/custom-simplifier-hl7-fhir/images/ONC_Primary-Vertical_Full_Color@4x.png"/>
+                </a>
+            </div>
+
+            <div id="family-nav">
+                <a id="family-logo" no-external="true" href="http://hl7.org/fhir"><img height="50" alt="Visit the FHIR website" src="static/styles/custom-simplifier-hl7-fhir/images/fhir-logo-www.png"/> </a>
+            </div>
+
+            <div id="ig-status">
+                <p>
+                    <span style="font-size:12pt;font-weight:bold">US Behavioral Health Profiles Implementation Guide</span>
+                    <br/>
+                    <span style="display:inline-block;">
+                        0.2.0
+                        <!-- <img alt="TODO:jurisdiction-name" flag" src="static/styles/custom-simplifier-hl7-fhir/images/nl.svg" height="16" title="TODO:jurisdiction-name"/> -->
+                    </span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-navbar" class="segment">
+        <div id="stripe"> </div>
+        <div class="container">
+            <div class="header" role="banner" aria-label="Header">
+                
+
+<nav class="navbar navbar-default" role="navigation">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+
+        </div>
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav">
+
+
+                    <li>
+                        <a href="ig.html">
+                            Table of Contents
+                        </a>
+                    </li>
+
+                        <li>
+                            <a href="ig-home.html">
+                                IG Home
+                            </a>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Background <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-background-uscdi_bh_elements.html">
+                                            USCDI+ BH Elements
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                User Story <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-user_story-summary_story.html">
+                                            Summary Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-full_story.html">
+                                            Full Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-quick_facts.html">
+                                            Quick Facts
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Technical Artifacts <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_examples.html">
+                                            +BH to FHIR Examples
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_profiles.html">
+                                            +BH to FHIR Profiles
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-artifacts.html">
+                                            Artifact Index
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="ig-downloads.html">
+                                Downloads
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-change_log.html">
+                                Change Log
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-license.html">
+                                License
+                            </a>
+                        </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-breadcrumb" class="segment">
+        <div class="container">
+            <ul class="breadcrumb">
+                
+
+<ol class="breadcrumb">
+
+            <li><a href="ig.html">Table of Contents</a></li>
+            <li><span>Technical Artifacts</span></li>
+            <li><a href="ig-technical_artifacts-artifacts.html">Artifact Index</a></li>
+
+    <li class="active">example-food-insecurity-example-1</li>
+
+</ol>
+
+
+            </ul>
+        </div>
+    </div>
+
+    <a name="top"> </a>
+
+    <!-- MAIN CONTENT -->
+
+    <div id="segment-content" class="segment">
+        <div class="container">
+            <div class="row">
+                <div class="inner-wrapper">
+                    <div class="col-12">
+                        <!--ReleaseHeader--><p id="publish-box">This page is part of the US Behavioral Health Profiles (v0.2.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version in its permanent home (it will always be available at this URL).  For a full list of available versions, see the <a data-no-external="true" href="http://fhir.org/guides/onc/bhp/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+                        
+
+<h2 id="example-goal-food-insecurity-example">Example Goal: food-insecurity-example</h2>
+<p></p><div class="cool-tabs">
+  <ul class="nav nav-tabs" role="tablist">
+    <li role="presentation" class="active">
+    <a href="#93e895ea-acc4-4297-b4fe-55e504672781" aria-controls="93e895ea-acc4-4297-b4fe-55e504672781" role="tab" data-toggle="tab">JSON view</a>
+</li><li role="presentation" class="">
+    <a href="#33e33610-bcfa-40be-8ef4-26e97db62189" aria-controls="33e33610-bcfa-40be-8ef4-26e97db62189" role="tab" data-toggle="tab">XML view</a>
+</li><li role="presentation" class="">
+    <a href="#07334d46-cd2f-444b-bb25-549f1b1ce7ca" aria-controls="07334d46-cd2f-444b-bb25-549f1b1ce7ca" role="tab" data-toggle="tab">Tree view</a>
+</li><li role="presentation" class="">
+    <a href="#08a5e614-3367-4d1a-9e50-f4d870f4656d" aria-controls="08a5e614-3367-4d1a-9e50-f4d870f4656d" role="tab" data-toggle="tab">Table view</a>
+</li>
+  </ul>
+  <div class="tab-content">
+    <div role="tabpanel" class="tab-pane active" id="93e895ea-acc4-4297-b4fe-55e504672781">
+    <div class="resource-validation-xml"><div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.resourceType" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">resourceType</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Goal</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.id" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">id</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">food-insecurity-example-1</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.meta" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">meta</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.meta.profile" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">profile</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="string">"</span><span class="string">http://hl7.org/fhir/us/sdoh-clinicalcare/StructureDefinition/SDOHCC-Goal</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.lifecycleStatus" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">lifecycleStatus</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">active</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.achievementStatus" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">achievementStatus</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.achievementStatus.coding" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.achievementStatus.coding.system" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://terminology.hl7.org/CodeSystem/goal-achievement</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.achievementStatus.coding.code" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">improving</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.achievementStatus.coding.display" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Improving</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.category" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">category</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.category.coding" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.category.coding.system" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://hl7.org/fhir/us/sdoh-clinicalcare/CodeSystem/SDOHCC-CodeSystemTemporaryCodes</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.category.coding.code" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">food-insecurity</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.category.coding.display" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Food Insecurity</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.description" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">description</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.description.coding" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.description.coding.system" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://snomed.info/sct</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.description.coding.code" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">1078229009</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.description.coding.display" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Food security</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.subject" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">subject</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.subject.reference" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">reference</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Patient/bh-patient-example</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.subject.display" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">James Wolff</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">target</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.measure" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">measure</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.measure.coding" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.measure.coding.system" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://loinc.org</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.measure.coding.code" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">88124-3</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.measure.coding.display" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Food insecurity risk [HVS]</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.detailCodeableConcept" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">detailCodeableConcept</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.detailCodeableConcept.coding" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.detailCodeableConcept.coding.system" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://loinc.org</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.detailCodeableConcept.coding.code" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">LA19983-8</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.detailCodeableConcept.coding.display" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">No risk</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.dueDate" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">dueDate</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">2025-12-10</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.statusDate" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">statusDate</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">2024-02-01</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+</div><div role="tabpanel" class="tab-pane " id="33e33610-bcfa-40be-8ef4-26e97db62189">
+    <div class="resource-validation-xml"><div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">Goal</a></span> <span class="attr">xmlns</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://hl7.org/fhir</span><span class="symbol">"</span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.id" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">id</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">food-insecurity-example-1</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.meta" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">meta</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.meta.profile" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">profile</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://hl7.org/fhir/us/sdoh-clinicalcare/StructureDefinition/SDOHCC-Goal</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">meta</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.lifecycleStatus" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">lifecycleStatus</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">active</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.achievementStatus" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">achievementStatus</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.achievementStatus.coding" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.achievementStatus.coding.system" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://terminology.hl7.org/CodeSystem/goal-achievement</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.achievementStatus.coding.code" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">improving</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.achievementStatus.coding.display" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Improving</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">achievementStatus</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.category" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">category</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.category.coding" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.category.coding.system" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://hl7.org/fhir/us/sdoh-clinicalcare/CodeSystem/SDOHCC-CodeSystemTemporaryCodes</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.category.coding.code" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">food-insecurity</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.category.coding.display" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Food Insecurity</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">category</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.description" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">description</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.description.coding" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.description.coding.system" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://snomed.info/sct</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.description.coding.code" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">1078229009</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.description.coding.display" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Food security</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">description</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.subject" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">subject</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.subject.reference" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">reference</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Patient/bh-patient-example</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.subject.display" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">James Wolff</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">subject</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">target</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.measure" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">measure</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.measure.coding" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.measure.coding.system" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://loinc.org</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.measure.coding.code" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">88124-3</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.measure.coding.display" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Food insecurity risk [HVS]</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">measure</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.detail" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">detailCodeableConcept</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.detail.coding" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.detail.coding.system" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://loinc.org</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.detail.coding.code" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">LA19983-8</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.detail.coding.display" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">No risk</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">detailCodeableConcept</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.target.due" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">dueDate</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">2025-12-10</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">target</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.sdoh-clinicalcare@2.3.0&amp;filepath=package/StructureDefinition-SDOHCC-Goal.json&amp;tab=details#Goal.statusDate" title="SDOHCC Goal&#10;hl7.fhir.us.sdoh-clinicalcare 2.3.0&#10;StructureDefinition-SDOHCC-Goal.json" target="_blank">statusDate</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">2024-02-01</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">Goal</span><span class="brace">&gt;</span></div>
+</div>
+</div><div role="tabpanel" class="tab-pane " id="07334d46-cd2f-444b-bb25-549f1b1ce7ca">
+    <div class="stu3-treetable" id="90daef5b4d89485785a8215b8013dbd5" data-level="-1"><div class="treetable-wrapper"><div class="treetable-left-panel"><table class="treetable instance-tree"><tbody><tr data-id="05badcaac5bd4de1b10b5ab57b97f825"><td class="instance"><span class="baseIcon primitive"></span><b>Goal</b></td></tr><tr class="collapsed" data-id="d8357b66437b4740895357293486e5cc" data-parentid="05badcaac5bd4de1b10b5ab57b97f825"><td class="instance"><span class="baseIcon primitive"></span><b>id : </b><span>food-insecurity-example-1</span></td></tr><tr class="collapsed" data-id="4f18ef34ed31406cb911948f09f28de1" data-parentid="05badcaac5bd4de1b10b5ab57b97f825"><td class="instance"><span class="baseIcon primitive"></span><b>meta</b></td></tr><tr class="collapsed" data-id="142611b6720c429fb719e06d70f4e789" data-parentid="4f18ef34ed31406cb911948f09f28de1"><td class="instance"><span class="baseIcon primitive"></span><b>profile : </b><span>http://hl7.org/fhir/us/sdoh-clinicalcare/StructureDefinition/SDOHCC-Goal</span></td></tr><tr class="collapsed" data-id="733ad1f15709448cb24752543b6fc0c6" data-parentid="05badcaac5bd4de1b10b5ab57b97f825"><td class="instance"><span class="baseIcon primitive"></span><b>lifecycleStatus : </b><span>active</span></td></tr><tr class="collapsed" data-id="c9210f23ca5f4288ae200cf59306addb" data-parentid="05badcaac5bd4de1b10b5ab57b97f825"><td class="instance"><span class="baseIcon primitive"></span><b>achievementStatus</b></td></tr><tr class="collapsed" data-id="dd644371c78d43a3b633eef071c67f73" data-parentid="c9210f23ca5f4288ae200cf59306addb"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="50e5e6008d184c058284c8ad74be1458" data-parentid="dd644371c78d43a3b633eef071c67f73"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://terminology.hl7.org/CodeSystem/goal-achievement</span></td></tr><tr class="collapsed" data-id="daed8d93c0154a25b3c97228b9d0457d" data-parentid="dd644371c78d43a3b633eef071c67f73"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>improving</span></td></tr><tr class="collapsed" data-id="b600376a88eb4161b86b89331e55e57e" data-parentid="dd644371c78d43a3b633eef071c67f73"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Improving</span></td></tr><tr class="collapsed" data-id="42a3b90e7af34ca894e15af917c66129" data-parentid="05badcaac5bd4de1b10b5ab57b97f825"><td class="instance"><span class="baseIcon primitive"></span><b>category</b></td></tr><tr class="collapsed" data-id="0f614f0e2c5f4eefa46095798d180c44" data-parentid="42a3b90e7af34ca894e15af917c66129"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="fb2caabf42f14a99b42732ece642455f" data-parentid="0f614f0e2c5f4eefa46095798d180c44"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://hl7.org/fhir/us/sdoh-clinicalcare/CodeSystem/SDOHCC-CodeSystemTemporaryCodes</span></td></tr><tr class="collapsed" data-id="f0b38dd35fcc40ab9582668299171dd8" data-parentid="0f614f0e2c5f4eefa46095798d180c44"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>food-insecurity</span></td></tr><tr class="collapsed" data-id="d8872a9531374a7f950a60ffa406d8bd" data-parentid="0f614f0e2c5f4eefa46095798d180c44"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Food Insecurity</span></td></tr><tr class="collapsed" data-id="3520d56537e94b44a6df476af060ee29" data-parentid="05badcaac5bd4de1b10b5ab57b97f825"><td class="instance"><span class="baseIcon primitive"></span><b>description</b></td></tr><tr class="collapsed" data-id="c6d61b6c13174ad583a2b06f66845a7c" data-parentid="3520d56537e94b44a6df476af060ee29"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="e8c5db5e90154735b9070effdbff5ce1" data-parentid="c6d61b6c13174ad583a2b06f66845a7c"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://snomed.info/sct</span></td></tr><tr class="collapsed" data-id="6d7427759eb2432cbd01ef76d20a2e07" data-parentid="c6d61b6c13174ad583a2b06f66845a7c"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>1078229009</span></td></tr><tr class="collapsed" data-id="d0131077e0a14c48b74be22c723d596d" data-parentid="c6d61b6c13174ad583a2b06f66845a7c"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Food security</span></td></tr><tr class="collapsed" data-id="06ca06e8da5e4f50bbfe47919293bf1e" data-parentid="05badcaac5bd4de1b10b5ab57b97f825"><td class="instance"><span class="baseIcon primitive"></span><b>subject</b></td></tr><tr class="collapsed" data-id="727a896baffe450abff5e7acaac60b4b" data-parentid="06ca06e8da5e4f50bbfe47919293bf1e"><td class="instance"><span class="baseIcon primitive"></span><b>reference : </b><span>Patient/bh-patient-example</span></td></tr><tr class="collapsed" data-id="1b00e23cd609452286046bca13f59a79" data-parentid="06ca06e8da5e4f50bbfe47919293bf1e"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>James Wolff</span></td></tr><tr class="collapsed" data-id="37b8aeb5605844d39359d46c751ce7a1" data-parentid="05badcaac5bd4de1b10b5ab57b97f825"><td class="instance"><span class="baseIcon primitive"></span><b>target</b></td></tr><tr class="collapsed" data-id="730ee0de02574e19ab401b3d610aa28b" data-parentid="37b8aeb5605844d39359d46c751ce7a1"><td class="instance"><span class="baseIcon primitive"></span><b>measure</b></td></tr><tr class="collapsed" data-id="4e94f686b4d74833bb6a0295fc7c5bed" data-parentid="730ee0de02574e19ab401b3d610aa28b"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="1edf2e7e03054c568f6c1b0ecfaed47a" data-parentid="4e94f686b4d74833bb6a0295fc7c5bed"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://loinc.org</span></td></tr><tr class="collapsed" data-id="2f5ccc6282f943d2845b8537a4897ba7" data-parentid="4e94f686b4d74833bb6a0295fc7c5bed"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>88124-3</span></td></tr><tr class="collapsed" data-id="e0fe45dc31f44b6c8a56e66b2e8ed6c0" data-parentid="4e94f686b4d74833bb6a0295fc7c5bed"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Food insecurity risk [HVS]</span></td></tr><tr class="collapsed" data-id="e57b198d75d74b80acc26978e9d600af" data-parentid="37b8aeb5605844d39359d46c751ce7a1"><td class="instance"><span class="baseIcon primitive"></span><b>detail</b></td></tr><tr class="collapsed" data-id="992be4568f7e4913aaf7613d7004c9f0" data-parentid="e57b198d75d74b80acc26978e9d600af"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="650be995d46640b0b0eab0eb90c40241" data-parentid="992be4568f7e4913aaf7613d7004c9f0"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://loinc.org</span></td></tr><tr class="collapsed" data-id="aa2c6847a403446b9a30097e4bc11eb9" data-parentid="992be4568f7e4913aaf7613d7004c9f0"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>LA19983-8</span></td></tr><tr class="collapsed" data-id="2e091da3eb9145df9f0e56a3aa092382" data-parentid="992be4568f7e4913aaf7613d7004c9f0"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>No risk</span></td></tr><tr class="collapsed" data-id="7633371af6604d528ae547163f6efc7c" data-parentid="37b8aeb5605844d39359d46c751ce7a1"><td class="instance"><span class="baseIcon primitive"></span><b>due : </b><span>2025-12-10</span></td></tr><tr class="collapsed" data-id="13a6dddecf9d48388b7d6ff6a2bdf1ff" data-parentid="05badcaac5bd4de1b10b5ab57b97f825"><td class="instance"><span class="baseIcon primitive"></span><b>statusDate : </b><span>2024-02-01</span></td></tr></tbody></table></div></div></div><script type="text/javascript">
+(function() {
+var isTreetableVisible = document.querySelector(".treetable") != null;
+if (isTreetableVisible) {
+var resourceTreeTable90daef5b4d89485785a8215b8013dbd5 = new InstanceTree();
+resourceTreeTable90daef5b4d89485785a8215b8013dbd5.init("90daef5b4d89485785a8215b8013dbd5");
+}
+})();
+</script>
+</div><div role="tabpanel" class="tab-pane " id="08a5e614-3367-4d1a-9e50-f4d870f4656d">
+    <div class="path"><table><tbody><tr><td>Goal.<span class="field">id[0]</span></td><td>food-insecurity-example-1</td></tr><tr><td>Goal.meta[0].<span class="field">profile[0]</span></td><td>http://hl7.org/fhir/us/sdoh-clinicalcare/StructureDefinition/SDOHCC-Goal</td></tr><tr><td>Goal.<span class="field">lifecycleStatus[0]</span></td><td>active</td></tr><tr><td>Goal.achievementStatus[0].coding[0].<span class="field">system[0]</span></td><td>http://terminology.hl7.org/CodeSystem/goal-achievement</td></tr><tr><td>Goal.achievementStatus[0].coding[0].<span class="field">code[0]</span></td><td>improving</td></tr><tr><td>Goal.achievementStatus[0].coding[0].<span class="field">display[0]</span></td><td>Improving</td></tr><tr><td>Goal.category[0].coding[0].<span class="field">system[0]</span></td><td>http://hl7.org/fhir/us/sdoh-clinicalcare/CodeSystem/SDOHCC-CodeSystemTemporaryCodes</td></tr><tr><td>Goal.category[0].coding[0].<span class="field">code[0]</span></td><td>food-insecurity</td></tr><tr><td>Goal.category[0].coding[0].<span class="field">display[0]</span></td><td>Food Insecurity</td></tr><tr><td>Goal.description[0].coding[0].<span class="field">system[0]</span></td><td>http://snomed.info/sct</td></tr><tr><td>Goal.description[0].coding[0].<span class="field">code[0]</span></td><td>1078229009</td></tr><tr><td>Goal.description[0].coding[0].<span class="field">display[0]</span></td><td>Food security</td></tr><tr><td>Goal.subject[0].<span class="field">reference[0]</span></td><td>Patient/bh-patient-example</td></tr><tr><td>Goal.subject[0].<span class="field">display[0]</span></td><td>James Wolff</td></tr><tr><td>Goal.target[0].measure[0].coding[0].<span class="field">system[0]</span></td><td>http://loinc.org</td></tr><tr><td>Goal.target[0].measure[0].coding[0].<span class="field">code[0]</span></td><td>88124-3</td></tr><tr><td>Goal.target[0].measure[0].coding[0].<span class="field">display[0]</span></td><td>Food insecurity risk [HVS]</td></tr><tr><td>Goal.target[0].detail[0].coding[0].<span class="field">system[0]</span></td><td>http://loinc.org</td></tr><tr><td>Goal.target[0].detail[0].coding[0].<span class="field">code[0]</span></td><td>LA19983-8</td></tr><tr><td>Goal.target[0].detail[0].coding[0].<span class="field">display[0]</span></td><td>No risk</td></tr><tr><td>Goal.target[0].<span class="field">due[0]</span></td><td>2025-12-10</td></tr><tr><td>Goal.<span class="field">statusDate[0]</span></td><td>2024-02-01</td></tr></tbody></table></div>
+</div>
+  </div>
+</div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a name="bottom"> </a>
+
+    <!-- FOOTER -->
+
+    <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+        <div class="container">  <!-- container -->
+        <div class="inner-wrapper">
+            <p>
+            IG © <span>2026</span> <a style="color:var(--footer-hyperlink-text-color)" href=""></a>.  Package package:fhir.onc.bhp@0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="https://hl7.org/fhir/R4">FHIR R4</a>. Generated
+            <span title="&lt;time datetime='2026-10-12T12:11:42.4784895+00:00'&gt;10/12/2026 12:11:42 PM +00:00&lt;/time&gt;">
+                <span>2026-10-12</span>
+            </span>
+            <br/>
+            <span style="color: var(--footer-highlight-text-color)">
+                Links: 
+                <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                <!-- FROM HL7 FHIR BASE TEMPLATE -->
+                <a style="color:var(--footer-hyperlink-text-color)" href="https://fhir.org/guides/onc/bhp/history.html">Version History</a> |
+                <a style="color:var(--footer-hyperlink-text-color)" target="_blank" href="https://github.com/HL7/us-behavioral-health-profiles/issues/new">Propose a change</a>
+            </span>
+            </p>
+        </div>  <!-- /inner-wrapper -->
+        </div>  <!-- /container -->
+    </div>  <!-- /segment-footer -->
+
+    <div id="segment-post-footer" class="segment hidden">
+        <div class="container">
+
+        </div>
+    </div>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+
+    <script src="static/styles/dependencies/prism@1.21.0/prism.min.js"></script>
+    <script src="static/styles/dependencies/anchorjs@4.1.0/anchor.min.js"></script>
+    <script src="static/styles/dependencies/clipboard@2.0.0/clipboard.min.js"></script>
+
+    <script type="text/javascript">
+        anchors.options.visible = 'hover'
+        anchors.add()
+
+        // IP statements' "Show Usage" (scripts/build_ip_statements.py): Simplifier
+        // strips inline onClick from page content, so the handler lives here.
+        $(document).on('click', '[id^="ipp_"]', function () {
+            $('#ipp2_' + this.id.slice(4)).show();
+            $(this).hide();
+        });
+    </script>
+
+    <!-- HL7 BASE TEMPLATE CUSTOM JS + FIXES FOR COLLISIONS WITH SIMPLIFIER STYLE -->
+    <script src="static/styles/dependencies/hl7-custom/custom.js"></script>
+
+
+    <!-- IMAGES REFERENCED FROM CSS -->
+    <style>
+
+        a[href$=".sch"]:after, a[href$=".xlsx"]:after, a[href$=".zip"]:after, a[href$=".tgz"]:after, a[href$=".xml"]:not([no-download^="true"]):after, a[href$=".json"]:not([no-download^="true"]):after, a[href$=".csv"]:after, a[href$=".ttl"]:not([no-download^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/download.png);
+        }
+
+        p a[href^="http://"]:not([no-external^="true"]):after, p a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        li a[href^="http://"]:not([no-external^="true"]):after, li a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        .btn-copy {
+            background-image: url('static/styles/custom-simplifier-hl7-fhir/images/noun_copy to clipboard_1669410.png');
+        }
+
+        .watermark {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/watermark.png);
+        }
+
+        li.nselected {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/strip.png);
+        }
+
+        .dragon::before {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/dragon.png);
+        }
+
+        a.to-top {
+            background: url(static/styles/custom-simplifier-hl7-fhir/images/theme/up.png) no-repeat;
+        }
+
+    </style>
+
+</body>
+</html>

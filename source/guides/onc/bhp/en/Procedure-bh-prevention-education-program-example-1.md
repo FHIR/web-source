@@ -1,0 +1,33 @@
+# Resource bh-prevention-education-program-example-1 (Procedure)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Procedure",
+  "id" : "bh-prevention-education-program-example-1",
+  "meta" : {
+    "profile" : ["http://hl7.org/fhir/us/core/StructureDefinition/us-core-procedure|6.1.0"]
+  },
+  "basedOn" : [{
+    "reference" : "ServiceRequest/sdoh-referral-example-1"
+  }],
+  "status" : "completed",
+  "code" : {
+    "coding" : [{
+      "system" : "https://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets",
+      "code" : "H0025",
+      "display" : "Behavioral health prevention education service (delivery of services with target population to affect knowledge, attitude and/or behavior)"
+    }],
+    "text" : "Behavioral Health Prevention Education"
+  },
+  "subject" : {
+    "reference" : "Patient/bh-patient-example",
+    "display" : "James Wolff"
+  },
+  "performedDateTime" : "2024-03-23"
+}
+
+```

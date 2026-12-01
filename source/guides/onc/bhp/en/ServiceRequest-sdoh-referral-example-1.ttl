@@ -1,0 +1,70 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/ServiceRequest/sdoh-referral-example-1> a fhir:ServiceRequest ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "sdoh-referral-example-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.org/fhir/us/sdoh-clinicalcare/StructureDefinition/SDOHCC-ServiceRequest" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.org/fhir/us/sdoh-clinicalcare/StructureDefinition/SDOHCC-ServiceRequest>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ServiceRequest sdoh-referral-example-1</b></p><a name=\"sdoh-referral-example-1\"> </a><a name=\"hcsdoh-referral-example-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/us/sdoh-clinicalcare/STU2.3/StructureDefinition-SDOHCC-ServiceRequest.html\">SDOHCC ServiceRequest</a></p></div><p><b>status</b>: Completed</p><p><b>intent</b>: Order</p><p><b>category</b>: <span title=\"Codes:{http://snomed.info/sct 410606002}\">Social service procedure</span>, <span title=\"Codes:{http://hl7.org/fhir/us/sdoh-clinicalcare/CodeSystem/SDOHCC-CodeSystemTemporaryCodes social-connection}\">Social Connection</span></p><p><b>code</b>: <span title=\"Codes:{http://snomed.info/sct 461481000124109}\">Referral to peer support (procedure)</span></p><p><b>subject</b>: <a href=\"ig-technical_artifacts-artifacts-example-bh-patient-example.html\">James Wolff</a></p><p><b>reasonReference</b>: <a href=\"ig-technical_artifacts-artifacts-example-depression-condition-example-1.html\">Condition Depression</a></p></div>"
+  ] ;
+  fhir:ServiceRequest.status [ fhir:value "completed"] ;
+  fhir:ServiceRequest.intent [ fhir:value "order"] ;
+  fhir:ServiceRequest.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:410606002 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "410606002" ] ;
+       fhir:Coding.display [ fhir:value "Social service procedure" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://hl7.org/fhir/us/sdoh-clinicalcare/CodeSystem/SDOHCC-CodeSystemTemporaryCodes" ] ;
+       fhir:Coding.code [ fhir:value "social-connection" ] ;
+       fhir:Coding.display [ fhir:value "Social Connection" ]
+     ]
+  ] ;
+  fhir:ServiceRequest.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:461481000124109 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "461481000124109" ] ;
+       fhir:Coding.display [ fhir:value "Referral to peer support (procedure)" ]
+     ]
+  ] ;
+  fhir:ServiceRequest.subject [
+     fhir:link <http://fhir.org/guides/onc/bhp/Patient/bh-patient-example> ;
+     fhir:Reference.reference [ fhir:value "Patient/bh-patient-example" ] ;
+     fhir:Reference.display [ fhir:value "James Wolff" ]
+  ] ;
+  fhir:ServiceRequest.reasonReference [
+     fhir:index -1 ;
+     fhir:link <http://fhir.org/guides/onc/bhp/Condition/depression-condition-example-1> ;
+     fhir:Reference.reference [ fhir:value "Condition/depression-condition-example-1" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/ServiceRequest/sdoh-referral-example-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

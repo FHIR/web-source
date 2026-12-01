@@ -1,0 +1,103 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix loinc: <http://loinc.org/rdf#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Observation/average-blood-pressure-example-1> a fhir:Observation ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "average-blood-pressure-example-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.org/fhir/us/core/StructureDefinition/us-core-average-blood-pressure|7.0.0" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.org/fhir/us/core/StructureDefinition/us-core-average-blood-pressure|7.0.0>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation average-blood-pressure-example-1</b></p><a name=\"average-blood-pressure-example-1\"> </a><a name=\"hcaverage-blood-pressure-example-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/us/core/STU7/StructureDefinition-us-core-average-blood-pressure.html\">US Core Average Blood Pressure Profile</a> version: 7.0.0</p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/observation-category vital-signs}\">Vital Signs</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 96607-7}\">Avg Blood pressure systolic and diastolic</span></p><p><b>subject</b>: <a href=\"ig-technical_artifacts-artifacts-example-bh-patient-example.html\">James Wolff</a></p><p><b>effective</b>: 2024-02-01 01:06:52+0000 --&gt; 2024-02-01 13:07:01+0000</p><p><b>performer</b>: <a href=\"ig-technical_artifacts-artifacts-example-pcp-provider-example-1.html\">Dr. Doc Family</a></p><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 96608-5}\">Average systolic blood pressure</span></p><p><b>value</b>: 157 mm[Hg]<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</span></p></blockquote><blockquote><p><b>component</b></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 96609-3}\">Average diastolic blood pressure</span></p><p><b>value</b>: 92 mm[Hg]<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemm[Hg] = 'mm[Hg]')</span></p></blockquote></div>"
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "vital-signs" ] ;
+       fhir:Coding.display [ fhir:value "Vital Signs" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Vital Signs" ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       a loinc:96607-7 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "96607-7" ] ;
+       fhir:Coding.display [ fhir:value "Blood pressure panel mean systolic and mean diastolic" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Avg Blood pressure systolic and diastolic" ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://fhir.org/guides/onc/bhp/Patient/bh-patient-example> ;
+     fhir:Reference.reference [ fhir:value "Patient/bh-patient-example" ] ;
+     fhir:Reference.display [ fhir:value "James Wolff" ]
+  ] ;
+  fhir:Observation.effectivePeriod [
+     fhir:Period.start [ fhir:value "2024-02-01T01:06:52.48Z"^^xsd:dateTime ] ;
+     fhir:Period.end [ fhir:value "2024-02-01T13:07:01.166Z"^^xsd:dateTime ]
+  ] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:link <http://fhir.org/guides/onc/bhp/Practitioner/pcp-provider-example-1> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/pcp-provider-example-1" ] ;
+     fhir:Reference.display [ fhir:value "Dr. Doc Family" ]
+  ] ;
+  fhir:Observation.component [
+     fhir:index 0 ;
+     fhir:Observation.component.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         a loinc:96608-5 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "96608-5" ] ;
+         fhir:Coding.display [ fhir:value "Systolic blood pressure mean" ]
+       ] ;
+       fhir:CodeableConcept.text [ fhir:value "Average systolic blood pressure" ]
+     ] ;
+     fhir:Observation.component.valueQuantity [
+       fhir:Quantity.value [ fhir:value "157"^^xsd:decimal ] ;
+       fhir:Quantity.unit [ fhir:value "mm[Hg]" ] ;
+       fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+       fhir:Quantity.code [ fhir:value "mm[Hg]" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:Observation.component.code [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         a loinc:96609-3 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "96609-3" ] ;
+         fhir:Coding.display [ fhir:value "Diastolic blood pressure mean" ]
+       ] ;
+       fhir:CodeableConcept.text [ fhir:value "Average diastolic blood pressure" ]
+     ] ;
+     fhir:Observation.component.valueQuantity [
+       fhir:Quantity.value [ fhir:value "92"^^xsd:decimal ] ;
+       fhir:Quantity.unit [ fhir:value "mm[Hg]" ] ;
+       fhir:Quantity.system [ fhir:value "http://unitsofmeasure.org" ] ;
+       fhir:Quantity.code [ fhir:value "mm[Hg]" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Observation/average-blood-pressure-example-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

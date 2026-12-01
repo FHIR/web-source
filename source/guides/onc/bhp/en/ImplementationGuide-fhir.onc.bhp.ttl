@@ -1,0 +1,2241 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/ImplementationGuide/fhir.onc.bhp> a fhir:ImplementationGuide ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "fhir.onc.bhp"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xml:lang=\"en\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide fhir.onc.bhp</b></p><a name=\"fhir.onc.bhp\"> </a><a name=\"hcfhir.onc.bhp\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: en</p></div><h2>FhirGuidesOncBhp</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.org/guides/onc/bhp/ImplementationGuide/fhir.onc.bhp</pre><div><p>US Behavioral Health Profiles Implementation Guide</p>\n</div></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index -1 ;
+     fhir:Extension.url [ fhir:value "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.identifier" ] ;
+     fhir:Extension.valueIdentifier [
+       fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+       fhir:Identifier.value [ fhir:value "urn:oid:2.16.840.1.113883.4.642.40.1001" ]
+     ]
+  ] ;
+  fhir:ImplementationGuide.url [ fhir:value "http://fhir.org/guides/onc/bhp/ImplementationGuide/fhir.onc.bhp"] ;
+  fhir:ImplementationGuide.version [ fhir:value "0.2.0"] ;
+  fhir:ImplementationGuide.name [ fhir:value "FhirGuidesOncBhp"] ;
+  fhir:ImplementationGuide.title [ fhir:value "US Behavioral Health Profiles Implementation Guide"] ;
+  fhir:ImplementationGuide.status [ fhir:value "active"] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-12-01T21:34:22+11:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.publisher [ fhir:value "ONC"] ;
+  fhir:ImplementationGuide.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "ONC" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.healthit.gov/" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "info@healthit.gov" ]
+     ]
+  ] ;
+  fhir:ImplementationGuide.description [ fhir:value "US Behavioral Health Profiles Implementation Guide"] ;
+  fhir:ImplementationGuide.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "US" ] ;
+       fhir:Coding.display [ fhir:value "United States of America" ]
+     ]
+  ] ;
+  fhir:ImplementationGuide.packageId [ fhir:value "fhir.onc.bhp"] ;
+  fhir:ImplementationGuide.license [ fhir:value "CC0-1.0"] ;
+  fhir:ImplementationGuide.fhirVersion [
+     fhir:value "4.0.1" ;
+     fhir:index -1
+  ] ;
+  fhir:ImplementationGuide.dependsOn [
+     fhir:index -1 ;
+     fhir:Element.id [ fhir:value "hl7tx" ] ;
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment" ] ;
+       fhir:Extension.valueMarkdown [ fhir:value "Automatically added as a dependency - all IGs depend on HL7 Terminology" ]
+     ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://terminology.hl7.org/ImplementationGuide/hl7.terminology" ;
+       fhir:link <http://terminology.hl7.org/ImplementationGuide/hl7.terminology>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.terminology.r4" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "7.5.0" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.id [ fhir:value "hl7ext" ] ;
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment" ] ;
+       fhir:Extension.valueMarkdown [ fhir:value "Automatically added as a dependency - all IGs depend on the HL7 Extension Pack" ]
+     ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions" ;
+       fhir:link <http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.uv.extensions.r4" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.1" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.id [ fhir:value "hl7_fhir_us_core" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core" ;
+       fhir:link <http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.us.core" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "6.1.0" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.id [ fhir:value "hl7_fhir_us_sdoh_clinicalcare" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://hl7.org/fhir/us/sdoh-clinicalcare/ImplementationGuide/hl7.fhir.us.sdoh-clinicalcare" ;
+       fhir:link <http://hl7.org/fhir/us/sdoh-clinicalcare/ImplementationGuide/hl7.fhir.us.sdoh-clinicalcare>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.us.sdoh-clinicalcare" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "2.3.0" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.id [ fhir:value "hl7_fhir_us_military_service" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://hl7.org/fhir/us/military-service/ImplementationGuide/hl7.fhir.us.military-service" ;
+       fhir:link <http://hl7.org/fhir/us/military-service/ImplementationGuide/hl7.fhir.us.military-service>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.us.military-service" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "1.0.0" ]
+  ] ;
+  fhir:ImplementationGuide.definition [
+     fhir:Element.extension [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters" ] ;
+       fhir:Extension.valueReference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Parameters/expansion-parameters> ;
+         fhir:Reference.reference [ fhir:value "Parameters/expansion-parameters" ]
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency" ] ;
+       fhir:Extension.valueCode [ fhir:value "hl7.fhir.uv.tools.r4#1.3.1" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "copyrightyear" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "2026+" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "releaselabel" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "trial-use" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "auto-oid-root" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "2.16.840.1.113883.4.642.40.1001" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "pin-canonicals" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "pin-all" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-expansion-params" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "../../input/_resources/exp-params.json" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "display-warnings" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "no-cibuild-issues" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "suppress-mappings" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "*" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "autoload-resources" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-liquid-template" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template/liquid" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-liquid-template" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "input/liquid" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-image-source" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "input/images-source" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-image-source" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template/images-source" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-qa" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "temp/qa" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-temp" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "temp/pages" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-output" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "output" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-suppressed-warnings" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "input/ignoreWarnings.txt" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "path-history" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "http://fhir.org/guides/onc/bhp/history.html" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "template-html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template-page.html" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "template-md" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "template-page-md.html" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-contact" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-context" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-copyright" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-jurisdiction" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-license" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-publisher" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-version" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "apply-wg" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "active-tables" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "fmm-definition" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "http://hl7.org/fhir/versions.html#maturity" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "propagate-status" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "excludelogbinaryformat" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "tabbed-snapshots" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "true" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "code" ] ;
+         fhir:Extension.valueCode [ fhir:value "i18n-default-lang" ]
+       ], [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "value" ] ;
+         fhir:Extension.valueString [ fhir:value "en" ]
+       ] ;
+       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ] ;
+     fhir:ImplementationGuide.definition.resource [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "RelatedPerson" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/RelatedPerson/adult-child-relatedperson-example-1> ;
+         fhir:Reference.reference [ fhir:value "RelatedPerson/adult-child-relatedperson-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "adult-child-relatedperson-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient related person" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "QuestionnaireResponse" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/QuestionnaireResponse/ace-example-1> ;
+         fhir:Reference.reference [ fhir:value "QuestionnaireResponse/ace-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Adverse Childhood Experiences (ACEs) Assessment" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of a mental trauma or PTSD assessment/screening" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "QuestionnaireResponse" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/QuestionnaireResponse/alcohol-use-identification-test-1> ;
+         fhir:Reference.reference [ fhir:value "QuestionnaireResponse/alcohol-use-identification-test-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient alcohol abuse health status assessment/screening" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Procedure/alcohol-prevetion-education-example-1> ;
+         fhir:Reference.reference [ fhir:value "Procedure/alcohol-prevetion-education-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "alcohol-prevention-edu-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient alcohol cessation education" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/anxiety-assessment-observation-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/anxiety-assessment-observation-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "anxiety-assessment-obs-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient anxiety assessment/screening" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "MedicationRequest" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/MedicationRequest/ativan-discharge-med-example-1> ;
+         fhir:Reference.reference [ fhir:value "MedicationRequest/ativan-discharge-med-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ativan-discharge-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of discharge medication order of ativan" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/average-blood-pressure-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/average-blood-pressure-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "average-bp-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient average blood pressure" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "QuestionnaireResponse" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/QuestionnaireResponse/barthel-index-functional-status-example-1> ;
+         fhir:Reference.reference [ fhir:value "QuestionnaireResponse/barthel-index-functional-status-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "barthel-index-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient barthel index functional status (panel)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/StructureDefinition/bh-grant-info> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/bh-grant-info" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Behavioral Health Grant Funding Information" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This profile defines the structure and terminology for Observations related to Program ID, number, and funding type. Feedback is requested throughout this profile, specifically do standard concepts exist for .category, .code, and .value[x]? Also, use of a complex extension to represent both grant number and program ID." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/bh-funding-type-codes" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Behavioral Health Program Funding Type Codes" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This CodeSystem defines coded concepts pertaining to a Behavioral Health program/grant." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/ValueSet/bh-funding-types> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/bh-funding-types" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Behavioral Health Program Funding Types" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This ValueSet defines coded concepts pertaining to a Behavioral Health program/grant." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Medication" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Medication/benzo-medication-example-1> ;
+         fhir:Reference.reference [ fhir:value "Medication/benzo-medication-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "benzo-medication-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient benzo medication" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "MedicationRequest" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/MedicationRequest/benzo-order-example-1> ;
+         fhir:Reference.reference [ fhir:value "MedicationRequest/benzo-order-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "benzo-order-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient benzo medication order from ED setting" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/bh-grant-info-observation-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/bh-grant-info-observation-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "bh-grant-info-obs-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient observation" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.org/guides/onc/bhp/StructureDefinition/bh-grant-info|0.2.0" ;
+         fhir:link <http://fhir.org/guides/onc/bhp/StructureDefinition/bh-grant-info|0.2.0>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Procedure/bh-prevention-education-program-example-1> ;
+         fhir:Reference.reference [ fhir:value "Procedure/bh-prevention-education-program-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "bh-prevention-edu-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of education service provided to patient" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/blood-pressure-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/blood-pressure-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "blood-pressure-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient systolic and diastolic blood pressure measurements" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "MedicationRequest" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/MedicationRequest/bupropion-discharge-med-example-1> ;
+         fhir:Reference.reference [ fhir:value "MedicationRequest/bupropion-discharge-med-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "bupropion-discharge-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of discharge medication order of bupropion" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "MedicationDispense" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/MedicationDispense/bupropion-dispense-example-1> ;
+         fhir:Reference.reference [ fhir:value "MedicationDispense/bupropion-dispense-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "bupropion-dispense-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient bupropion dispensed from a community health center pharmacy" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CareTeam" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/CareTeam/bh-care-team-example-1> ;
+         fhir:Reference.reference [ fhir:value "CareTeam/bh-care-team-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "care-team-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of a mental health counselor as part of the care team" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Condition/chest-pain-condition-example-1> ;
+         fhir:Reference.reference [ fhir:value "Condition/chest-pain-condition-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "chest-pain-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient chest pain" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "QuestionnaireResponse" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/QuestionnaireResponse/C-SSRS-example-1> ;
+         fhir:Reference.reference [ fhir:value "QuestionnaireResponse/C-SSRS-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Columbia-Suicide Severity Rating Scale (C-SSRS)" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of suicide risk assessment/screening" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/disability-status-observation-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/disability-status-observation-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Comprehensive Universal Behavior Health Screen (CUBS)©" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of disability status health status assessment/screening" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Consent" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Consent/SDOHCC-ConsentInformationDisclosure-example-1> ;
+         fhir:Reference.reference [ fhir:value "Consent/SDOHCC-ConsentInformationDisclosure-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "consent-disclosure-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient HIPAA consent form for mental health providers (custodian). The consent (PDF form) content is encoded (base64)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Condition/depression-condition-example-1> ;
+         fhir:Reference.reference [ fhir:value "Condition/depression-condition-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "depression-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient depression" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Condition/diabetes-condition-example-1> ;
+         fhir:Reference.reference [ fhir:value "Condition/diabetes-condition-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "diabetes-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient diabetes" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Encounter/discharge-encounter-example-3> ;
+         fhir:Reference.reference [ fhir:value "Encounter/discharge-encounter-example-3" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "discharge-encounter-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient discharge encounter" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Encounter/ed-encounter-example-1> ;
+         fhir:Reference.reference [ fhir:value "Encounter/ed-encounter-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ed-encounter-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient emergency room encounter" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Location/ed-location-example-1> ;
+         fhir:Reference.reference [ fhir:value "Location/ed-location-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ed-location-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of emergency dept. location" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/ekg-observation-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/ekg-observation-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ekg-obs-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient ekg test result" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "DiagnosticReport" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/DiagnosticReport/ekg-impression-report-example-1> ;
+         fhir:Reference.reference [ fhir:value "DiagnosticReport/ekg-impression-report-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ekg-report-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient ekg impression" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "AdverseEvent" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/AdverseEvent/fall-adverse-event-example-1> ;
+         fhir:Reference.reference [ fhir:value "AdverseEvent/fall-adverse-event-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "fall-adverse-event-example-1" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of a patient fall recorded as an adverse event" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Organization" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Organization/fl-medicaid-example-1> ;
+         fhir:Reference.reference [ fhir:value "Organization/fl-medicaid-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "fl-medicaid-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of Florida Medicaid (organization) - MyACCESS" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Immunization" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Immunization/flu-vaccine-example-1> ;
+         fhir:Reference.reference [ fhir:value "Immunization/flu-vaccine-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "flu-vaccine-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient flu vaccine (immunization)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Goal" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Goal/food-insecurity-example-1> ;
+         fhir:Reference.reference [ fhir:value "Goal/food-insecurity-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "food-insecurity-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of food insecurity (goal)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/StructureDefinition/program-info> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/program-info" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Grant Program ID and Number" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This complex extension defines the representation of Grant Program ID as well as grant number." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Condition/grief-condition-example-1> ;
+         fhir:Reference.reference [ fhir:value "Condition/grief-condition-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "grief-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient history of grief" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Procedure/harm-reduction-example-1> ;
+         fhir:Reference.reference [ fhir:value "Procedure/harm-reduction-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "harm-reduction-activities-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient harm reduction program" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/heart-rate-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/heart-rate-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "heart-rate-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient heart rate" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/height-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/height-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "height-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient body height" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/hemoglobin-a1c-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/hemoglobin-a1c-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "hemoglobin-a1c-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of Hemoglobin A1c test result" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Goal" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Goal/housing-insecurity-example-1> ;
+         fhir:Reference.reference [ fhir:value "Goal/housing-insecurity-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "housing-insecurity-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of housing insecurity (goal)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "QuestionnaireResponse" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/QuestionnaireResponse/hark-example-1> ;
+         fhir:Reference.reference [ fhir:value "QuestionnaireResponse/hark-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Humiliation, Afraid, Rape, and Kick questionnaire (HARK)" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of interpersonal violence assessment/screening" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Coverage" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Coverage/medicaid-coverage-example-1> ;
+         fhir:Reference.reference [ fhir:value "Coverage/medicaid-coverage-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "medicaid-coverage-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient Medicaid coverage" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/ValueSet/mental-health-clinical-note-types> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/mental-health-clinical-note-types" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Mental Health Clinical Note Types" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This ValueSet defines the LOINC codes for Mental Health Clinical Note types." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/mental-health-clinical-notes" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Mental Health Clinical Notes" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "This profile on US Core DocumentReference constrains type to be of five allowable mental health clinical note types via binding to Mental Health Clinical Notes (ValueSet)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "DocumentReference" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/DocumentReference/mental-health-consult-note-example-1> ;
+         fhir:Reference.reference [ fhir:value "DocumentReference/mental-health-consult-note-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "mental-health-consult-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of a mental health consult note. Clinical details of note content are encoded (base64)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0" ;
+         fhir:link <http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "DocumentReference" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/DocumentReference/mental-health-discharge-summary-example-1> ;
+         fhir:Reference.reference [ fhir:value "DocumentReference/mental-health-discharge-summary-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "mental-health-discharge-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of a mental health dsicharge summary note. Clinical details of note content are encoded (base64)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0" ;
+         fhir:link <http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "DocumentReference" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/DocumentReference/mental-health-hx-physical-example-1> ;
+         fhir:Reference.reference [ fhir:value "DocumentReference/mental-health-hx-physical-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "mental-health-physical-note-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of a mental health history and physical note. Clinical details of note content are encoded (base64)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0" ;
+         fhir:link <http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "DocumentReference" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/DocumentReference/mental-health-procedure-example-1> ;
+         fhir:Reference.reference [ fhir:value "DocumentReference/mental-health-procedure-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "mental-health-procedure-note-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of a mental health procedure note. Clinical details of note content are encoded (base64)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0" ;
+         fhir:link <http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "DocumentReference" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/DocumentReference/mental-health-progress-example-1> ;
+         fhir:Reference.reference [ fhir:value "DocumentReference/mental-health-progress-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "mental-health-progress-note-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of a mental health progress note. Clinical details of note content are encoded (base64)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0" ;
+         fhir:link <http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Practitioner" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Practitioner/mental-health-provider-example-1> ;
+         fhir:Reference.reference [ fhir:value "Practitioner/mental-health-provider-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "mental-health-provider-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of mental health provider" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "MedicationRequest" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/MedicationRequest/metformin-discharge-med-example-1> ;
+         fhir:Reference.reference [ fhir:value "MedicationRequest/metformin-discharge-med-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "metformin-discharge-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of discharge medication order of metformin" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Organization" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Organization/mh-provider-example-1> ;
+         fhir:Reference.reference [ fhir:value "Organization/mh-provider-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "mh-provider-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient mental health provider" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/cognitive-status-observation-example-3> ;
+         fhir:Reference.reference [ fhir:value "Observation/cognitive-status-observation-example-3" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Mini-Mental State Examination [MMSE]" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of a mental/cognitive health status assessment/screening" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/no-morphine-preference-observation-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/no-morphine-preference-observation-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "no-morphine-preference-obs-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient treatment preference for no morphine" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/non-smoker-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/non-smoker-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "non-smoker-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient smoking status" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Encounter/obs-encounter-example-2> ;
+         fhir:Reference.reference [ fhir:value "Encounter/obs-encounter-example-2" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "obs-encounter-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient observation encounter" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Location/obs-location-example-1> ;
+         fhir:Reference.reference [ fhir:value "Location/obs-location-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "obs-location-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient observation" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/oxygen-saturation-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/oxygen-saturation-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "oxygen-saturation-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient oxygen saturation" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Condition/panic-attack-condition-example-1> ;
+         fhir:Reference.reference [ fhir:value "Condition/panic-attack-condition-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "panic-attack-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patients panic attack condition" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "MedicationRequest" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/MedicationRequest/paroxetine-discharge-med-example-1> ;
+         fhir:Reference.reference [ fhir:value "MedicationRequest/paroxetine-discharge-med-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "paroxetine-discharge-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of discharge medication order of paroxetine. This example includes a US Core 7.0.0 MedicationAdherence extension" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "QuestionnaireResponse" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/QuestionnaireResponse/phq-9-example-1> ;
+         fhir:Reference.reference [ fhir:value "QuestionnaireResponse/phq-9-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Patient Health Questionnaire-9 (PHQ-9)" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of a depression assessment/screening" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Patient/bh-patient-example> ;
+         fhir:Reference.reference [ fhir:value "Patient/bh-patient-example" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "patient-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient demographic information, which includes Veteran Status (missing from narrative)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Encounter/pcp-encounter-example-4> ;
+         fhir:Reference.reference [ fhir:value "Encounter/pcp-encounter-example-4" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "pcp-encounter-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient ambulatory encounter with primary care provider" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Practitioner" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Practitioner/pcp-provider-example-1> ;
+         fhir:Reference.reference [ fhir:value "Practitioner/pcp-provider-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "pcp-provider-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of Primary Care Provider" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "AllergyIntolerance" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/AllergyIntolerance/peanut-allergy-example-1> ;
+         fhir:Reference.reference [ fhir:value "AllergyIntolerance/peanut-allergy-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "peanut-allergy-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient documented peanut allergy" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "AllergyIntolerance" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/AllergyIntolerance/penicillin-allergy-example-1> ;
+         fhir:Reference.reference [ fhir:value "AllergyIntolerance/penicillin-allergy-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "penicillin-allergy-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient documented penicillin allergy" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Practitioner" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Practitioner/ed-physician-example-1> ;
+         fhir:Reference.reference [ fhir:value "Practitioner/ed-physician-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "physician-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of emergency room physician care team member" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "QuestionnaireResponse" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/QuestionnaireResponse/BHP-QuestionnaireResponsePRAPAREExample-1> ;
+         fhir:Reference.reference [ fhir:value "QuestionnaireResponse/BHP-QuestionnaireResponsePRAPAREExample-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "prapare-questionnaireresponse-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of SDOH assessment/screening" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/pregnancy-status-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/pregnancy-status-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "pregnancy-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient pregnancy status" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/provider-preference-observation-example-2> ;
+         fhir:Reference.reference [ fhir:value "Observation/provider-preference-observation-example-2" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "provider-preference-obs-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient preference for healthcare professiona" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/respiratory-rate-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/respiratory-rate-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "respiratory-rate-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient respiratory rate" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ServiceRequest" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/ServiceRequest/sdoh-referral-example-1> ;
+         fhir:Reference.reference [ fhir:value "ServiceRequest/sdoh-referral-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "sdoh-referral-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient referral to a peer coaching program" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Goal" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Goal/social-connection-example-1> ;
+         fhir:Reference.reference [ fhir:value "Goal/social-connection-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "social-connection-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of an improving patient goal improve toward adequate social participation" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Condition/substance-abuse-condition-example-1> ;
+         fhir:Reference.reference [ fhir:value "Condition/substance-abuse-condition-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "substance-abuse-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient history of substance use" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/temperature-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/temperature-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "temperature-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient body temperature" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Goal" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Goal/transportation-insecurity-example-1> ;
+         fhir:Reference.reference [ fhir:value "Goal/transportation-insecurity-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "transportation-insecurity-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of transportation insecurity (goal)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/usual-work-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/usual-work-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "usual-work-example-1" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of a patient's usual work (occupation history)" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.org/guides/onc/bhp/Observation/weight-example-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/weight-example-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "weight-example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example of patient's weight" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ] ;
+     fhir:ImplementationGuide.definition.page [
+       fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "toc.html" ] ;
+       fhir:ImplementationGuide.definition.page.title [ fhir:value "Table of Contents" ] ;
+       fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ] ;
+       fhir:ImplementationGuide.definition.page.page [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "index.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Home" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-background.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Background" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-background-uscdi_bh_elements.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Background Uscdi Bh Elements" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-change_log.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Change Log" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-downloads.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Downloads" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-home.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Home" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-license.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig License" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-scope_and_usage.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Scope and Usage" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-codesystem-bh-funding-type-codes.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Codesystem Bh Funding Type Codes" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-codesystem-index.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Codesystem Index" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-ace-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Ace Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-adult-child-relatedperson-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Adult Child Relatedperson Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-alcohol-prevetion-education-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Alcohol Prevetion Education Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-alcohol-use-identification-test-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Alcohol Use Identification Test 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-anxiety-assessment-observation-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Anxiety Assessment Observation Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-ativan-discharge-med-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Ativan Discharge Med Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-average-blood-pressure-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Average Blood Pressure Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-barthel-index-functional-status-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Barthel Index Functional Status Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-benzo-medication-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Benzo Medication Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-benzo-order-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Benzo Order Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-bh-care-team-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Bh Care Team Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-bh-grant-info-observation-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Bh Grant Info Observation Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-bh-patient-example.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Bh Patient Example" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-bh-prevention-education-program-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Bh Prevention Education Program Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-BHP-QuestionnaireResponsePRAPAREExample-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example BHP Questionnaire Response PRAPARE Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-blood-pressure-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Blood Pressure Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-bupropion-discharge-med-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Bupropion Discharge Med Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-bupropion-dispense-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Bupropion Dispense Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-C-SSRS-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example C SSRS Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-chest-pain-condition-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Chest Pain Condition Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-cognitive-status-observation-example-3.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Cognitive Status Observation Example 3" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-depression-condition-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Depression Condition Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-diabetes-condition-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Diabetes Condition Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-disability-status-observation-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Disability Status Observation Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-discharge-encounter-example-3.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Discharge Encounter Example 3" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-ed-encounter-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Ed Encounter Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-ed-location-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Ed Location Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-ed-physician-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Ed Physician Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-ekg-impression-report-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Ekg Impression Report Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-ekg-observation-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Ekg Observation Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-fall-adverse-event-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Fall Adverse Event Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-fl-medicaid-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Fl Medicaid Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-flu-vaccine-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Flu Vaccine Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-food-insecurity-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Food Insecurity Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-grief-condition-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Grief Condition Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-hark-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Hark Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-harm-reduction-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Harm Reduction Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-heart-rate-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Heart Rate Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-height-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Height Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-hemoglobin-a1c-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Hemoglobin a 1 C Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-housing-insecurity-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Housing Insecurity Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-medicaid-coverage-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Medicaid Coverage Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-mental-health-consult-note-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Mental Health Consult Note Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-mental-health-discharge-summary-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Mental Health Discharge Summary Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-mental-health-hx-physical-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Mental Health Hx Physical Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-mental-health-procedure-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Mental Health Procedure Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-mental-health-progress-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Mental Health Progress Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-mental-health-provider-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Mental Health Provider Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-metformin-discharge-med-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Metformin Discharge Med Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-mh-provider-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Mh Provider Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-no-morphine-preference-observation-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example No Morphine Preference Observation Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-non-smoker-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Non Smoker Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-obs-encounter-example-2.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Obs Encounter Example 2" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-obs-location-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Obs Location Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-oxygen-saturation-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Oxygen Saturation Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-panic-attack-condition-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Panic Attack Condition Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-paroxetine-discharge-med-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Paroxetine Discharge Med Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-pcp-encounter-example-4.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Pcp Encounter Example 4" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-pcp-provider-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Pcp Provider Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-peanut-allergy-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Peanut Allergy Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-penicillin-allergy-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Penicillin Allergy Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-phq-9-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Phq 9 Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-pregnancy-status-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Pregnancy Status Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-provider-preference-observation-example-2.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Provider Preference Observation Example 2" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-respiratory-rate-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Respiratory Rate Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-sdoh-referral-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Sdoh Referral Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-SDOHCC-ConsentInformationDisclosure-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example SDOHCC Consent Information Disclosure Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-social-connection-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Social Connection Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-substance-abuse-condition-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Substance Abuse Condition Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-temperature-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Temperature Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-transportation-insecurity-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Transportation Insecurity Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-usual-work-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Usual Work Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-example-weight-example-1.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Example Weight Example 1" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-examples-index.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Examples Index" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Structuredefinition Bh Grant Info" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-structuredefinition-index.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Structuredefinition Index" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Structuredefinition Mental Health Clinical Notes Page" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-structuredefinition-program-info.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Structuredefinition Program Info" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-valueset-bh-funding-types.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Valueset Bh Funding Types" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-valueset-index.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Valueset Index" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-artifacts-valueset-mental-health-clinical-note-types.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Artifacts Valueset Mental Health Clinical Note Types" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-bh_to_fhir_examples.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Bh to Fhir Examples" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-technical_artifacts-bh_to_fhir_profiles.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig Technical Artifacts Bh to Fhir Profiles" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-user_story.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig User Story" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-user_story-full_story.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig User Story Full Story" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-user_story-quick_facts.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig User Story Quick Facts" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "ig-user_story-summary_story.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Ig User Story Summary Story" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "html" ]
+       ]
+     ] ;
+     fhir:ImplementationGuide.definition.parameter [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/capabilities" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/examples" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/extensions" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/models" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/operations" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/profiles" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/resources" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/vocabulary" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/maps" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/testing" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/history" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-resource" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "fsh-generated/resources" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-pages" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "template/config" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-pages" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/assets" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-pages" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input/images" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ImplementationGuide.definition.parameter.code [ fhir:value "path-tx-cache" ] ;
+       fhir:ImplementationGuide.definition.parameter.value [ fhir:value "input-cache/txcache" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/ImplementationGuide/fhir.onc.bhp.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

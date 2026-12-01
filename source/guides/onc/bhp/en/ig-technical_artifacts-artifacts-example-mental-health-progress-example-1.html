@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>package:fhir.onc.bhp@0.2.0 | example-mental-health-progress-example-1 - FHIR R4</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <!-- FAVICONS -->
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-144.png" sizes="144x144"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-114.png" sizes="114x114"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-72.png" sizes="72x72"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="static/styles/custom-simplifier-hl7-fhir/images/favicon.png"/>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+    <link href="static/styles/dependencies/bootstrap@3.4.1/bootstrap-fhir.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/jqueryui@1.11.1/jquery-ui.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/prism@1.21.0/prism.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/rendering/rendering.min.css" rel="stylesheet"/>
+
+    <script src="static/styles/dependencies/jquery@3.7.0/jquery.min.js"></script>
+    <script src="static/styles/dependencies/bootstrap@3.4.1/bootstrap.min.js"></script>
+    <script src="static/styles/dependencies/rendering/stu3TreeTable.min.js"></script>
+    <script src="static/styles/dependencies/rendering/baseTreetable.min.js"></script>
+     
+    <!-- HL7 BASE TEMPLATE THEME + FIXES FOR COLLISION WITH SIMPLIFIER STYLE -->
+    <link href="static/styles/custom-simplifier-hl7-fhir/style.css?v=1dd5a428a8fb880" rel="stylesheet"/>
+
+</head>
+
+<body onload="document.body.style.opacity='1'">
+
+    <!-- HEADER -->
+    <div id="segment-header" class="segment">
+        <div class="container">
+
+            <div id="hl7-nav">
+                <a id="hl7-logo" no-external="true" href="http://hl7.org">
+                    <img height="50" alt="Visit the HL7 website" src="static/styles/custom-simplifier-hl7-fhir/images/ONC_Primary-Vertical_Full_Color@4x.png"/>
+                </a>
+            </div>
+
+            <div id="family-nav">
+                <a id="family-logo" no-external="true" href="http://hl7.org/fhir"><img height="50" alt="Visit the FHIR website" src="static/styles/custom-simplifier-hl7-fhir/images/fhir-logo-www.png"/> </a>
+            </div>
+
+            <div id="ig-status">
+                <p>
+                    <span style="font-size:12pt;font-weight:bold">US Behavioral Health Profiles Implementation Guide</span>
+                    <br/>
+                    <span style="display:inline-block;">
+                        0.2.0
+                        <!-- <img alt="TODO:jurisdiction-name" flag" src="static/styles/custom-simplifier-hl7-fhir/images/nl.svg" height="16" title="TODO:jurisdiction-name"/> -->
+                    </span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-navbar" class="segment">
+        <div id="stripe"> </div>
+        <div class="container">
+            <div class="header" role="banner" aria-label="Header">
+                
+
+<nav class="navbar navbar-default" role="navigation">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+
+        </div>
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav">
+
+
+                    <li>
+                        <a href="ig.html">
+                            Table of Contents
+                        </a>
+                    </li>
+
+                        <li>
+                            <a href="ig-home.html">
+                                IG Home
+                            </a>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Background <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-background-uscdi_bh_elements.html">
+                                            USCDI+ BH Elements
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                User Story <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-user_story-summary_story.html">
+                                            Summary Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-full_story.html">
+                                            Full Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-quick_facts.html">
+                                            Quick Facts
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Technical Artifacts <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_examples.html">
+                                            +BH to FHIR Examples
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_profiles.html">
+                                            +BH to FHIR Profiles
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-artifacts.html">
+                                            Artifact Index
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="ig-downloads.html">
+                                Downloads
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-change_log.html">
+                                Change Log
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-license.html">
+                                License
+                            </a>
+                        </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-breadcrumb" class="segment">
+        <div class="container">
+            <ul class="breadcrumb">
+                
+
+<ol class="breadcrumb">
+
+            <li><a href="ig.html">Table of Contents</a></li>
+            <li><span>Technical Artifacts</span></li>
+            <li><a href="ig-technical_artifacts-artifacts.html">Artifact Index</a></li>
+
+    <li class="active">example-mental-health-progress-example-1</li>
+
+</ol>
+
+
+            </ul>
+        </div>
+    </div>
+
+    <a name="top"> </a>
+
+    <!-- MAIN CONTENT -->
+
+    <div id="segment-content" class="segment">
+        <div class="container">
+            <div class="row">
+                <div class="inner-wrapper">
+                    <div class="col-12">
+                        <!--ReleaseHeader--><p id="publish-box">This page is part of the US Behavioral Health Profiles (v0.2.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="http://fhir.org/guides/onc/bhp/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+                        
+
+<h2 id="example-documentreference-mental-health-progress-example">Example DocumentReference: mental-health-progress-example</h2>
+<p></p><div class="cool-tabs">
+  <ul class="nav nav-tabs" role="tablist">
+    <li role="presentation" class="active">
+    <a href="#55022a3c-00df-4d27-b5e6-10084d2ae419" aria-controls="55022a3c-00df-4d27-b5e6-10084d2ae419" role="tab" data-toggle="tab">JSON view</a>
+</li><li role="presentation" class="">
+    <a href="#ba675c49-d0c5-4751-924f-7f17dd440578" aria-controls="ba675c49-d0c5-4751-924f-7f17dd440578" role="tab" data-toggle="tab">XML view</a>
+</li><li role="presentation" class="">
+    <a href="#df7cf4bd-4a09-4bfb-a1c0-4ecb97b3f5ee" aria-controls="df7cf4bd-4a09-4bfb-a1c0-4ecb97b3f5ee" role="tab" data-toggle="tab">Tree view</a>
+</li><li role="presentation" class="">
+    <a href="#d3fd8fcb-1cec-40e5-8840-9e555b3e6a80" aria-controls="d3fd8fcb-1cec-40e5-8840-9e555b3e6a80" role="tab" data-toggle="tab">Table view</a>
+</li>
+  </ul>
+  <div class="tab-content">
+    <div role="tabpanel" class="tab-pane active" id="55022a3c-00df-4d27-b5e6-10084d2ae419">
+    <div class="resource-validation-xml"><div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">resourceType</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">DocumentReference</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.id" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">id</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">mental-health-progress-example-1</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.meta" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">meta</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">profile</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="string">"</span><span class="string">http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.status" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">status</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">current</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.type" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">type</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://loinc.org</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">78306-8</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Mental health History and physical note</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">text</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Mental health History and physical note</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.category" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">category</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">clinical-note</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Clinical Note</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">text</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Clinical Note</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.subject" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">subject</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">reference</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Patient/bh-patient-example</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">James Wolff</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.date" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">date</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">2024-01-01T15:29:46+00:00</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.author" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">author</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">reference</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Practitioner/mental-health-provider-example-1</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Dr. Lazslo Cravensworth</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.content" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">content</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.content.attachment" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">attachment</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.content.attachment.contentType" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">contentType</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">text/plain</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.content.attachment.data" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">data</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Tm8gYWN0aXZpdHkgcmVzdHJpY3Rpb24sIHJlZ3VsYXIgZGlldCwgZm9sbG93IHVwIGluIHR3byB0byB0aHJlZSB3ZWVrcyB3aXRoIHByaW1hcnkgY2FyZSBwcm92aWRlci4=</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+</div><div role="tabpanel" class="tab-pane " id="ba675c49-d0c5-4751-924f-7f17dd440578">
+    <div class="resource-validation-xml"><div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">DocumentReference</a></span> <span class="attr">xmlns</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://hl7.org/fhir</span><span class="symbol">"</span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.id" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">id</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">mental-health-progress-example-1</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.meta" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">meta</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">profile</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">meta</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.status" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">status</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">current</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.type" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">type</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://loinc.org</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">78306-8</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Mental health History and physical note</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">text</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Mental health History and physical note</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">type</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.category" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">category</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">clinical-note</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Clinical Note</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">text</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Clinical Note</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">category</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.subject" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">subject</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">reference</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Patient/bh-patient-example</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">James Wolff</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">subject</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.date" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">date</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">2024-01-01T15:29:46+00:00</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.author" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">author</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">reference</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Practitioner/mental-health-provider-example-1</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Dr. Lazslo Cravensworth</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">author</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.content" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">content</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.content.attachment" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">attachment</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.content.attachment.contentType" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">contentType</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">text/plain</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html#DocumentReference.content.attachment.data" title="Mental Health Clinical Notes&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-mental-health-clinical-notes.json" target="_blank">data</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Tm8gYWN0aXZpdHkgcmVzdHJpY3Rpb24sIHJlZ3VsYXIgZGlldCwgZm9sbG93IHVwIGluIHR3byB0byB0aHJlZSB3ZWVrcyB3aXRoIHByaW1hcnkgY2FyZSBwcm92aWRlci4=</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">attachment</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">content</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">DocumentReference</span><span class="brace">&gt;</span></div>
+</div>
+</div><div role="tabpanel" class="tab-pane " id="df7cf4bd-4a09-4bfb-a1c0-4ecb97b3f5ee">
+    <div class="stu3-treetable" id="40aeeb02ee874711a56cb5f59c691e85" data-level="-1"><div class="treetable-wrapper"><div class="treetable-left-panel"><table class="treetable instance-tree"><tbody><tr data-id="da21993f934946edbca00b3d4073676b"><td class="instance"><span class="baseIcon primitive"></span><b>DocumentReference</b></td></tr><tr class="collapsed" data-id="3be8de702e8f4443804e62d31e5b3de1" data-parentid="da21993f934946edbca00b3d4073676b"><td class="instance"><span class="baseIcon primitive"></span><b>id : </b><span>mental-health-progress-example-1</span></td></tr><tr class="collapsed" data-id="f8bf7c0bd1fc455782b4db6eab2723f2" data-parentid="da21993f934946edbca00b3d4073676b"><td class="instance"><span class="baseIcon primitive"></span><b>meta</b></td></tr><tr class="collapsed" data-id="b4b4b60b4672430eb31d5e597a8e2868" data-parentid="f8bf7c0bd1fc455782b4db6eab2723f2"><td class="instance"><span class="baseIcon primitive"></span><b>profile : </b><span>http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes</span></td></tr><tr class="collapsed" data-id="b508a07675994ed1ad00254843a512c0" data-parentid="da21993f934946edbca00b3d4073676b"><td class="instance"><span class="baseIcon primitive"></span><b>status : </b><span>current</span></td></tr><tr class="collapsed" data-id="7b67fa0e5022487c809361ada930113c" data-parentid="da21993f934946edbca00b3d4073676b"><td class="instance"><span class="baseIcon primitive"></span><b>type</b></td></tr><tr class="collapsed" data-id="bb0438f85973448aa6498f964151c0c9" data-parentid="7b67fa0e5022487c809361ada930113c"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="90f4e989e3304591a84de3202528b6b2" data-parentid="bb0438f85973448aa6498f964151c0c9"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://loinc.org</span></td></tr><tr class="collapsed" data-id="b62a3c6b3751408f92263d0d27e6ee3d" data-parentid="bb0438f85973448aa6498f964151c0c9"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>78306-8</span></td></tr><tr class="collapsed" data-id="66427fb46c0c414c969b8c922a641754" data-parentid="bb0438f85973448aa6498f964151c0c9"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Mental health History and physical note</span></td></tr><tr class="collapsed" data-id="0c183ac4c16f4989aa7e37eb25526c9e" data-parentid="7b67fa0e5022487c809361ada930113c"><td class="instance"><span class="baseIcon primitive"></span><b>text : </b><span>Mental health History and physical note</span></td></tr><tr class="collapsed" data-id="89fbb5e64c5c4a1bad4dafc88b722d4f" data-parentid="da21993f934946edbca00b3d4073676b"><td class="instance"><span class="baseIcon primitive"></span><b>category</b></td></tr><tr class="collapsed" data-id="dd27ec9941b3470388a09bd9fe446de9" data-parentid="89fbb5e64c5c4a1bad4dafc88b722d4f"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="d98319cb0aef4ec6ab8bd00145b2d279" data-parentid="dd27ec9941b3470388a09bd9fe446de9"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category</span></td></tr><tr class="collapsed" data-id="006011b33b204698a228060ae0bdacff" data-parentid="dd27ec9941b3470388a09bd9fe446de9"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>clinical-note</span></td></tr><tr class="collapsed" data-id="dcced46e1f564cb2af03bb34c80df65e" data-parentid="dd27ec9941b3470388a09bd9fe446de9"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Clinical Note</span></td></tr><tr class="collapsed" data-id="0a85c381fe6c41589e02f618b33c7cda" data-parentid="89fbb5e64c5c4a1bad4dafc88b722d4f"><td class="instance"><span class="baseIcon primitive"></span><b>text : </b><span>Clinical Note</span></td></tr><tr class="collapsed" data-id="b038ba013b824456b1ec01b3e68c3d7c" data-parentid="da21993f934946edbca00b3d4073676b"><td class="instance"><span class="baseIcon primitive"></span><b>subject</b></td></tr><tr class="collapsed" data-id="ecae34145c594943bce3cbefc48a7cbf" data-parentid="b038ba013b824456b1ec01b3e68c3d7c"><td class="instance"><span class="baseIcon primitive"></span><b>reference : </b><span>Patient/bh-patient-example</span></td></tr><tr class="collapsed" data-id="1a3660aa73d3473faa8c6df9dce40819" data-parentid="b038ba013b824456b1ec01b3e68c3d7c"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>James Wolff</span></td></tr><tr class="collapsed" data-id="9bc3d366047d42fe9719e9cc932b7992" data-parentid="da21993f934946edbca00b3d4073676b"><td class="instance"><span class="baseIcon primitive"></span><b>date : </b><span>2024-01-01T15:29:46+00:00</span></td></tr><tr class="collapsed" data-id="c85a12b83e274353aa247b9473746c9c" data-parentid="da21993f934946edbca00b3d4073676b"><td class="instance"><span class="baseIcon primitive"></span><b>author</b></td></tr><tr class="collapsed" data-id="f38f90ffe9f34f86b2f4bcf71e55cd13" data-parentid="c85a12b83e274353aa247b9473746c9c"><td class="instance"><span class="baseIcon primitive"></span><b>reference : </b><span>Practitioner/mental-health-provider-example-1</span></td></tr><tr class="collapsed" data-id="972b678e12884c2eb1e7aad7397f2366" data-parentid="c85a12b83e274353aa247b9473746c9c"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Dr. Lazslo Cravensworth</span></td></tr><tr class="collapsed" data-id="0789618822d84fb49e3a3573f46ad7e4" data-parentid="da21993f934946edbca00b3d4073676b"><td class="instance"><span class="baseIcon primitive"></span><b>content</b></td></tr><tr class="collapsed" data-id="e4f67bdccc2545fda7e88607b152eeae" data-parentid="0789618822d84fb49e3a3573f46ad7e4"><td class="instance"><span class="baseIcon primitive"></span><b>attachment</b></td></tr><tr class="collapsed" data-id="f9010b894f95497abb3a80f48ce52f37" data-parentid="e4f67bdccc2545fda7e88607b152eeae"><td class="instance"><span class="baseIcon primitive"></span><b>contentType : </b><span>text/plain</span></td></tr><tr class="collapsed" data-id="941ed20d4d5341f6ba8da03b9ca08fe7" data-parentid="e4f67bdccc2545fda7e88607b152eeae"><td class="instance"><span class="baseIcon primitive"></span><b>data : </b><span>Tm8gYWN0aXZpdHkgcmVzdHJpY3Rpb24sIHJlZ3VsYXIgZGlldCwgZm9sbG93IHVwIGluIHR3byB0byB0aHJlZSB3ZWVrcyB3aXRoIHByaW1hcnkgY2FyZSBwcm92aWRlci4=</span></td></tr></tbody></table></div></div></div><script type="text/javascript">
+(function() {
+var isTreetableVisible = document.querySelector(".treetable") != null;
+if (isTreetableVisible) {
+var resourceTreeTable40aeeb02ee874711a56cb5f59c691e85 = new InstanceTree();
+resourceTreeTable40aeeb02ee874711a56cb5f59c691e85.init("40aeeb02ee874711a56cb5f59c691e85");
+}
+})();
+</script>
+</div><div role="tabpanel" class="tab-pane " id="d3fd8fcb-1cec-40e5-8840-9e555b3e6a80">
+    <div class="path"><table><tbody><tr><td>DocumentReference.<span class="field">id[0]</span></td><td>mental-health-progress-example-1</td></tr><tr><td>DocumentReference.meta[0].<span class="field">profile[0]</span></td><td>http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes</td></tr><tr><td>DocumentReference.<span class="field">status[0]</span></td><td>current</td></tr><tr><td>DocumentReference.type[0].coding[0].<span class="field">system[0]</span></td><td>http://loinc.org</td></tr><tr><td>DocumentReference.type[0].coding[0].<span class="field">code[0]</span></td><td>78306-8</td></tr><tr><td>DocumentReference.type[0].coding[0].<span class="field">display[0]</span></td><td>Mental health History and physical note</td></tr><tr><td>DocumentReference.type[0].<span class="field">text[0]</span></td><td>Mental health History and physical note</td></tr><tr><td>DocumentReference.category[0].coding[0].<span class="field">system[0]</span></td><td>http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category</td></tr><tr><td>DocumentReference.category[0].coding[0].<span class="field">code[0]</span></td><td>clinical-note</td></tr><tr><td>DocumentReference.category[0].coding[0].<span class="field">display[0]</span></td><td>Clinical Note</td></tr><tr><td>DocumentReference.category[0].<span class="field">text[0]</span></td><td>Clinical Note</td></tr><tr><td>DocumentReference.subject[0].<span class="field">reference[0]</span></td><td>Patient/bh-patient-example</td></tr><tr><td>DocumentReference.subject[0].<span class="field">display[0]</span></td><td>James Wolff</td></tr><tr><td>DocumentReference.<span class="field">date[0]</span></td><td>2024-01-01T15:29:46+00:00</td></tr><tr><td>DocumentReference.author[0].<span class="field">reference[0]</span></td><td>Practitioner/mental-health-provider-example-1</td></tr><tr><td>DocumentReference.author[0].<span class="field">display[0]</span></td><td>Dr. Lazslo Cravensworth</td></tr><tr><td>DocumentReference.content[0].attachment[0].<span class="field">contentType[0]</span></td><td>text/plain</td></tr><tr><td>DocumentReference.content[0].attachment[0].<span class="field">data[0]</span></td><td>Tm8gYWN0aXZpdHkgcmVzdHJpY3Rpb24sIHJlZ3VsYXIgZGlldCwgZm9sbG93IHVwIGluIHR3byB0byB0aHJlZSB3ZWVrcyB3aXRoIHByaW1hcnkgY2FyZSBwcm92aWRlci4=</td></tr></tbody></table></div>
+</div>
+  </div>
+</div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a name="bottom"> </a>
+
+    <!-- FOOTER -->
+
+    <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+        <div class="container">  <!-- container -->
+        <div class="inner-wrapper">
+            <p>
+            IG © <span>2026</span> <a style="color:var(--footer-hyperlink-text-color)" href=""></a>.  Package package:fhir.onc.bhp@0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="https://hl7.org/fhir/R4">FHIR R4</a>. Generated
+            <span title="&lt;time datetime='2026-10-12T12:11:42.4784895+00:00'&gt;10/12/2026 12:11:42 PM +00:00&lt;/time&gt;">
+                <span>2026-10-12</span>
+            </span>
+            <br/>
+            <span style="color: var(--footer-highlight-text-color)">
+                Links: 
+                <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                <!-- FROM HL7 FHIR BASE TEMPLATE -->
+                <a style="color:var(--footer-hyperlink-text-color)" href="https://fhir.org/guides/onc/bhp/history.html">Version History</a> |
+                <a style="color:var(--footer-hyperlink-text-color)" target="_blank" href="https://github.com/HL7/us-behavioral-health-profiles/issues/new">Propose a change</a>
+            </span>
+            </p>
+        </div>  <!-- /inner-wrapper -->
+        </div>  <!-- /container -->
+    </div>  <!-- /segment-footer -->
+
+    <div id="segment-post-footer" class="segment hidden">
+        <div class="container">
+
+        </div>
+    </div>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+
+    <script src="static/styles/dependencies/prism@1.21.0/prism.min.js"></script>
+    <script src="static/styles/dependencies/anchorjs@4.1.0/anchor.min.js"></script>
+    <script src="static/styles/dependencies/clipboard@2.0.0/clipboard.min.js"></script>
+
+    <script type="text/javascript">
+        anchors.options.visible = 'hover'
+        anchors.add()
+
+        // IP statements' "Show Usage" (scripts/build_ip_statements.py): Simplifier
+        // strips inline onClick from page content, so the handler lives here.
+        $(document).on('click', '[id^="ipp_"]', function () {
+            $('#ipp2_' + this.id.slice(4)).show();
+            $(this).hide();
+        });
+    </script>
+
+    <!-- HL7 BASE TEMPLATE CUSTOM JS + FIXES FOR COLLISIONS WITH SIMPLIFIER STYLE -->
+    <script src="static/styles/dependencies/hl7-custom/custom.js"></script>
+
+
+    <!-- IMAGES REFERENCED FROM CSS -->
+    <style>
+
+        a[href$=".sch"]:after, a[href$=".xlsx"]:after, a[href$=".zip"]:after, a[href$=".tgz"]:after, a[href$=".xml"]:not([no-download^="true"]):after, a[href$=".json"]:not([no-download^="true"]):after, a[href$=".csv"]:after, a[href$=".ttl"]:not([no-download^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/download.png);
+        }
+
+        p a[href^="http://"]:not([no-external^="true"]):after, p a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        li a[href^="http://"]:not([no-external^="true"]):after, li a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        .btn-copy {
+            background-image: url('static/styles/custom-simplifier-hl7-fhir/images/noun_copy to clipboard_1669410.png');
+        }
+
+        .watermark {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/watermark.png);
+        }
+
+        li.nselected {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/strip.png);
+        }
+
+        .dragon::before {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/dragon.png);
+        }
+
+        a.to-top {
+            background: url(static/styles/custom-simplifier-hl7-fhir/images/theme/up.png) no-repeat;
+        }
+
+    </style>
+
+</body>
+</html>

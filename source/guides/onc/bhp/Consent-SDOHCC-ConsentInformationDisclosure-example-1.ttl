@@ -1,0 +1,70 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Consent/SDOHCC-ConsentInformationDisclosure-example-1> a fhir:Consent ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "SDOHCC-ConsentInformationDisclosure-example-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.org/fhir/us/sdoh-clinicalcare/StructureDefinition/SDOHCC-Consent" ;
+       fhir:index 0 ;
+       fhir:link <http://hl7.org/fhir/us/sdoh-clinicalcare/StructureDefinition/SDOHCC-Consent>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Consent SDOHCC-ConsentInformationDisclosure-example-1</b></p><a name=\"SDOHCC-ConsentInformationDisclosure-example-1\"> </a><a name=\"hcSDOHCC-ConsentInformationDisclosure-example-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/us/sdoh-clinicalcare/STU2.3/StructureDefinition-SDOHCC-Consent.html\">SDOHCC Consent</a></p></div><h2>Participants</h2><table class=\"grid\"><tr><td><b>Role</b></td><td><b>Details</b></td></tr><tr><td title=\"Who the consent applies to\">Patient</td><td><a href=\"ig-technical_artifacts-artifacts-example-bh-patient-example.html\">James Wolff</a></td></tr><tr><td title=\"Who manages the consent through its lifecycle.\">Manager</td><td><a href=\"ig-technical_artifacts-artifacts-example-mh-provider-example-1.html\">Florida Mental Health Provider Associates (Healthcare Provider)</a></td></tr></table><p>This consent is made under the regulation <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/consentpolicycodes hipaa-auth}\">HIPAA Authorization</span> .</p><p>The subject has given their consent.</p></div>"
+  ] ;
+  fhir:Consent.status [ fhir:value "active"] ;
+  fhir:Consent.scope [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/consentscope" ] ;
+       fhir:Coding.code [ fhir:value "patient-privacy" ] ;
+       fhir:Coding.display [ fhir:value "Privacy Consent" ]
+     ]
+  ] ;
+  fhir:Consent.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-ActCode" ] ;
+       fhir:Coding.code [ fhir:value "IDSCL" ] ;
+       fhir:Coding.display [ fhir:value "information disclosure" ]
+     ]
+  ] ;
+  fhir:Consent.patient [
+     fhir:link <http://fhir.org/guides/onc/bhp/Patient/bh-patient-example> ;
+     fhir:Reference.reference [ fhir:value "Patient/bh-patient-example" ] ;
+     fhir:Reference.display [ fhir:value "James Wolff" ]
+  ] ;
+  fhir:Consent.dateTime [ fhir:value "2024-02-01"^^xsd:date] ;
+  fhir:Consent.organization [
+     fhir:index 0 ;
+     fhir:link <http://fhir.org/guides/onc/bhp/Organization/mh-provider-example-1> ;
+     fhir:Reference.reference [ fhir:value "Organization/mh-provider-example-1" ]
+  ] ;
+  fhir:Consent.sourceAttachment [
+     fhir:Attachment.contentType [ fhir:value "text/plain" ] ;
+     fhir:Attachment.data [ fhir:value "Tm8gYWN0aXZpdHkgcmVzdHJpY3Rpb24sIHJlZ3VsYXIgZGlldCwgZm9sbG93IHVwIGluIHR3byB0byB0aHJlZSB3ZWVrcyB3aXRoIHByaW1hcnkgY2FyZSBwcm92aWRlci4="^^xsd:base64Binary ]
+  ] ;
+  fhir:Consent.policyRule [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/consentpolicycodes" ] ;
+       fhir:Coding.code [ fhir:value "hipaa-auth" ] ;
+       fhir:Coding.display [ fhir:value "HIPAA Authorization" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Consent/SDOHCC-ConsentInformationDisclosure-example-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

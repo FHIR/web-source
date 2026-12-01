@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Observation xmlns="http://hl7.org/fhir">
+  <id value="bh-grant-info-observation-example-1"/>
+  <meta>
+    <profile value="http://fhir.org/guides/onc/bhp/StructureDefinition/bh-grant-info"/>
+  </meta>
+  <language value="en"/>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Observation bh-grant-info-observation-example-1</b></p><a name="bh-grant-info-observation-example-1"> </a><a name="hcbh-grant-info-observation-example-1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html">Behavioral Health Grant Funding Information</a></p></div><blockquote><p><b>Grant Program ID and Number</b></p><ul><li>program-id: SP-23-004</li><li>grant-number: SP083783-01</li></ul></blockquote><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes funding-program-info}">Program Funding Information</span></p><p><b>code</b>: <span title="Codes:{http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes grant-funding-type}">Behavioral Health Grant Funding Type</span></p><p><b>subject</b>: <a href="ig-technical_artifacts-artifacts-example-bh-patient-example.html">James Wolff</a></p><p><b>effective</b>: 2024-02-01</p><p><b>performer</b>: <a href="ig-technical_artifacts-artifacts-example-mh-provider-example-1.html">Florida Mental Health Provider Associates</a></p><p><b>value</b>: <span title="Codes:{http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes discretionary}">Discretionary Grant Funding</span></p></div>
+  </text>
+  <extension url="http://fhir.org/guides/onc/bhp/StructureDefinition/program-info">
+    <extension url="program-id">
+      <valueString value="SP-23-004"/>
+    </extension>
+    <extension url="grant-number">
+      <valueString value="SP083783-01"/>
+    </extension>
+  </extension>
+  <status value="final"/>
+  <category>
+    <coding>
+      <system value="http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes"/>
+      <code value="funding-program-info"/>
+      <display value="Program Funding Information"/>
+    </coding>
+    <text value="Program Funding Information"/>
+  </category>
+  <code>
+    <coding>
+      <system value="http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes"/>
+      <code value="grant-funding-type"/>
+      <display value="Grant Funding Type"/>
+    </coding>
+    <text value="Behavioral Health Grant Funding Type"/>
+  </code>
+  <subject>
+    <reference value="Patient/bh-patient-example"/>
+    <display value="James Wolff"/>
+  </subject>
+  <effectiveDateTime value="2024-02-01"/>
+  <performer>
+    <reference value="Organization/mh-provider-example-1"/>
+    <display value="Florida Mental Health Provider Associates"/>
+  </performer>
+  <valueCodeableConcept>
+    <coding>
+      <system value="http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes"/>
+      <code value="discretionary"/>
+      <display value="Discretionary Funding"/>
+    </coding>
+    <text value="Discretionary Grant Funding"/>
+  </valueCodeableConcept>
+</Observation>

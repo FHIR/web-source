@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>package:fhir.onc.bhp@0.2.0 | example-bh-grant-info-observation-example-1 - FHIR R4</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <!-- FAVICONS -->
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-144.png" sizes="144x144"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-114.png" sizes="114x114"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-72.png" sizes="72x72"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="static/styles/custom-simplifier-hl7-fhir/images/favicon.png"/>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+    <link href="static/styles/dependencies/bootstrap@3.4.1/bootstrap-fhir.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/jqueryui@1.11.1/jquery-ui.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/prism@1.21.0/prism.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/rendering/rendering.min.css" rel="stylesheet"/>
+
+    <script src="static/styles/dependencies/jquery@3.7.0/jquery.min.js"></script>
+    <script src="static/styles/dependencies/bootstrap@3.4.1/bootstrap.min.js"></script>
+    <script src="static/styles/dependencies/rendering/stu3TreeTable.min.js"></script>
+    <script src="static/styles/dependencies/rendering/baseTreetable.min.js"></script>
+     
+    <!-- HL7 BASE TEMPLATE THEME + FIXES FOR COLLISION WITH SIMPLIFIER STYLE -->
+    <link href="static/styles/custom-simplifier-hl7-fhir/style.css?v=1dd5a428a8fb880" rel="stylesheet"/>
+
+</head>
+
+<body onload="document.body.style.opacity='1'">
+
+    <!-- HEADER -->
+    <div id="segment-header" class="segment">
+        <div class="container">
+
+            <div id="hl7-nav">
+                <a id="hl7-logo" no-external="true" href="http://hl7.org">
+                    <img height="50" alt="Visit the HL7 website" src="static/styles/custom-simplifier-hl7-fhir/images/ONC_Primary-Vertical_Full_Color@4x.png"/>
+                </a>
+            </div>
+
+            <div id="family-nav">
+                <a id="family-logo" no-external="true" href="http://hl7.org/fhir"><img height="50" alt="Visit the FHIR website" src="static/styles/custom-simplifier-hl7-fhir/images/fhir-logo-www.png"/> </a>
+            </div>
+
+            <div id="ig-status">
+                <p>
+                    <span style="font-size:12pt;font-weight:bold">US Behavioral Health Profiles Implementation Guide</span>
+                    <br/>
+                    <span style="display:inline-block;">
+                        0.2.0
+                        <!-- <img alt="TODO:jurisdiction-name" flag" src="static/styles/custom-simplifier-hl7-fhir/images/nl.svg" height="16" title="TODO:jurisdiction-name"/> -->
+                    </span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-navbar" class="segment">
+        <div id="stripe"> </div>
+        <div class="container">
+            <div class="header" role="banner" aria-label="Header">
+                
+
+<nav class="navbar navbar-default" role="navigation">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+
+        </div>
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav">
+
+
+                    <li>
+                        <a href="ig.html">
+                            Table of Contents
+                        </a>
+                    </li>
+
+                        <li>
+                            <a href="ig-home.html">
+                                IG Home
+                            </a>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Background <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-background-uscdi_bh_elements.html">
+                                            USCDI+ BH Elements
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                User Story <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-user_story-summary_story.html">
+                                            Summary Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-full_story.html">
+                                            Full Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-quick_facts.html">
+                                            Quick Facts
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Technical Artifacts <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_examples.html">
+                                            +BH to FHIR Examples
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_profiles.html">
+                                            +BH to FHIR Profiles
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-artifacts.html">
+                                            Artifact Index
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="ig-downloads.html">
+                                Downloads
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-change_log.html">
+                                Change Log
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-license.html">
+                                License
+                            </a>
+                        </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-breadcrumb" class="segment">
+        <div class="container">
+            <ul class="breadcrumb">
+                
+
+<ol class="breadcrumb">
+
+            <li><a href="ig.html">Table of Contents</a></li>
+            <li><span>Technical Artifacts</span></li>
+            <li><a href="ig-technical_artifacts-artifacts.html">Artifact Index</a></li>
+
+    <li class="active">example-bh-grant-info-observation-example-1</li>
+
+</ol>
+
+
+            </ul>
+        </div>
+    </div>
+
+    <a name="top"> </a>
+
+    <!-- MAIN CONTENT -->
+
+    <div id="segment-content" class="segment">
+        <div class="container">
+            <div class="row">
+                <div class="inner-wrapper">
+                    <div class="col-12">
+                        <!--ReleaseHeader--><p id="publish-box">This page is part of the US Behavioral Health Profiles (v0.2.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version in its permanent home (it will always be available at this URL).  For a full list of available versions, see the <a data-no-external="true" href="http://fhir.org/guides/onc/bhp/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+                        
+
+<h2 id="example-observation-bh-grant-info-observation-example">Example Observation: bh-grant-info-observation-example</h2>
+<p></p><div class="cool-tabs">
+  <ul class="nav nav-tabs" role="tablist">
+    <li role="presentation" class="active">
+    <a href="#dda786ed-b772-48f3-8470-574f2eb9eb12" aria-controls="dda786ed-b772-48f3-8470-574f2eb9eb12" role="tab" data-toggle="tab">JSON view</a>
+</li><li role="presentation" class="">
+    <a href="#6a9b6d77-c451-44e0-ad0c-2c4428734db4" aria-controls="6a9b6d77-c451-44e0-ad0c-2c4428734db4" role="tab" data-toggle="tab">XML view</a>
+</li><li role="presentation" class="">
+    <a href="#a07a78db-e460-4d10-838d-41b92d61d367" aria-controls="a07a78db-e460-4d10-838d-41b92d61d367" role="tab" data-toggle="tab">Tree view</a>
+</li><li role="presentation" class="">
+    <a href="#9dddae6c-6d2d-4368-9b56-90de14d91c8b" aria-controls="9dddae6c-6d2d-4368-9b56-90de14d91c8b" role="tab" data-toggle="tab">Table view</a>
+</li>
+  </ul>
+  <div class="tab-content">
+    <div role="tabpanel" class="tab-pane active" id="dda786ed-b772-48f3-8470-574f2eb9eb12">
+    <div class="resource-validation-xml"><div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">resourceType</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Observation</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.id" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">id</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">bh-grant-info-observation-example-1</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.meta" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">meta</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">profile</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="string">"</span><span class="string">http://fhir.org/guides/onc/bhp/StructureDefinition/bh-grant-info</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.extension" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">extension</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">extension</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">url</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">program-id</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">valueString</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">SP-23-004</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">url</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">grant-number</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">valueString</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">SP083783-01</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">url</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://fhir.org/guides/onc/bhp/StructureDefinition/program-info</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.status" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">status</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">final</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.category" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">category</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">funding-program-info</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Program Funding Information</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">text</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Program Funding Information</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.code" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">grant-funding-type</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Grant Funding Type</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">text</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Behavioral Health Grant Funding Type</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.subject" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">subject</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">reference</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Patient/bh-patient-example</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">James Wolff</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.effectiveDateTime" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">effectiveDateTime</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">2024-02-01</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.performer" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">performer</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">reference</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Organization/mh-provider-example-1</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Florida Mental Health Provider Associates</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.valueCodeableConcept" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">valueCodeableConcept</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">discretionary</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Discretionary Funding</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">text</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Discretionary Grant Funding</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+</div><div role="tabpanel" class="tab-pane " id="6a9b6d77-c451-44e0-ad0c-2c4428734db4">
+    <div class="resource-validation-xml"><div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">Observation</a></span> <span class="attr">xmlns</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://hl7.org/fhir</span><span class="symbol">"</span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.id" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">id</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">bh-grant-info-observation-example-1</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.meta" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">meta</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">profile</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://fhir.org/guides/onc/bhp/StructureDefinition/bh-grant-info</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">meta</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.extension" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">extension</a></span> <span class="attr">url</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://fhir.org/guides/onc/bhp/StructureDefinition/program-info</span><span class="symbol">"</span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">extension</a></span> <span class="attr">url</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">program-id</span><span class="symbol">"</span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">valueString</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">SP-23-004</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">extension</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">extension</a></span> <span class="attr">url</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">grant-number</span><span class="symbol">"</span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">valueString</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">SP083783-01</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">extension</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">extension</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.status" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">status</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">final</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.category" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">category</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">funding-program-info</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Program Funding Information</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">text</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Program Funding Information</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">category</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.code" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">code</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">grant-funding-type</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Grant Funding Type</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">text</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Behavioral Health Grant Funding Type</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">code</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.subject" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">subject</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">reference</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Patient/bh-patient-example</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">James Wolff</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">subject</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">effectiveDateTime</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">2024-02-01</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html#Observation.performer" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">performer</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">reference</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Organization/mh-provider-example-1</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Florida Mental Health Provider Associates</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">performer</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">valueCodeableConcept</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">discretionary</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Discretionary Funding</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html" title="Behavioral Health Grant Funding Information&#10;fhir.onc.bhp 0.2.0&#10;StructureDefinition-bh-grant-info.json" target="_blank">text</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Discretionary Grant Funding</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">valueCodeableConcept</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">Observation</span><span class="brace">&gt;</span></div>
+</div>
+</div><div role="tabpanel" class="tab-pane " id="a07a78db-e460-4d10-838d-41b92d61d367">
+    <div class="stu3-treetable" id="ffe69990042545f896fad1a0738798ac" data-level="-1"><div class="treetable-wrapper"><div class="treetable-left-panel"><table class="treetable instance-tree"><tbody><tr data-id="da92eef101d84c7abe15fcd2b89230e4"><td class="instance"><span class="baseIcon primitive"></span><b>Observation</b></td></tr><tr class="collapsed" data-id="c78e808387604f4fba08f4299341ee66" data-parentid="da92eef101d84c7abe15fcd2b89230e4"><td class="instance"><span class="baseIcon primitive"></span><b>id : </b><span>bh-grant-info-observation-example-1</span></td></tr><tr class="collapsed" data-id="a92846437cdd4fc39de7a0973136d90d" data-parentid="da92eef101d84c7abe15fcd2b89230e4"><td class="instance"><span class="baseIcon primitive"></span><b>meta</b></td></tr><tr class="collapsed" data-id="b0cf13bc466443a0a806333d30124404" data-parentid="a92846437cdd4fc39de7a0973136d90d"><td class="instance"><span class="baseIcon primitive"></span><b>profile : </b><span>http://fhir.org/guides/onc/bhp/StructureDefinition/bh-grant-info</span></td></tr><tr class="collapsed" data-id="19eaeff7762c486b9783ecfe47bd4227" data-parentid="da92eef101d84c7abe15fcd2b89230e4"><td class="instance"><span class="baseIcon primitive"></span><b>extension</b></td></tr><tr class="collapsed" data-id="5f85ae6603c9415a99248e3afb2cafd4" data-parentid="19eaeff7762c486b9783ecfe47bd4227"><td class="instance"><span class="baseIcon primitive"></span><b>extension</b></td></tr><tr class="collapsed" data-id="081cd9614a4946838bd4833634fb8996" data-parentid="5f85ae6603c9415a99248e3afb2cafd4"><td class="instance"><span class="baseIcon primitive"></span><b>url : </b><span>program-id</span></td></tr><tr class="collapsed" data-id="2c35c2950c92451f9f4ce7e15bc14b14" data-parentid="5f85ae6603c9415a99248e3afb2cafd4"><td class="instance"><span class="baseIcon primitive"></span><b>value : </b><span>SP-23-004</span></td></tr><tr class="collapsed" data-id="7ba7a2b5e3a94e4ba44963d2a6e6d00e" data-parentid="19eaeff7762c486b9783ecfe47bd4227"><td class="instance"><span class="baseIcon primitive"></span><b>extension</b></td></tr><tr class="collapsed" data-id="156c73360ef942679707f55b13771345" data-parentid="7ba7a2b5e3a94e4ba44963d2a6e6d00e"><td class="instance"><span class="baseIcon primitive"></span><b>url : </b><span>grant-number</span></td></tr><tr class="collapsed" data-id="d6edd43d5d6541309ad658367fc079d7" data-parentid="7ba7a2b5e3a94e4ba44963d2a6e6d00e"><td class="instance"><span class="baseIcon primitive"></span><b>value : </b><span>SP083783-01</span></td></tr><tr class="collapsed" data-id="a7c81ded735044bab684dd058fa4788f" data-parentid="19eaeff7762c486b9783ecfe47bd4227"><td class="instance"><span class="baseIcon primitive"></span><b>url : </b><span>http://fhir.org/guides/onc/bhp/StructureDefinition/program-info</span></td></tr><tr class="collapsed" data-id="96e9014a389a4bfda514f443385f17d2" data-parentid="da92eef101d84c7abe15fcd2b89230e4"><td class="instance"><span class="baseIcon primitive"></span><b>status : </b><span>final</span></td></tr><tr class="collapsed" data-id="dbbb3919265343799df3f801b33a14df" data-parentid="da92eef101d84c7abe15fcd2b89230e4"><td class="instance"><span class="baseIcon primitive"></span><b>category</b></td></tr><tr class="collapsed" data-id="83adffb25a0f4c8fa2020b7aeef2c723" data-parentid="dbbb3919265343799df3f801b33a14df"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="114970914f1849aaa398b72032e88ff2" data-parentid="83adffb25a0f4c8fa2020b7aeef2c723"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</span></td></tr><tr class="collapsed" data-id="28023fa765e9430e88501acbc17e42f1" data-parentid="83adffb25a0f4c8fa2020b7aeef2c723"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>funding-program-info</span></td></tr><tr class="collapsed" data-id="a4cdde4192c74c53bd2eb530a34111a1" data-parentid="83adffb25a0f4c8fa2020b7aeef2c723"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Program Funding Information</span></td></tr><tr class="collapsed" data-id="b86ae0c7b09548dba97cfe5c71ea5b14" data-parentid="dbbb3919265343799df3f801b33a14df"><td class="instance"><span class="baseIcon primitive"></span><b>text : </b><span>Program Funding Information</span></td></tr><tr class="collapsed" data-id="0c75cc4d024f41c4a5dae48b6968446f" data-parentid="da92eef101d84c7abe15fcd2b89230e4"><td class="instance"><span class="baseIcon primitive"></span><b>code</b></td></tr><tr class="collapsed" data-id="c2993ee094204bb7b0a5aad0ade30446" data-parentid="0c75cc4d024f41c4a5dae48b6968446f"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="1a116a1b5e384de7b31d7d4fa04f9ad8" data-parentid="c2993ee094204bb7b0a5aad0ade30446"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</span></td></tr><tr class="collapsed" data-id="552208e563994fa681ba194f205be569" data-parentid="c2993ee094204bb7b0a5aad0ade30446"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>grant-funding-type</span></td></tr><tr class="collapsed" data-id="666504cdbe6844f1b4be4b0fca726cf4" data-parentid="c2993ee094204bb7b0a5aad0ade30446"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Grant Funding Type</span></td></tr><tr class="collapsed" data-id="63389fb48078423394c8f17f569ff138" data-parentid="0c75cc4d024f41c4a5dae48b6968446f"><td class="instance"><span class="baseIcon primitive"></span><b>text : </b><span>Behavioral Health Grant Funding Type</span></td></tr><tr class="collapsed" data-id="acdeee8787434f57b791b06858dd0c60" data-parentid="da92eef101d84c7abe15fcd2b89230e4"><td class="instance"><span class="baseIcon primitive"></span><b>subject</b></td></tr><tr class="collapsed" data-id="f11b5aebffab4fc7b3c90a3a4ae545af" data-parentid="acdeee8787434f57b791b06858dd0c60"><td class="instance"><span class="baseIcon primitive"></span><b>reference : </b><span>Patient/bh-patient-example</span></td></tr><tr class="collapsed" data-id="b0554666cd464e45a1f9c123bacb7bed" data-parentid="acdeee8787434f57b791b06858dd0c60"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>James Wolff</span></td></tr><tr class="collapsed" data-id="5c468c862a6b4477a64dae9d113c46a2" data-parentid="da92eef101d84c7abe15fcd2b89230e4"><td class="instance"><span class="baseIcon primitive"></span><b>effective : </b><span>2024-02-01</span></td></tr><tr class="collapsed" data-id="26af24afc0ac43848be5cb4d4799a67d" data-parentid="da92eef101d84c7abe15fcd2b89230e4"><td class="instance"><span class="baseIcon primitive"></span><b>performer</b></td></tr><tr class="collapsed" data-id="955207db3077427abafd4fff77e8d27f" data-parentid="26af24afc0ac43848be5cb4d4799a67d"><td class="instance"><span class="baseIcon primitive"></span><b>reference : </b><span>Organization/mh-provider-example-1</span></td></tr><tr class="collapsed" data-id="d81c4b08727b409188f25cfe0f2c7954" data-parentid="26af24afc0ac43848be5cb4d4799a67d"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Florida Mental Health Provider Associates</span></td></tr><tr class="collapsed" data-id="aee7b471e2544525bc8305b32e3cd5ca" data-parentid="da92eef101d84c7abe15fcd2b89230e4"><td class="instance"><span class="baseIcon primitive"></span><b>value</b></td></tr><tr class="collapsed" data-id="282c1ceb907f4dd782f70d31d7d2f4b4" data-parentid="aee7b471e2544525bc8305b32e3cd5ca"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="3aff7e43370f45f9953fc21e7fb813ff" data-parentid="282c1ceb907f4dd782f70d31d7d2f4b4"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</span></td></tr><tr class="collapsed" data-id="594dcaf4f13c401ebacafbf16425af0a" data-parentid="282c1ceb907f4dd782f70d31d7d2f4b4"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>discretionary</span></td></tr><tr class="collapsed" data-id="6da71aea3ed14e26a02d32c5958e0e82" data-parentid="282c1ceb907f4dd782f70d31d7d2f4b4"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Discretionary Funding</span></td></tr><tr class="collapsed" data-id="0beef86bdd3d4077b0d12bb3725f3efd" data-parentid="aee7b471e2544525bc8305b32e3cd5ca"><td class="instance"><span class="baseIcon primitive"></span><b>text : </b><span>Discretionary Grant Funding</span></td></tr></tbody></table></div></div></div><script type="text/javascript">
+(function() {
+var isTreetableVisible = document.querySelector(".treetable") != null;
+if (isTreetableVisible) {
+var resourceTreeTableffe69990042545f896fad1a0738798ac = new InstanceTree();
+resourceTreeTableffe69990042545f896fad1a0738798ac.init("ffe69990042545f896fad1a0738798ac");
+}
+})();
+</script>
+</div><div role="tabpanel" class="tab-pane " id="9dddae6c-6d2d-4368-9b56-90de14d91c8b">
+    <div class="path"><table><tbody><tr><td>Observation.<span class="field">id[0]</span></td><td>bh-grant-info-observation-example-1</td></tr><tr><td>Observation.meta[0].<span class="field">profile[0]</span></td><td>http://fhir.org/guides/onc/bhp/StructureDefinition/bh-grant-info</td></tr><tr><td>Observation.extension[0].extension[0].<span class="field">url[0]</span></td><td>program-id</td></tr><tr><td>Observation.extension[0].extension[0].<span class="field">value[0]</span></td><td>SP-23-004</td></tr><tr><td>Observation.extension[0].extension[1].<span class="field">url[0]</span></td><td>grant-number</td></tr><tr><td>Observation.extension[0].extension[1].<span class="field">value[0]</span></td><td>SP083783-01</td></tr><tr><td>Observation.extension[0].<span class="field">url[0]</span></td><td>http://fhir.org/guides/onc/bhp/StructureDefinition/program-info</td></tr><tr><td>Observation.<span class="field">status[0]</span></td><td>final</td></tr><tr><td>Observation.category[0].coding[0].<span class="field">system[0]</span></td><td>http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</td></tr><tr><td>Observation.category[0].coding[0].<span class="field">code[0]</span></td><td>funding-program-info</td></tr><tr><td>Observation.category[0].coding[0].<span class="field">display[0]</span></td><td>Program Funding Information</td></tr><tr><td>Observation.category[0].<span class="field">text[0]</span></td><td>Program Funding Information</td></tr><tr><td>Observation.code[0].coding[0].<span class="field">system[0]</span></td><td>http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</td></tr><tr><td>Observation.code[0].coding[0].<span class="field">code[0]</span></td><td>grant-funding-type</td></tr><tr><td>Observation.code[0].coding[0].<span class="field">display[0]</span></td><td>Grant Funding Type</td></tr><tr><td>Observation.code[0].<span class="field">text[0]</span></td><td>Behavioral Health Grant Funding Type</td></tr><tr><td>Observation.subject[0].<span class="field">reference[0]</span></td><td>Patient/bh-patient-example</td></tr><tr><td>Observation.subject[0].<span class="field">display[0]</span></td><td>James Wolff</td></tr><tr><td>Observation.<span class="field">effective[0]</span></td><td>2024-02-01</td></tr><tr><td>Observation.performer[0].<span class="field">reference[0]</span></td><td>Organization/mh-provider-example-1</td></tr><tr><td>Observation.performer[0].<span class="field">display[0]</span></td><td>Florida Mental Health Provider Associates</td></tr><tr><td>Observation.value[0].coding[0].<span class="field">system[0]</span></td><td>http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</td></tr><tr><td>Observation.value[0].coding[0].<span class="field">code[0]</span></td><td>discretionary</td></tr><tr><td>Observation.value[0].coding[0].<span class="field">display[0]</span></td><td>Discretionary Funding</td></tr><tr><td>Observation.value[0].<span class="field">text[0]</span></td><td>Discretionary Grant Funding</td></tr></tbody></table></div>
+</div>
+  </div>
+</div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a name="bottom"> </a>
+
+    <!-- FOOTER -->
+
+    <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+        <div class="container">  <!-- container -->
+        <div class="inner-wrapper">
+            <p>
+            IG © <span>2026</span> <a style="color:var(--footer-hyperlink-text-color)" href=""></a>.  Package package:fhir.onc.bhp@0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="https://hl7.org/fhir/R4">FHIR R4</a>. Generated
+            <span title="&lt;time datetime='2026-10-12T12:11:42.4784895+00:00'&gt;10/12/2026 12:11:42 PM +00:00&lt;/time&gt;">
+                <span>2026-10-12</span>
+            </span>
+            <br/>
+            <span style="color: var(--footer-highlight-text-color)">
+                Links: 
+                <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                <!-- FROM HL7 FHIR BASE TEMPLATE -->
+                <a style="color:var(--footer-hyperlink-text-color)" href="https://fhir.org/guides/onc/bhp/history.html">Version History</a> |
+                <a style="color:var(--footer-hyperlink-text-color)" target="_blank" href="https://github.com/HL7/us-behavioral-health-profiles/issues/new">Propose a change</a>
+            </span>
+            </p>
+        </div>  <!-- /inner-wrapper -->
+        </div>  <!-- /container -->
+    </div>  <!-- /segment-footer -->
+
+    <div id="segment-post-footer" class="segment hidden">
+        <div class="container">
+
+        </div>
+    </div>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+
+    <script src="static/styles/dependencies/prism@1.21.0/prism.min.js"></script>
+    <script src="static/styles/dependencies/anchorjs@4.1.0/anchor.min.js"></script>
+    <script src="static/styles/dependencies/clipboard@2.0.0/clipboard.min.js"></script>
+
+    <script type="text/javascript">
+        anchors.options.visible = 'hover'
+        anchors.add()
+
+        // IP statements' "Show Usage" (scripts/build_ip_statements.py): Simplifier
+        // strips inline onClick from page content, so the handler lives here.
+        $(document).on('click', '[id^="ipp_"]', function () {
+            $('#ipp2_' + this.id.slice(4)).show();
+            $(this).hide();
+        });
+    </script>
+
+    <!-- HL7 BASE TEMPLATE CUSTOM JS + FIXES FOR COLLISIONS WITH SIMPLIFIER STYLE -->
+    <script src="static/styles/dependencies/hl7-custom/custom.js"></script>
+
+
+    <!-- IMAGES REFERENCED FROM CSS -->
+    <style>
+
+        a[href$=".sch"]:after, a[href$=".xlsx"]:after, a[href$=".zip"]:after, a[href$=".tgz"]:after, a[href$=".xml"]:not([no-download^="true"]):after, a[href$=".json"]:not([no-download^="true"]):after, a[href$=".csv"]:after, a[href$=".ttl"]:not([no-download^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/download.png);
+        }
+
+        p a[href^="http://"]:not([no-external^="true"]):after, p a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        li a[href^="http://"]:not([no-external^="true"]):after, li a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        .btn-copy {
+            background-image: url('static/styles/custom-simplifier-hl7-fhir/images/noun_copy to clipboard_1669410.png');
+        }
+
+        .watermark {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/watermark.png);
+        }
+
+        li.nselected {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/strip.png);
+        }
+
+        .dragon::before {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/dragon.png);
+        }
+
+        a.to-top {
+            background: url(static/styles/custom-simplifier-hl7-fhir/images/theme/up.png) no-repeat;
+        }
+
+    </style>
+
+</body>
+</html>

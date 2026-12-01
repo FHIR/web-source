@@ -1,0 +1,73 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/CareTeam/bh-care-team-example-1> a fhir:CareTeam ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "bh-care-team-example-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.org/fhir/us/core/StructureDefinition/us-core-careteam|6.1.0" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.org/fhir/us/core/StructureDefinition/us-core-careteam|6.1.0>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CareTeam bh-care-team-example-1</b></p><a name=\"bh-care-team-example-1\"> </a><a name=\"hcbh-care-team-example-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/us/core/STU6.1/StructureDefinition-us-core-careteam.html\">US Core CareTeam Profile</a> version: 6.1.0</p></div><p><b>status</b>: Active</p><p><b>name</b>: Example CareTeam</p><p><b>subject</b>: <a href=\"ig-technical_artifacts-artifacts-example-bh-patient-example.html\">James Wolff</a></p><blockquote><p><b>participant</b></p><p><b>role</b>: <span title=\"Codes:{http://snomed.info/sct 309339007}\">Adult intensive care specialist (occupation)</span></p><p><b>member</b>: <a href=\"ig-technical_artifacts-artifacts-example-ed-physician-example-1.html\">Wise Owl, MD</a></p></blockquote><blockquote><p><b>participant</b></p><p><b>role</b>: <span title=\"Codes:{http://snomed.info/sct 310190000}\">Mental health counselor (occupation)</span></p><p><b>member</b>: <a href=\"ig-technical_artifacts-artifacts-example-mental-health-provider-example-1.html\">Dr. Lazslo Cravensworth</a></p></blockquote></div>"
+  ] ;
+  fhir:CareTeam.status [ fhir:value "active"] ;
+  fhir:CareTeam.name [ fhir:value "Example CareTeam"] ;
+  fhir:CareTeam.subject [
+     fhir:link <http://fhir.org/guides/onc/bhp/Patient/bh-patient-example> ;
+     fhir:Reference.reference [ fhir:value "Patient/bh-patient-example" ] ;
+     fhir:Reference.display [ fhir:value "James Wolff" ]
+  ] ;
+  fhir:CareTeam.participant [
+     fhir:index -1 ;
+     fhir:CareTeam.participant.role [
+       fhir:index -1 ;
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         a sct:309339007 ;
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.code [ fhir:value "309339007" ] ;
+         fhir:Coding.display [ fhir:value "Adult intensive care specialist (occupation)" ]
+       ]
+     ] ;
+     fhir:CareTeam.participant.member [
+       fhir:link <http://fhir.org/guides/onc/bhp/Practitioner/ed-physician-example-1> ;
+       fhir:Reference.reference [ fhir:value "Practitioner/ed-physician-example-1" ] ;
+       fhir:Reference.display [ fhir:value "Wise Owl, MD" ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:CareTeam.participant.role [
+       fhir:index -1 ;
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         a sct:310190000 ;
+         fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+         fhir:Coding.code [ fhir:value "310190000" ] ;
+         fhir:Coding.display [ fhir:value "Mental health counselor (occupation)" ]
+       ]
+     ] ;
+     fhir:CareTeam.participant.member [
+       fhir:link <http://fhir.org/guides/onc/bhp/Practitioner/mental-health-provider-example-1> ;
+       fhir:Reference.reference [ fhir:value "Practitioner/mental-health-provider-example-1" ] ;
+       fhir:Reference.display [ fhir:value "Dr. Lazslo Cravensworth" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/CareTeam/bh-care-team-example-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

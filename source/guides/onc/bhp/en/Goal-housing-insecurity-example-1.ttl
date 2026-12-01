@@ -1,0 +1,87 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix loinc: <http://loinc.org/rdf#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Goal/housing-insecurity-example-1> a fhir:Goal ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "housing-insecurity-example-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.org/fhir/us/sdoh-clinicalcare/StructureDefinition/SDOHCC-Goal" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.org/fhir/us/sdoh-clinicalcare/StructureDefinition/SDOHCC-Goal>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Goal housing-insecurity-example-1</b></p><a name=\"housing-insecurity-example-1\"> </a><a name=\"hchousing-insecurity-example-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/us/sdoh-clinicalcare/STU2.3/StructureDefinition-SDOHCC-Goal.html\">SDOHCC Goal</a></p></div><p><b>lifecycleStatus</b>: Active</p><p><b>achievementStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/goal-achievement improving}\">Improving</span></p><p><b>category</b>: <span title=\"Codes:{http://hl7.org/fhir/us/sdoh-clinicalcare/CodeSystem/SDOHCC-CodeSystemTemporaryCodes housing-instability}\">Housing Instability</span></p><p><b>description</b>: <span title=\"Codes:{http://snomed.info/sct 611211000124100}\">Housing security (finding)</span></p><p><b>subject</b>: <a href=\"ig-technical_artifacts-artifacts-example-bh-patient-example.html\">James Wolff</a></p><h3>Targets</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Measure</b></td><td><b>Detail[x]</b></td><td><b>Due[x]</b></td></tr><tr><td style=\"display: none\">*</td><td><span title=\"Codes:{http://loinc.org 93033-9}\">Are you worried about losing your housing [PRAPARE]</span></td><td><span title=\"Codes:{http://loinc.org LA33-6}\">Yes</span></td><td>2024-12-10</td></tr></table><p><b>statusDate</b>: 2024-02-01</p></div>"
+  ] ;
+  fhir:Goal.lifecycleStatus [ fhir:value "active"] ;
+  fhir:Goal.achievementStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/goal-achievement" ] ;
+       fhir:Coding.code [ fhir:value "improving" ] ;
+       fhir:Coding.display [ fhir:value "Improving" ]
+     ]
+  ] ;
+  fhir:Goal.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://hl7.org/fhir/us/sdoh-clinicalcare/CodeSystem/SDOHCC-CodeSystemTemporaryCodes" ] ;
+       fhir:Coding.code [ fhir:value "housing-instability" ] ;
+       fhir:Coding.display [ fhir:value "Housing Instability" ]
+     ]
+  ] ;
+  fhir:Goal.description [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:611211000124100 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "611211000124100" ] ;
+       fhir:Coding.display [ fhir:value "Housing security (finding)" ]
+     ]
+  ] ;
+  fhir:Goal.subject [
+     fhir:link <http://fhir.org/guides/onc/bhp/Patient/bh-patient-example> ;
+     fhir:Reference.reference [ fhir:value "Patient/bh-patient-example" ] ;
+     fhir:Reference.display [ fhir:value "James Wolff" ]
+  ] ;
+  fhir:Goal.target [
+     fhir:index -1 ;
+     fhir:Goal.target.measure [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         a loinc:93033-9 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "93033-9" ] ;
+         fhir:Coding.display [ fhir:value "Are you worried about losing your housing [PRAPARE]" ]
+       ]
+     ] ;
+     fhir:Goal.target.detailCodeableConcept [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         a loinc:LA33-6 ;
+         fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+         fhir:Coding.code [ fhir:value "LA33-6" ] ;
+         fhir:Coding.display [ fhir:value "Yes" ]
+       ]
+     ] ;
+     fhir:Goal.target.dueDate [ fhir:value "2024-12-10"^^xsd:date ]
+  ] ;
+  fhir:Goal.statusDate [ fhir:value "2024-02-01"^^xsd:date] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Goal/housing-insecurity-example-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

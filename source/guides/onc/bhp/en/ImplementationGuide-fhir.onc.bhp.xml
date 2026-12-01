@@ -1,0 +1,1796 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ImplementationGuide xmlns="http://hl7.org/fhir">
+  <id value="fhir.onc.bhp"/>
+  <language value="en"/>
+  <text>
+    <status value="generated"/><div xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en"><p class="res-header-id"><b>Generated Narrative: ImplementationGuide fhir.onc.bhp</b></p><a name="fhir.onc.bhp"> </a><a name="hcfhir.onc.bhp"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p></div><h2>FhirGuidesOncBhp</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.org/guides/onc/bhp/ImplementationGuide/fhir.onc.bhp</pre><div><p>US Behavioral Health Profiles Implementation Guide</p>
+</div></div>
+  </text>
+  <extension url="http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.identifier">
+    <valueIdentifier>
+      <system value="urn:ietf:rfc:3986"/>
+      <value value="urn:oid:2.16.840.1.113883.4.642.40.1001"/>
+    </valueIdentifier>
+  </extension>
+  <url value="http://fhir.org/guides/onc/bhp/ImplementationGuide/fhir.onc.bhp"/>
+  <version value="0.2.0"/>
+  <name value="FhirGuidesOncBhp"/>
+  <title value="US Behavioral Health Profiles Implementation Guide"/>
+  <status value="active"/>
+  <date value="2026-12-01T21:34:22+11:00"/>
+  <publisher value="ONC"/>
+  <contact>
+    <name value="ONC"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.healthit.gov/"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="info@healthit.gov"/>
+    </telecom>
+  </contact>
+  <description value="US Behavioral Health Profiles Implementation Guide"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="US"/>
+      <display value="United States of America"/>
+    </coding>
+  </jurisdiction>
+  <packageId value="fhir.onc.bhp"/>
+  <license value="CC0-1.0"/>
+  <fhirVersion value="4.0.1"/>
+  <dependsOn id="hl7tx">
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on HL7 Terminology"/>
+    </extension>
+    <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
+    <packageId value="hl7.terminology.r4"/>
+    <version value="7.5.0"/>
+  </dependsOn>
+  <dependsOn id="hl7ext">
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on the HL7 Extension Pack"/>
+    </extension>
+    <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
+    <packageId value="hl7.fhir.uv.extensions.r4"/>
+    <version value="5.4.1"/>
+  </dependsOn>
+  <dependsOn id="hl7_fhir_us_core">
+    <uri value="http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core"/>
+    <packageId value="hl7.fhir.us.core"/>
+    <version value="6.1.0"/>
+  </dependsOn>
+  <dependsOn id="hl7_fhir_us_sdoh_clinicalcare">
+    <uri value="http://hl7.org/fhir/us/sdoh-clinicalcare/ImplementationGuide/hl7.fhir.us.sdoh-clinicalcare"/>
+    <packageId value="hl7.fhir.us.sdoh-clinicalcare"/>
+    <version value="2.3.0"/>
+  </dependsOn>
+  <dependsOn id="hl7_fhir_us_military_service">
+    <uri value="http://hl7.org/fhir/us/military-service/ImplementationGuide/hl7.fhir.us.military-service"/>
+    <packageId value="hl7.fhir.us.military-service"/>
+    <version value="1.0.0"/>
+  </dependsOn>
+  <definition>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters">
+      <valueReference>
+        <reference value="Parameters/expansion-parameters"/>
+      </valueReference>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
+      <valueCode value="hl7.fhir.uv.tools.r4#1.3.1"/>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="copyrightyear"/>
+      </extension>
+      <extension url="value">
+        <valueString value="2026+"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="releaselabel"/>
+      </extension>
+      <extension url="value">
+        <valueString value="trial-use"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="auto-oid-root"/>
+      </extension>
+      <extension url="value">
+        <valueString value="2.16.840.1.113883.4.642.40.1001"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="pin-canonicals"/>
+      </extension>
+      <extension url="value">
+        <valueString value="pin-all"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-expansion-params"/>
+      </extension>
+      <extension url="value">
+        <valueString value="../../input/_resources/exp-params.json"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="display-warnings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="no-cibuild-issues"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="suppress-mappings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="*"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="autoload-resources"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-liquid-template"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-liquid-template"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-qa"/>
+      </extension>
+      <extension url="value">
+        <valueString value="temp/qa"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-temp"/>
+      </extension>
+      <extension url="value">
+        <valueString value="temp/pages"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-output"/>
+      </extension>
+      <extension url="value">
+        <valueString value="output"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-suppressed-warnings"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/ignoreWarnings.txt"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-history"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://fhir.org/guides/onc/bhp/history.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="template-html"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template-page.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="template-md"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template-page-md.html"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-contact"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-context"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-copyright"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-jurisdiction"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-license"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-publisher"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-version"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="apply-wg"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="active-tables"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="fmm-definition"/>
+      </extension>
+      <extension url="value">
+        <valueString value="http://hl7.org/fhir/versions.html#maturity"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="propagate-status"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="excludelogbinaryformat"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="tabbed-snapshots"/>
+      </extension>
+      <extension url="value">
+        <valueString value="true"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="i18n-default-lang"/>
+      </extension>
+      <extension url="value">
+        <valueString value="en"/>
+      </extension>
+    </extension>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="RelatedPerson"/>
+      </extension>
+      <reference>
+        <reference value="RelatedPerson/adult-child-relatedperson-example-1"/>
+      </reference>
+      <name value="adult-child-relatedperson-example"/>
+      <description value="Example of patient related person"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/ace-example-1"/>
+      </reference>
+      <name value="Adverse Childhood Experiences (ACEs) Assessment"/>
+      <description value="Example of a mental trauma or PTSD assessment/screening"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/alcohol-use-identification-test-1"/>
+      </reference>
+      <name value="Alcohol Use Disorder Identification Test - Consumption [AUDIT-C]"/>
+      <description value="Example of patient alcohol abuse health status assessment/screening"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/alcohol-prevetion-education-example-1"/>
+      </reference>
+      <name value="alcohol-prevention-edu-example"/>
+      <description value="Example of patient alcohol cessation education"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/anxiety-assessment-observation-example-1"/>
+      </reference>
+      <name value="anxiety-assessment-obs-example"/>
+      <description value="Example of patient anxiety assessment/screening"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="MedicationRequest"/>
+      </extension>
+      <reference>
+        <reference value="MedicationRequest/ativan-discharge-med-example-1"/>
+      </reference>
+      <name value="ativan-discharge-example"/>
+      <description value="Example of discharge medication order of ativan"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/average-blood-pressure-example-1"/>
+      </reference>
+      <name value="average-bp-example"/>
+      <description value="Example of patient average blood pressure"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/barthel-index-functional-status-example-1"/>
+      </reference>
+      <name value="barthel-index-example"/>
+      <description value="Example of patient barthel index functional status (panel)"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/bh-grant-info"/>
+      </reference>
+      <name value="Behavioral Health Grant Funding Information"/>
+      <description value="This profile defines the structure and terminology for Observations related to Program ID, number, and funding type. Feedback is requested throughout this profile, specifically do standard concepts exist for .category, .code, and .value[x]? Also, use of a complex extension to represent both grant number and program ID."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/bh-funding-type-codes"/>
+      </reference>
+      <name value="Behavioral Health Program Funding Type Codes"/>
+      <description value="This CodeSystem defines coded concepts pertaining to a Behavioral Health program/grant."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/bh-funding-types"/>
+      </reference>
+      <name value="Behavioral Health Program Funding Types"/>
+      <description value="This ValueSet defines coded concepts pertaining to a Behavioral Health program/grant."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Medication"/>
+      </extension>
+      <reference>
+        <reference value="Medication/benzo-medication-example-1"/>
+      </reference>
+      <name value="benzo-medication-example"/>
+      <description value="Example of patient benzo medication"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="MedicationRequest"/>
+      </extension>
+      <reference>
+        <reference value="MedicationRequest/benzo-order-example-1"/>
+      </reference>
+      <name value="benzo-order-example"/>
+      <description value="Example of patient benzo medication order from ED setting"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/bh-grant-info-observation-example-1"/>
+      </reference>
+      <name value="bh-grant-info-obs-example"/>
+      <description value="Example of patient observation"/>
+      <exampleCanonical value="http://fhir.org/guides/onc/bhp/StructureDefinition/bh-grant-info|0.2.0"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/bh-prevention-education-program-example-1"/>
+      </reference>
+      <name value="bh-prevention-edu-example"/>
+      <description value="Example of education service provided to patient"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/blood-pressure-example-1"/>
+      </reference>
+      <name value="blood-pressure-example"/>
+      <description value="Example of patient systolic and diastolic blood pressure measurements"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="MedicationRequest"/>
+      </extension>
+      <reference>
+        <reference value="MedicationRequest/bupropion-discharge-med-example-1"/>
+      </reference>
+      <name value="bupropion-discharge-example"/>
+      <description value="Example of discharge medication order of bupropion"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="MedicationDispense"/>
+      </extension>
+      <reference>
+        <reference value="MedicationDispense/bupropion-dispense-example-1"/>
+      </reference>
+      <name value="bupropion-dispense-example"/>
+      <description value="Example of patient bupropion dispensed from a community health center pharmacy"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CareTeam"/>
+      </extension>
+      <reference>
+        <reference value="CareTeam/bh-care-team-example-1"/>
+      </reference>
+      <name value="care-team-example"/>
+      <description value="Example of a mental health counselor as part of the care team"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/chest-pain-condition-example-1"/>
+      </reference>
+      <name value="chest-pain-example"/>
+      <description value="Example of patient chest pain"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/C-SSRS-example-1"/>
+      </reference>
+      <name value="Columbia-Suicide Severity Rating Scale (C-SSRS)"/>
+      <description value="Example of suicide risk assessment/screening"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/disability-status-observation-example-1"/>
+      </reference>
+      <name value="Comprehensive Universal Behavior Health Screen (CUBS)©"/>
+      <description value="Example of disability status health status assessment/screening"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Consent"/>
+      </extension>
+      <reference>
+        <reference value="Consent/SDOHCC-ConsentInformationDisclosure-example-1"/>
+      </reference>
+      <name value="consent-disclosure-example"/>
+      <description value="Example of patient HIPAA consent form for mental health providers (custodian). The consent (PDF form) content is encoded (base64)"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/depression-condition-example-1"/>
+      </reference>
+      <name value="depression-example"/>
+      <description value="Example of patient depression"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/diabetes-condition-example-1"/>
+      </reference>
+      <name value="diabetes-example"/>
+      <description value="Example of patient diabetes"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/discharge-encounter-example-3"/>
+      </reference>
+      <name value="discharge-encounter-example"/>
+      <description value="Example of patient discharge encounter"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/ed-encounter-example-1"/>
+      </reference>
+      <name value="ed-encounter-example"/>
+      <description value="Example of patient emergency room encounter"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Location"/>
+      </extension>
+      <reference>
+        <reference value="Location/ed-location-example-1"/>
+      </reference>
+      <name value="ed-location-example"/>
+      <description value="Example of emergency dept. location"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/ekg-observation-example-1"/>
+      </reference>
+      <name value="ekg-obs-example"/>
+      <description value="Example of patient ekg test result"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DiagnosticReport"/>
+      </extension>
+      <reference>
+        <reference value="DiagnosticReport/ekg-impression-report-example-1"/>
+      </reference>
+      <name value="ekg-report-example"/>
+      <description value="Example of patient ekg impression"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="AdverseEvent"/>
+      </extension>
+      <reference>
+        <reference value="AdverseEvent/fall-adverse-event-example-1"/>
+      </reference>
+      <name value="fall-adverse-event-example-1"/>
+      <description value="Example of a patient fall recorded as an adverse event"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Organization"/>
+      </extension>
+      <reference>
+        <reference value="Organization/fl-medicaid-example-1"/>
+      </reference>
+      <name value="fl-medicaid-example"/>
+      <description value="Example of Florida Medicaid (organization) - MyACCESS"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Immunization"/>
+      </extension>
+      <reference>
+        <reference value="Immunization/flu-vaccine-example-1"/>
+      </reference>
+      <name value="flu-vaccine-example"/>
+      <description value="Example of patient flu vaccine (immunization)"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Goal"/>
+      </extension>
+      <reference>
+        <reference value="Goal/food-insecurity-example-1"/>
+      </reference>
+      <name value="food-insecurity-example"/>
+      <description value="Example of food insecurity (goal)"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/program-info"/>
+      </reference>
+      <name value="Grant Program ID and Number"/>
+      <description value="This complex extension defines the representation of Grant Program ID as well as grant number."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/grief-condition-example-1"/>
+      </reference>
+      <name value="grief-example"/>
+      <description value="Example of patient history of grief"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/harm-reduction-example-1"/>
+      </reference>
+      <name value="harm-reduction-activities-example"/>
+      <description value="Example of patient harm reduction program"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/heart-rate-example-1"/>
+      </reference>
+      <name value="heart-rate-example"/>
+      <description value="Example of patient heart rate"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/height-example-1"/>
+      </reference>
+      <name value="height-example"/>
+      <description value="Example of patient body height"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/hemoglobin-a1c-example-1"/>
+      </reference>
+      <name value="hemoglobin-a1c-example"/>
+      <description value="Example of Hemoglobin A1c test result"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Goal"/>
+      </extension>
+      <reference>
+        <reference value="Goal/housing-insecurity-example-1"/>
+      </reference>
+      <name value="housing-insecurity-example"/>
+      <description value="Example of housing insecurity (goal)"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/hark-example-1"/>
+      </reference>
+      <name value="Humiliation, Afraid, Rape, and Kick questionnaire (HARK)"/>
+      <description value="Example of interpersonal violence assessment/screening"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Coverage"/>
+      </extension>
+      <reference>
+        <reference value="Coverage/medicaid-coverage-example-1"/>
+      </reference>
+      <name value="medicaid-coverage-example"/>
+      <description value="Example of patient Medicaid coverage"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/mental-health-clinical-note-types"/>
+      </reference>
+      <name value="Mental Health Clinical Note Types"/>
+      <description value="This ValueSet defines the LOINC codes for Mental Health Clinical Note types."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mental-health-clinical-notes"/>
+      </reference>
+      <name value="Mental Health Clinical Notes"/>
+      <description value="This profile on US Core DocumentReference constrains type to be of five allowable mental health clinical note types via binding to Mental Health Clinical Notes (ValueSet)"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DocumentReference"/>
+      </extension>
+      <reference>
+        <reference value="DocumentReference/mental-health-consult-note-example-1"/>
+      </reference>
+      <name value="mental-health-consult-example"/>
+      <description value="Example of a mental health consult note. Clinical details of note content are encoded (base64)"/>
+      <exampleCanonical value="http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DocumentReference"/>
+      </extension>
+      <reference>
+        <reference value="DocumentReference/mental-health-discharge-summary-example-1"/>
+      </reference>
+      <name value="mental-health-discharge-example"/>
+      <description value="Example of a mental health dsicharge summary note. Clinical details of note content are encoded (base64)"/>
+      <exampleCanonical value="http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DocumentReference"/>
+      </extension>
+      <reference>
+        <reference value="DocumentReference/mental-health-hx-physical-example-1"/>
+      </reference>
+      <name value="mental-health-physical-note-example"/>
+      <description value="Example of a mental health history and physical note. Clinical details of note content are encoded (base64)"/>
+      <exampleCanonical value="http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DocumentReference"/>
+      </extension>
+      <reference>
+        <reference value="DocumentReference/mental-health-procedure-example-1"/>
+      </reference>
+      <name value="mental-health-procedure-note-example"/>
+      <description value="Example of a mental health procedure note. Clinical details of note content are encoded (base64)"/>
+      <exampleCanonical value="http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="DocumentReference"/>
+      </extension>
+      <reference>
+        <reference value="DocumentReference/mental-health-progress-example-1"/>
+      </reference>
+      <name value="mental-health-progress-note-example"/>
+      <description value="Example of a mental health progress note. Clinical details of note content are encoded (base64)"/>
+      <exampleCanonical value="http://fhir.org/guides/onc/bhp/StructureDefinition/mental-health-clinical-notes|0.2.0"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/mental-health-provider-example-1"/>
+      </reference>
+      <name value="mental-health-provider-example"/>
+      <description value="Example of mental health provider"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="MedicationRequest"/>
+      </extension>
+      <reference>
+        <reference value="MedicationRequest/metformin-discharge-med-example-1"/>
+      </reference>
+      <name value="metformin-discharge-example"/>
+      <description value="Example of discharge medication order of metformin"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Organization"/>
+      </extension>
+      <reference>
+        <reference value="Organization/mh-provider-example-1"/>
+      </reference>
+      <name value="mh-provider-example"/>
+      <description value="Example of patient mental health provider"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/cognitive-status-observation-example-3"/>
+      </reference>
+      <name value="Mini-Mental State Examination [MMSE]"/>
+      <description value="Example of a mental/cognitive health status assessment/screening"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/no-morphine-preference-observation-example-1"/>
+      </reference>
+      <name value="no-morphine-preference-obs-example"/>
+      <description value="Example of patient treatment preference for no morphine"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/non-smoker-example-1"/>
+      </reference>
+      <name value="non-smoker-example"/>
+      <description value="Example of patient smoking status"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/obs-encounter-example-2"/>
+      </reference>
+      <name value="obs-encounter-example"/>
+      <description value="Example of patient observation encounter"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Location"/>
+      </extension>
+      <reference>
+        <reference value="Location/obs-location-example-1"/>
+      </reference>
+      <name value="obs-location-example"/>
+      <description value="Example of patient observation"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/oxygen-saturation-example-1"/>
+      </reference>
+      <name value="oxygen-saturation-example"/>
+      <description value="Example of patient oxygen saturation"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/panic-attack-condition-example-1"/>
+      </reference>
+      <name value="panic-attack-example"/>
+      <description value="Example of patients panic attack condition"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="MedicationRequest"/>
+      </extension>
+      <reference>
+        <reference value="MedicationRequest/paroxetine-discharge-med-example-1"/>
+      </reference>
+      <name value="paroxetine-discharge-example"/>
+      <description value="Example of discharge medication order of paroxetine. This example includes a US Core 7.0.0 MedicationAdherence extension"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/phq-9-example-1"/>
+      </reference>
+      <name value="Patient Health Questionnaire-9 (PHQ-9)"/>
+      <description value="Example of a depression assessment/screening"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/bh-patient-example"/>
+      </reference>
+      <name value="patient-example"/>
+      <description value="Example of patient demographic information, which includes Veteran Status (missing from narrative)"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/pcp-encounter-example-4"/>
+      </reference>
+      <name value="pcp-encounter-example"/>
+      <description value="Example of patient ambulatory encounter with primary care provider"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/pcp-provider-example-1"/>
+      </reference>
+      <name value="pcp-provider-example"/>
+      <description value="Example of Primary Care Provider"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="AllergyIntolerance"/>
+      </extension>
+      <reference>
+        <reference value="AllergyIntolerance/peanut-allergy-example-1"/>
+      </reference>
+      <name value="peanut-allergy-example"/>
+      <description value="Example of patient documented peanut allergy"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="AllergyIntolerance"/>
+      </extension>
+      <reference>
+        <reference value="AllergyIntolerance/penicillin-allergy-example-1"/>
+      </reference>
+      <name value="penicillin-allergy-example"/>
+      <description value="Example of patient documented penicillin allergy"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/ed-physician-example-1"/>
+      </reference>
+      <name value="physician-example"/>
+      <description value="Example of emergency room physician care team member"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/BHP-QuestionnaireResponsePRAPAREExample-1"/>
+      </reference>
+      <name value="prapare-questionnaireresponse-example"/>
+      <description value="Example of SDOH assessment/screening"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/pregnancy-status-example-1"/>
+      </reference>
+      <name value="pregnancy-example"/>
+      <description value="Example of patient pregnancy status"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/provider-preference-observation-example-2"/>
+      </reference>
+      <name value="provider-preference-obs-example"/>
+      <description value="Example of patient preference for healthcare professiona"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/respiratory-rate-example-1"/>
+      </reference>
+      <name value="respiratory-rate-example"/>
+      <description value="Example of patient respiratory rate"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/sdoh-referral-example-1"/>
+      </reference>
+      <name value="sdoh-referral-example"/>
+      <description value="Example of patient referral to a peer coaching program"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Goal"/>
+      </extension>
+      <reference>
+        <reference value="Goal/social-connection-example-1"/>
+      </reference>
+      <name value="social-connection-example"/>
+      <description value="Example of an improving patient goal improve toward adequate social participation"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/substance-abuse-condition-example-1"/>
+      </reference>
+      <name value="substance-abuse-example"/>
+      <description value="Example of patient history of substance use"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/temperature-example-1"/>
+      </reference>
+      <name value="temperature-example"/>
+      <description value="Example of patient body temperature"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Goal"/>
+      </extension>
+      <reference>
+        <reference value="Goal/transportation-insecurity-example-1"/>
+      </reference>
+      <name value="transportation-insecurity-example"/>
+      <description value="Example of transportation insecurity (goal)"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/usual-work-example-1"/>
+      </reference>
+      <name value="usual-work-example-1"/>
+      <description value="Example of a patient's usual work (occupation history)"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/weight-example-1"/>
+      </reference>
+      <name value="weight-example"/>
+      <description value="Example of patient's weight"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <page>
+      <nameUrl value="toc.html"/>
+      <title value="Table of Contents"/>
+      <generation value="html"/>
+      <page>
+        <nameUrl value="index.html"/>
+        <title value="Home"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig.html"/>
+        <title value="Ig"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-background.html"/>
+        <title value="Ig Background"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-background-uscdi_bh_elements.html"/>
+        <title value="Ig Background Uscdi Bh Elements"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-change_log.html"/>
+        <title value="Ig Change Log"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-downloads.html"/>
+        <title value="Ig Downloads"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-home.html"/>
+        <title value="Ig Home"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-license.html"/>
+        <title value="Ig License"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-scope_and_usage.html"/>
+        <title value="Ig Scope and Usage"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts.html"/>
+        <title value="Ig Technical Artifacts"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts.html"/>
+        <title value="Ig Technical Artifacts Artifacts"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-codesystem-bh-funding-type-codes.html"/>
+        <title value="Ig Technical Artifacts Artifacts Codesystem Bh Funding Type Codes"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-codesystem-index.html"/>
+        <title value="Ig Technical Artifacts Artifacts Codesystem Index"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-ace-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Ace Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-adult-child-relatedperson-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Adult Child Relatedperson Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-alcohol-prevetion-education-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Alcohol Prevetion Education Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-alcohol-use-identification-test-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Alcohol Use Identification Test 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-anxiety-assessment-observation-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Anxiety Assessment Observation Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-ativan-discharge-med-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Ativan Discharge Med Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-average-blood-pressure-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Average Blood Pressure Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-barthel-index-functional-status-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Barthel Index Functional Status Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-benzo-medication-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Benzo Medication Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-benzo-order-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Benzo Order Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-bh-care-team-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Bh Care Team Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-bh-grant-info-observation-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Bh Grant Info Observation Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-bh-patient-example.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Bh Patient Example"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-bh-prevention-education-program-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Bh Prevention Education Program Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-BHP-QuestionnaireResponsePRAPAREExample-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example BHP Questionnaire Response PRAPARE Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-blood-pressure-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Blood Pressure Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-bupropion-discharge-med-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Bupropion Discharge Med Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-bupropion-dispense-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Bupropion Dispense Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-C-SSRS-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example C SSRS Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-chest-pain-condition-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Chest Pain Condition Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-cognitive-status-observation-example-3.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Cognitive Status Observation Example 3"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-depression-condition-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Depression Condition Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-diabetes-condition-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Diabetes Condition Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-disability-status-observation-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Disability Status Observation Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-discharge-encounter-example-3.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Discharge Encounter Example 3"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-ed-encounter-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Ed Encounter Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-ed-location-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Ed Location Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-ed-physician-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Ed Physician Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-ekg-impression-report-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Ekg Impression Report Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-ekg-observation-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Ekg Observation Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-fall-adverse-event-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Fall Adverse Event Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-fl-medicaid-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Fl Medicaid Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-flu-vaccine-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Flu Vaccine Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-food-insecurity-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Food Insecurity Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-grief-condition-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Grief Condition Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-hark-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Hark Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-harm-reduction-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Harm Reduction Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-heart-rate-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Heart Rate Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-height-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Height Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-hemoglobin-a1c-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Hemoglobin a 1 C Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-housing-insecurity-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Housing Insecurity Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-medicaid-coverage-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Medicaid Coverage Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-mental-health-consult-note-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Mental Health Consult Note Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-mental-health-discharge-summary-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Mental Health Discharge Summary Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-mental-health-hx-physical-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Mental Health Hx Physical Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-mental-health-procedure-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Mental Health Procedure Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-mental-health-progress-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Mental Health Progress Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-mental-health-provider-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Mental Health Provider Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-metformin-discharge-med-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Metformin Discharge Med Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-mh-provider-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Mh Provider Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-no-morphine-preference-observation-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example No Morphine Preference Observation Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-non-smoker-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Non Smoker Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-obs-encounter-example-2.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Obs Encounter Example 2"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-obs-location-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Obs Location Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-oxygen-saturation-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Oxygen Saturation Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-panic-attack-condition-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Panic Attack Condition Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-paroxetine-discharge-med-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Paroxetine Discharge Med Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-pcp-encounter-example-4.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Pcp Encounter Example 4"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-pcp-provider-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Pcp Provider Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-peanut-allergy-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Peanut Allergy Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-penicillin-allergy-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Penicillin Allergy Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-phq-9-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Phq 9 Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-pregnancy-status-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Pregnancy Status Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-provider-preference-observation-example-2.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Provider Preference Observation Example 2"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-respiratory-rate-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Respiratory Rate Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-sdoh-referral-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Sdoh Referral Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-SDOHCC-ConsentInformationDisclosure-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example SDOHCC Consent Information Disclosure Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-social-connection-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Social Connection Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-substance-abuse-condition-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Substance Abuse Condition Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-temperature-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Temperature Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-transportation-insecurity-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Transportation Insecurity Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-usual-work-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Usual Work Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-example-weight-example-1.html"/>
+        <title value="Ig Technical Artifacts Artifacts Example Weight Example 1"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-examples-index.html"/>
+        <title value="Ig Technical Artifacts Artifacts Examples Index"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html"/>
+        <title value="Ig Technical Artifacts Artifacts Structuredefinition Bh Grant Info"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-structuredefinition-index.html"/>
+        <title value="Ig Technical Artifacts Artifacts Structuredefinition Index"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-structuredefinition-mental-health-clinical-notes-page.html"/>
+        <title value="Ig Technical Artifacts Artifacts Structuredefinition Mental Health Clinical Notes Page"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-structuredefinition-program-info.html"/>
+        <title value="Ig Technical Artifacts Artifacts Structuredefinition Program Info"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-valueset-bh-funding-types.html"/>
+        <title value="Ig Technical Artifacts Artifacts Valueset Bh Funding Types"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-valueset-index.html"/>
+        <title value="Ig Technical Artifacts Artifacts Valueset Index"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-artifacts-valueset-mental-health-clinical-note-types.html"/>
+        <title value="Ig Technical Artifacts Artifacts Valueset Mental Health Clinical Note Types"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-bh_to_fhir_examples.html"/>
+        <title value="Ig Technical Artifacts Bh to Fhir Examples"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-technical_artifacts-bh_to_fhir_profiles.html"/>
+        <title value="Ig Technical Artifacts Bh to Fhir Profiles"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-user_story.html"/>
+        <title value="Ig User Story"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-user_story-full_story.html"/>
+        <title value="Ig User Story Full Story"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-user_story-quick_facts.html"/>
+        <title value="Ig User Story Quick Facts"/>
+        <generation value="html"/>
+      </page>
+      <page>
+        <nameUrl value="ig-user_story-summary_story.html"/>
+        <title value="Ig User Story Summary Story"/>
+        <generation value="html"/>
+      </page>
+    </page>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/capabilities"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/examples"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/extensions"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/models"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/operations"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/profiles"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/vocabulary"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/maps"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/testing"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="input/history"/>
+    </parameter>
+    <parameter>
+      <code value="path-resource"/>
+      <value value="fsh-generated/resources"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="template/config"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/assets"/>
+    </parameter>
+    <parameter>
+      <code value="path-pages"/>
+      <value value="input/images"/>
+    </parameter>
+    <parameter>
+      <code value="path-tx-cache"/>
+      <value value="input-cache/txcache"/>
+    </parameter>
+  </definition>
+</ImplementationGuide>

@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>package:fhir.onc.bhp@0.2.0 | valueset-mental-health-clinical-note-types - FHIR R4</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <!-- FAVICONS -->
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-144.png" sizes="144x144"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-114.png" sizes="114x114"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-72.png" sizes="72x72"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="static/styles/custom-simplifier-hl7-fhir/images/favicon.png"/>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+    <link href="static/styles/dependencies/bootstrap@3.4.1/bootstrap-fhir.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/jqueryui@1.11.1/jquery-ui.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/prism@1.21.0/prism.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/rendering/rendering.min.css" rel="stylesheet"/>
+
+    <script src="static/styles/dependencies/jquery@3.7.0/jquery.min.js"></script>
+    <script src="static/styles/dependencies/bootstrap@3.4.1/bootstrap.min.js"></script>
+    <script src="static/styles/dependencies/rendering/stu3TreeTable.min.js"></script>
+    <script src="static/styles/dependencies/rendering/baseTreetable.min.js"></script>
+     
+    <!-- HL7 BASE TEMPLATE THEME + FIXES FOR COLLISION WITH SIMPLIFIER STYLE -->
+    <link href="static/styles/custom-simplifier-hl7-fhir/style.css?v=1dd5a428a8fb880" rel="stylesheet"/>
+
+</head>
+
+<body onload="document.body.style.opacity='1'">
+
+    <!-- HEADER -->
+    <div id="segment-header" class="segment">
+        <div class="container">
+
+            <div id="hl7-nav">
+                <a id="hl7-logo" no-external="true" href="http://hl7.org">
+                    <img height="50" alt="Visit the HL7 website" src="static/styles/custom-simplifier-hl7-fhir/images/ONC_Primary-Vertical_Full_Color@4x.png"/>
+                </a>
+            </div>
+
+            <div id="family-nav">
+                <a id="family-logo" no-external="true" href="http://hl7.org/fhir"><img height="50" alt="Visit the FHIR website" src="static/styles/custom-simplifier-hl7-fhir/images/fhir-logo-www.png"/> </a>
+            </div>
+
+            <div id="ig-status">
+                <p>
+                    <span style="font-size:12pt;font-weight:bold">US Behavioral Health Profiles Implementation Guide</span>
+                    <br/>
+                    <span style="display:inline-block;">
+                        0.2.0
+                        <!-- <img alt="TODO:jurisdiction-name" flag" src="static/styles/custom-simplifier-hl7-fhir/images/nl.svg" height="16" title="TODO:jurisdiction-name"/> -->
+                    </span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-navbar" class="segment">
+        <div id="stripe"> </div>
+        <div class="container">
+            <div class="header" role="banner" aria-label="Header">
+                
+
+<nav class="navbar navbar-default" role="navigation">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+
+        </div>
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav">
+
+
+                    <li>
+                        <a href="ig.html">
+                            Table of Contents
+                        </a>
+                    </li>
+
+                        <li>
+                            <a href="ig-home.html">
+                                IG Home
+                            </a>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Background <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-background-uscdi_bh_elements.html">
+                                            USCDI+ BH Elements
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                User Story <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-user_story-summary_story.html">
+                                            Summary Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-full_story.html">
+                                            Full Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-quick_facts.html">
+                                            Quick Facts
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Technical Artifacts <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_examples.html">
+                                            +BH to FHIR Examples
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_profiles.html">
+                                            +BH to FHIR Profiles
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-artifacts.html">
+                                            Artifact Index
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="ig-downloads.html">
+                                Downloads
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-change_log.html">
+                                Change Log
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-license.html">
+                                License
+                            </a>
+                        </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-breadcrumb" class="segment">
+        <div class="container">
+            <ul class="breadcrumb">
+                
+
+<ol class="breadcrumb">
+
+            <li><a href="ig.html">Table of Contents</a></li>
+            <li><span>Technical Artifacts</span></li>
+            <li><a href="ig-technical_artifacts-artifacts.html">Artifact Index</a></li>
+
+    <li class="active">valueset-mental-health-clinical-note-types</li>
+
+</ol>
+
+
+            </ul>
+        </div>
+    </div>
+
+    <a name="top"> </a>
+
+    <!-- MAIN CONTENT -->
+
+    <div id="segment-content" class="segment">
+        <div class="container">
+            <div class="row">
+                <div class="inner-wrapper">
+                    <div class="col-12">
+                        <!--ReleaseHeader--><p id="publish-box">This page is part of the US Behavioral Health Profiles (v0.2.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="http://fhir.org/guides/onc/bhp/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+                        
+
+<h2 id="mental-health-clinical-notes-types">Mental Health Clinical Notes Types</h2>
+<p></p><table class="table meta-table">
+  <tr>
+    <td colspan="2">
+      <i>Official URL:</i> <code>http://fhir.org/guides/onc/bhp/ValueSet/mental-health-clinical-note-types</code>
+    </td>
+    <td>
+      <i>Version:</i> 0.2.0
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <i>ResourceType:</i> 
+    </td>
+    <td>
+      <i>Computable Name:</i> 
+    </td>
+  </tr>
+</table>
+
+<p></p>
+<p></p><div class="cool-tabs">
+  <ul class="nav nav-tabs" role="tablist">
+    <li role="presentation" class="active">
+    <a href="#4ca30314-c09a-4ec9-959f-0768217e6b9d" aria-controls="4ca30314-c09a-4ec9-959f-0768217e6b9d" role="tab" data-toggle="tab">Rendered view</a>
+</li><li role="presentation" class="">
+    <a href="#ba76c724-43c5-4a2c-a9d7-acb3c2e7aa08" aria-controls="ba76c724-43c5-4a2c-a9d7-acb3c2e7aa08" role="tab" data-toggle="tab">JSON view</a>
+</li><li role="presentation" class="">
+    <a href="#8fc43c0e-55dd-4c03-a4a3-8f068f8abcd6" aria-controls="8fc43c0e-55dd-4c03-a4a3-8f068f8abcd6" role="tab" data-toggle="tab">XML view</a>
+</li><li role="presentation" class="">
+    <a href="#fe3b31d6-15f2-4b9b-bdc9-84c9d5661fe9" aria-controls="fe3b31d6-15f2-4b9b-bdc9-84c9d5661fe9" role="tab" data-toggle="tab">Tree view</a>
+</li><li role="presentation" class="">
+    <a href="#09a02bbf-7d2e-42c3-84f4-ec8a474754a1" aria-controls="09a02bbf-7d2e-42c3-84f4-ec8a474754a1" role="tab" data-toggle="tab">Table view</a>
+</li>
+  </ul>
+  <div class="tab-content">
+    <div role="tabpanel" class="tab-pane active" id="4ca30314-c09a-4ec9-959f-0768217e6b9d">
+    <div class="rendered-resource" xmlns="http://www.w3.org/1999/xhtml"><p>This value set includes codes from the following code systems:</p><ul><li><p>The following codes from system: <code><a href="http://loinc.org" target="_blank">LOINC</a></code></p><table class="regular"><colgroup><col class="w-auto"/><col/></colgroup><thead><tr><th>Code</th><th>Display</th></tr></thead><tbody><tr><td class="nowrap"><a href="https://loinc.org/34785-6/" target="_blank">34785-6</a></td><td>Mental Health Consult Note</td></tr><tr><td class="nowrap"><a href="https://loinc.org/78263-1/" target="_blank">78263-1</a></td><td>Mental Health Discharge Summary Note</td></tr><tr><td class="nowrap"><a href="https://loinc.org/78306-8/" target="_blank">78306-8</a></td><td>Mental Health History and Physical Note</td></tr><tr><td class="nowrap"><a href="https://loinc.org/78472-8/" target="_blank">78472-8</a></td><td>Mental Health Procedure Note</td></tr><tr><td class="nowrap"><a href="https://loinc.org/34904-3/" target="_blank">34904-3</a></td><td>Mental Health Progress Note</td></tr></tbody></table></li></ul></div>
+</div><div role="tabpanel" class="tab-pane " id="ba76c724-43c5-4a2c-a9d7-acb3c2e7aa08">
+    <div class="resource-validation-xml"><div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.resourceType" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">resourceType</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">ValueSet</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.id" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">id</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">mental-health-clinical-note-types</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.url" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">url</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://fhir.org/guides/onc/bhp/ValueSet/mental-health-clinical-note-types</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.version" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">version</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">0.2.0</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.name" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">name</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">MentalHealthClinicalNoteTypes</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.title" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">title</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Mental Health Clinical Note Types</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.status" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">status</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">draft</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.experimental" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">experimental</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">true</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.description" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">description</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">This ValueSet defines the LOINC codes for Mental Health Clinical Note types.</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">compose</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">include</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.system" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://loinc.org</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">concept</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.code" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">34785-6</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.display" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Mental Health Consult Note</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.code" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">78263-1</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.display" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Mental Health Discharge Summary Note</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.code" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">78306-8</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.display" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Mental Health History and Physical Note</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.code" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">78472-8</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.display" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Mental Health Procedure Note</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.code" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">34904-3</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.display" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Mental Health Progress Note</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+</div><div role="tabpanel" class="tab-pane " id="8fc43c0e-55dd-4c03-a4a3-8f068f8abcd6">
+    <div class="resource-validation-xml"><div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">ValueSet</a></span> <span class="attr">xmlns</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://hl7.org/fhir</span><span class="symbol">"</span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.id" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">id</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">mental-health-clinical-note-types</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.url" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">url</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://fhir.org/guides/onc/bhp/ValueSet/mental-health-clinical-note-types</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.version" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">version</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">0.2.0</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.name" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">name</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">MentalHealthClinicalNoteTypes</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.title" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">title</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Mental Health Clinical Note Types</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.status" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">status</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">draft</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.experimental" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">experimental</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">true</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.description" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">description</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">This ValueSet defines the LOINC codes for Mental Health Clinical Note types.</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">compose</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">include</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.system" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://loinc.org</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">concept</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.code" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">34785-6</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.display" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Mental Health Consult Note</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">concept</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">concept</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.code" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">78263-1</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.display" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Mental Health Discharge Summary Note</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">concept</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">concept</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.code" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">78306-8</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.display" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Mental Health History and Physical Note</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">concept</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">concept</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.code" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">78472-8</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.display" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Mental Health Procedure Note</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">concept</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">concept</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.code" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">34904-3</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.r4.examples@4.0.1&amp;filepath=package/StructureDefinition-ValueSet.json&amp;tab=details#ValueSet.compose.include.concept.display" title="ValueSet&#10;hl7.fhir.r4.examples 4.0.1&#10;StructureDefinition-ValueSet.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Mental Health Progress Note</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">concept</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">include</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">compose</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">ValueSet</span><span class="brace">&gt;</span></div>
+</div>
+</div><div role="tabpanel" class="tab-pane " id="fe3b31d6-15f2-4b9b-bdc9-84c9d5661fe9">
+    <div class="stu3-treetable" id="a73bae3829924a559a7dc2efe38cdc47" data-level="2"><div class="treetable-wrapper"><div class="treetable-left-panel"><table class="treetable instance-tree"><tbody><tr data-id="46663a902d94472ebe49b2b6570a0d8e"><td class="instance"><span class="baseIcon primitive"></span><b>ValueSet</b></td></tr><tr class="collapsed" data-id="4c3e555501aa4438a8a12858c515dd85" data-parentid="46663a902d94472ebe49b2b6570a0d8e"><td class="instance"><span class="baseIcon primitive"></span><b>id : </b><span>mental-health-clinical-note-types</span></td></tr><tr class="collapsed" data-id="46f0738481d34732a16ecaa59f060fcf" data-parentid="46663a902d94472ebe49b2b6570a0d8e"><td class="instance"><span class="baseIcon primitive"></span><b>url : </b><span>http://fhir.org/guides/onc/bhp/ValueSet/mental-health-clinical-note-types</span></td></tr><tr class="collapsed" data-id="6365e321664540699a9fbbbd9decdf34" data-parentid="46663a902d94472ebe49b2b6570a0d8e"><td class="instance"><span class="baseIcon primitive"></span><b>version : </b><span>0.2.0</span></td></tr><tr class="collapsed" data-id="281df2e30167440e8c09c781dc30abac" data-parentid="46663a902d94472ebe49b2b6570a0d8e"><td class="instance"><span class="baseIcon primitive"></span><b>name : </b><span>MentalHealthClinicalNoteTypes</span></td></tr><tr class="collapsed" data-id="0a4949e1104042d38789c9c802f9e9bd" data-parentid="46663a902d94472ebe49b2b6570a0d8e"><td class="instance"><span class="baseIcon primitive"></span><b>title : </b><span>Mental Health Clinical Note Types</span></td></tr><tr class="collapsed" data-id="130ec549c7524543a18b8ccd0c244030" data-parentid="46663a902d94472ebe49b2b6570a0d8e"><td class="instance"><span class="baseIcon primitive"></span><b>status : </b><span>draft</span></td></tr><tr class="collapsed" data-id="0d525d2508f24a13ad69ba591252afe6" data-parentid="46663a902d94472ebe49b2b6570a0d8e"><td class="instance"><span class="baseIcon primitive"></span><b>experimental : </b><span>True</span></td></tr><tr class="collapsed" data-id="39972c35b84d480d9c2f4f65cb09bf05" data-parentid="46663a902d94472ebe49b2b6570a0d8e"><td class="instance"><span class="baseIcon primitive"></span><b>description : </b><span>This ValueSet defines the LOINC codes for Mental Health Clinical Note types.</span></td></tr><tr class="collapsed" data-id="6358d26e881e4d71a81446c49ae781cb" data-parentid="46663a902d94472ebe49b2b6570a0d8e"><td class="instance"><span class="baseIcon primitive"></span><b>compose</b></td></tr><tr class="collapsed" data-id="3e344391fe134fbaad2d14489e39944a" data-parentid="6358d26e881e4d71a81446c49ae781cb"><td class="instance"><span class="baseIcon primitive"></span><b>include</b></td></tr><tr class="collapsed" data-id="a1be1248876646c4a1141fdcb9bf9ef8" data-parentid="3e344391fe134fbaad2d14489e39944a"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://loinc.org</span></td></tr><tr class="collapsed" data-id="c94e2cfea72649c892e1ac68698203cf" data-parentid="3e344391fe134fbaad2d14489e39944a"><td class="instance"><span class="baseIcon primitive"></span><b>concept</b></td></tr><tr class="collapsed" data-id="9fe07dd5c01a4dcf9bbcb06421e4d612" data-parentid="c94e2cfea72649c892e1ac68698203cf"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>34785-6</span></td></tr><tr class="collapsed" data-id="0507668df9414bdeb22aa520939f5a4b" data-parentid="c94e2cfea72649c892e1ac68698203cf"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Mental Health Consult Note</span></td></tr><tr class="collapsed" data-id="791a24fffd744a0393918179afa79a38" data-parentid="3e344391fe134fbaad2d14489e39944a"><td class="instance"><span class="baseIcon primitive"></span><b>concept</b></td></tr><tr class="collapsed" data-id="a7f7d1a6f2834c1da2c6e9f3a5c7f122" data-parentid="791a24fffd744a0393918179afa79a38"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>78263-1</span></td></tr><tr class="collapsed" data-id="1a7bfd1ff51647fe941cd0a87a0838d4" data-parentid="791a24fffd744a0393918179afa79a38"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Mental Health Discharge Summary Note</span></td></tr><tr class="collapsed" data-id="4e04a035a4fc46b59c17942a18a34cf3" data-parentid="3e344391fe134fbaad2d14489e39944a"><td class="instance"><span class="baseIcon primitive"></span><b>concept</b></td></tr><tr class="collapsed" data-id="8393c9128bb84c538ecfa05be9593b5f" data-parentid="4e04a035a4fc46b59c17942a18a34cf3"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>78306-8</span></td></tr><tr class="collapsed" data-id="08462c2058e14cdbbc3b9282a185bc27" data-parentid="4e04a035a4fc46b59c17942a18a34cf3"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Mental Health History and Physical Note</span></td></tr><tr class="collapsed" data-id="3963e93e55a641a29d354d9bbf4298c7" data-parentid="3e344391fe134fbaad2d14489e39944a"><td class="instance"><span class="baseIcon primitive"></span><b>concept</b></td></tr><tr class="collapsed" data-id="05ad3556a93645d7b02dd19766e7ed3f" data-parentid="3963e93e55a641a29d354d9bbf4298c7"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>78472-8</span></td></tr><tr class="collapsed" data-id="18deea5e6216479ab1ed761a33fe2137" data-parentid="3963e93e55a641a29d354d9bbf4298c7"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Mental Health Procedure Note</span></td></tr><tr class="collapsed" data-id="cd7e36a6d36d4b1e80e623baedf01745" data-parentid="3e344391fe134fbaad2d14489e39944a"><td class="instance"><span class="baseIcon primitive"></span><b>concept</b></td></tr><tr class="collapsed" data-id="d0e71924b50841f39642e220b0dbc97d" data-parentid="cd7e36a6d36d4b1e80e623baedf01745"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>34904-3</span></td></tr><tr class="collapsed" data-id="75c3ccb6181a4625ad57d1dc08ea9fcf" data-parentid="cd7e36a6d36d4b1e80e623baedf01745"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Mental Health Progress Note</span></td></tr></tbody></table></div></div></div><script type="text/javascript">
+(function() {
+var isTreetableVisible = document.querySelector(".treetable") != null;
+if (isTreetableVisible) {
+var resourceTreeTablea73bae3829924a559a7dc2efe38cdc47 = new InstanceTree();
+resourceTreeTablea73bae3829924a559a7dc2efe38cdc47.init("a73bae3829924a559a7dc2efe38cdc47");
+}
+})();
+</script>
+</div><div role="tabpanel" class="tab-pane " id="09a02bbf-7d2e-42c3-84f4-ec8a474754a1">
+    <div class="path"><table><tbody><tr><td>ValueSet.<span class="field">id[0]</span></td><td>mental-health-clinical-note-types</td></tr><tr><td>ValueSet.<span class="field">url[0]</span></td><td>http://fhir.org/guides/onc/bhp/ValueSet/mental-health-clinical-note-types</td></tr><tr><td>ValueSet.<span class="field">version[0]</span></td><td>0.2.0</td></tr><tr><td>ValueSet.<span class="field">name[0]</span></td><td>MentalHealthClinicalNoteTypes</td></tr><tr><td>ValueSet.<span class="field">title[0]</span></td><td>Mental Health Clinical Note Types</td></tr><tr><td>ValueSet.<span class="field">status[0]</span></td><td>draft</td></tr><tr><td>ValueSet.<span class="field">experimental[0]</span></td><td>True</td></tr><tr><td>ValueSet.<span class="field">description[0]</span></td><td>This ValueSet defines the LOINC codes for Mental Health Clinical Note types.</td></tr><tr><td>ValueSet.compose[0].include[0].<span class="field">system[0]</span></td><td>http://loinc.org</td></tr><tr><td>ValueSet.compose[0].include[0].concept[0].<span class="field">code[0]</span></td><td>34785-6</td></tr><tr><td>ValueSet.compose[0].include[0].concept[0].<span class="field">display[0]</span></td><td>Mental Health Consult Note</td></tr><tr><td>ValueSet.compose[0].include[0].concept[1].<span class="field">code[0]</span></td><td>78263-1</td></tr><tr><td>ValueSet.compose[0].include[0].concept[1].<span class="field">display[0]</span></td><td>Mental Health Discharge Summary Note</td></tr><tr><td>ValueSet.compose[0].include[0].concept[2].<span class="field">code[0]</span></td><td>78306-8</td></tr><tr><td>ValueSet.compose[0].include[0].concept[2].<span class="field">display[0]</span></td><td>Mental Health History and Physical Note</td></tr><tr><td>ValueSet.compose[0].include[0].concept[3].<span class="field">code[0]</span></td><td>78472-8</td></tr><tr><td>ValueSet.compose[0].include[0].concept[3].<span class="field">display[0]</span></td><td>Mental Health Procedure Note</td></tr><tr><td>ValueSet.compose[0].include[0].concept[4].<span class="field">code[0]</span></td><td>34904-3</td></tr><tr><td>ValueSet.compose[0].include[0].concept[4].<span class="field">display[0]</span></td><td>Mental Health Progress Note</td></tr></tbody></table></div>
+</div>
+  </div>
+</div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a name="bottom"> </a>
+
+    <!-- FOOTER -->
+
+    <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+        <div class="container">  <!-- container -->
+        <div class="inner-wrapper">
+            <p>
+            IG © <span>2026</span> <a style="color:var(--footer-hyperlink-text-color)" href=""></a>.  Package package:fhir.onc.bhp@0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="https://hl7.org/fhir/R4">FHIR R4</a>. Generated
+            <span title="&lt;time datetime='2026-10-12T12:11:42.4784895+00:00'&gt;10/12/2026 12:11:42 PM +00:00&lt;/time&gt;">
+                <span>2026-10-12</span>
+            </span>
+            <br/>
+            <span style="color: var(--footer-highlight-text-color)">
+                Links: 
+                <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                <!-- FROM HL7 FHIR BASE TEMPLATE -->
+                <a style="color:var(--footer-hyperlink-text-color)" href="https://fhir.org/guides/onc/bhp/history.html">Version History</a> |
+                <a style="color:var(--footer-hyperlink-text-color)" target="_blank" href="https://github.com/HL7/us-behavioral-health-profiles/issues/new">Propose a change</a>
+            </span>
+            </p>
+        </div>  <!-- /inner-wrapper -->
+        </div>  <!-- /container -->
+    </div>  <!-- /segment-footer -->
+
+    <div id="segment-post-footer" class="segment hidden">
+        <div class="container">
+
+        </div>
+    </div>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+
+    <script src="static/styles/dependencies/prism@1.21.0/prism.min.js"></script>
+    <script src="static/styles/dependencies/anchorjs@4.1.0/anchor.min.js"></script>
+    <script src="static/styles/dependencies/clipboard@2.0.0/clipboard.min.js"></script>
+
+    <script type="text/javascript">
+        anchors.options.visible = 'hover'
+        anchors.add()
+
+        // IP statements' "Show Usage" (scripts/build_ip_statements.py): Simplifier
+        // strips inline onClick from page content, so the handler lives here.
+        $(document).on('click', '[id^="ipp_"]', function () {
+            $('#ipp2_' + this.id.slice(4)).show();
+            $(this).hide();
+        });
+    </script>
+
+    <!-- HL7 BASE TEMPLATE CUSTOM JS + FIXES FOR COLLISIONS WITH SIMPLIFIER STYLE -->
+    <script src="static/styles/dependencies/hl7-custom/custom.js"></script>
+
+
+    <!-- IMAGES REFERENCED FROM CSS -->
+    <style>
+
+        a[href$=".sch"]:after, a[href$=".xlsx"]:after, a[href$=".zip"]:after, a[href$=".tgz"]:after, a[href$=".xml"]:not([no-download^="true"]):after, a[href$=".json"]:not([no-download^="true"]):after, a[href$=".csv"]:after, a[href$=".ttl"]:not([no-download^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/download.png);
+        }
+
+        p a[href^="http://"]:not([no-external^="true"]):after, p a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        li a[href^="http://"]:not([no-external^="true"]):after, li a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        .btn-copy {
+            background-image: url('static/styles/custom-simplifier-hl7-fhir/images/noun_copy to clipboard_1669410.png');
+        }
+
+        .watermark {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/watermark.png);
+        }
+
+        li.nselected {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/strip.png);
+        }
+
+        .dragon::before {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/dragon.png);
+        }
+
+        a.to-top {
+            background: url(static/styles/custom-simplifier-hl7-fhir/images/theme/up.png) no-repeat;
+        }
+
+    </style>
+
+</body>
+</html>

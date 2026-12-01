@@ -1,0 +1,43 @@
+# Resource no-morphine-preference-observation-example-1 (Observation)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Observation",
+  "id" : "no-morphine-preference-observation-example-1",
+  "meta" : {
+    "profile" : ["http://hl7.org/fhir/us/core/StructureDefinition/us-core-treatment-intervention-preference"]
+  },
+  "status" : "final",
+  "category" : [{
+    "coding" : [{
+      "system" : "http://hl7.org/fhir/us/core/CodeSystem/us-core-category",
+      "code" : "treatment-intervention-preference",
+      "display" : "Treatment Intervention Preference"
+    }],
+    "text" : "Treatment Intervention Preference"
+  }],
+  "code" : {
+    "coding" : [{
+      "system" : "http://loinc.org",
+      "code" : "75773-2",
+      "display" : "Goals, preferences, and priorities for medical treatment Narrative - Reported"
+    }],
+    "text" : "Goals, preferences, and priorities for medical treatment Narrative - Reported"
+  },
+  "subject" : {
+    "reference" : "Patient/bh-patient-example",
+    "display" : "James Wolff"
+  },
+  "effectiveDateTime" : "2024-02-01",
+  "performer" : [{
+    "reference" : "Practitioner/pcp-provider-example-1",
+    "display" : "Dr. Doc Family"
+  }],
+  "valueString" : "James made sure to let the staff know that he does NOT want morphine for his chest pain, citing a past struggle with opioids and other substances."
+}
+
+```

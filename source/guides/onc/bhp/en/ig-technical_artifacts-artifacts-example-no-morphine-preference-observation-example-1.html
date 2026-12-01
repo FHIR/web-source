@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>package:fhir.onc.bhp@0.2.0 | example-no-morphine-preference-observation-example-1 - FHIR R4</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <!-- FAVICONS -->
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-144.png" sizes="144x144"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-114.png" sizes="114x114"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-72.png" sizes="72x72"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="static/styles/custom-simplifier-hl7-fhir/images/favicon.png"/>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+    <link href="static/styles/dependencies/bootstrap@3.4.1/bootstrap-fhir.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/jqueryui@1.11.1/jquery-ui.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/prism@1.21.0/prism.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/rendering/rendering.min.css" rel="stylesheet"/>
+
+    <script src="static/styles/dependencies/jquery@3.7.0/jquery.min.js"></script>
+    <script src="static/styles/dependencies/bootstrap@3.4.1/bootstrap.min.js"></script>
+    <script src="static/styles/dependencies/rendering/stu3TreeTable.min.js"></script>
+    <script src="static/styles/dependencies/rendering/baseTreetable.min.js"></script>
+     
+    <!-- HL7 BASE TEMPLATE THEME + FIXES FOR COLLISION WITH SIMPLIFIER STYLE -->
+    <link href="static/styles/custom-simplifier-hl7-fhir/style.css?v=1dd5a428a8fb880" rel="stylesheet"/>
+
+</head>
+
+<body onload="document.body.style.opacity='1'">
+
+    <!-- HEADER -->
+    <div id="segment-header" class="segment">
+        <div class="container">
+
+            <div id="hl7-nav">
+                <a id="hl7-logo" no-external="true" href="http://hl7.org">
+                    <img height="50" alt="Visit the HL7 website" src="static/styles/custom-simplifier-hl7-fhir/images/ONC_Primary-Vertical_Full_Color@4x.png"/>
+                </a>
+            </div>
+
+            <div id="family-nav">
+                <a id="family-logo" no-external="true" href="http://hl7.org/fhir"><img height="50" alt="Visit the FHIR website" src="static/styles/custom-simplifier-hl7-fhir/images/fhir-logo-www.png"/> </a>
+            </div>
+
+            <div id="ig-status">
+                <p>
+                    <span style="font-size:12pt;font-weight:bold">US Behavioral Health Profiles Implementation Guide</span>
+                    <br/>
+                    <span style="display:inline-block;">
+                        0.2.0
+                        <!-- <img alt="TODO:jurisdiction-name" flag" src="static/styles/custom-simplifier-hl7-fhir/images/nl.svg" height="16" title="TODO:jurisdiction-name"/> -->
+                    </span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-navbar" class="segment">
+        <div id="stripe"> </div>
+        <div class="container">
+            <div class="header" role="banner" aria-label="Header">
+                
+
+<nav class="navbar navbar-default" role="navigation">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+
+        </div>
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav">
+
+
+                    <li>
+                        <a href="ig.html">
+                            Table of Contents
+                        </a>
+                    </li>
+
+                        <li>
+                            <a href="ig-home.html">
+                                IG Home
+                            </a>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Background <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-background-uscdi_bh_elements.html">
+                                            USCDI+ BH Elements
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                User Story <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-user_story-summary_story.html">
+                                            Summary Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-full_story.html">
+                                            Full Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-quick_facts.html">
+                                            Quick Facts
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Technical Artifacts <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_examples.html">
+                                            +BH to FHIR Examples
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_profiles.html">
+                                            +BH to FHIR Profiles
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-artifacts.html">
+                                            Artifact Index
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="ig-downloads.html">
+                                Downloads
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-change_log.html">
+                                Change Log
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-license.html">
+                                License
+                            </a>
+                        </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-breadcrumb" class="segment">
+        <div class="container">
+            <ul class="breadcrumb">
+                
+
+<ol class="breadcrumb">
+
+            <li><a href="ig.html">Table of Contents</a></li>
+            <li><span>Technical Artifacts</span></li>
+            <li><a href="ig-technical_artifacts-artifacts.html">Artifact Index</a></li>
+
+    <li class="active">example-no-morphine-preference-observation-example-1</li>
+
+</ol>
+
+
+            </ul>
+        </div>
+    </div>
+
+    <a name="top"> </a>
+
+    <!-- MAIN CONTENT -->
+
+    <div id="segment-content" class="segment">
+        <div class="container">
+            <div class="row">
+                <div class="inner-wrapper">
+                    <div class="col-12">
+                        <!--ReleaseHeader--><p id="publish-box">This page is part of the US Behavioral Health Profiles (v0.2.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="http://fhir.org/guides/onc/bhp/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+                        
+
+<h2 id="example-observation-no-morphine-preference-observation-example">Example Observation: no-morphine-preference-observation-example</h2>
+<p></p><div class="cool-tabs">
+  <ul class="nav nav-tabs" role="tablist">
+    <li role="presentation" class="active">
+    <a href="#91854b27-233b-4518-b9ed-be67188ce619" aria-controls="91854b27-233b-4518-b9ed-be67188ce619" role="tab" data-toggle="tab">JSON view</a>
+</li><li role="presentation" class="">
+    <a href="#78377711-97c0-47a2-b009-dab7620c2868" aria-controls="78377711-97c0-47a2-b009-dab7620c2868" role="tab" data-toggle="tab">XML view</a>
+</li><li role="presentation" class="">
+    <a href="#80711ac6-9f1b-4b41-b6ba-8a902cdaeea1" aria-controls="80711ac6-9f1b-4b41-b6ba-8a902cdaeea1" role="tab" data-toggle="tab">Tree view</a>
+</li><li role="presentation" class="">
+    <a href="#999fe58d-bb22-4e9a-8dcb-327bad464168" aria-controls="999fe58d-bb22-4e9a-8dcb-327bad464168" role="tab" data-toggle="tab">Table view</a>
+</li>
+  </ul>
+  <div class="tab-content">
+    <div role="tabpanel" class="tab-pane active" id="91854b27-233b-4518-b9ed-be67188ce619">
+    <div class="resource-validation-xml"><div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.resourceType" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">resourceType</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Observation</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.id" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">id</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">no-morphine-preference-observation-example-1</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.meta" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">meta</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.meta.profile" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">profile</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="string">"</span><span class="string">http://hl7.org/fhir/us/core/StructureDefinition/us-core-treatment-intervention-preference</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.status" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">status</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">final</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.category" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">category</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.category.coding" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.category.coding.system" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://hl7.org/fhir/us/core/CodeSystem/us-core-category</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.category.coding.code" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">treatment-intervention-preference</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.category.coding.display" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Treatment Intervention Preference</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.category.text" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">text</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Treatment Intervention Preference</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.code" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.code.coding" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.code.coding.system" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://loinc.org</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.code.coding.code" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">75773-2</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.code.coding.display" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Goals, preferences, and priorities for medical treatment Narrative - Reported</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.code.text" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">text</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Goals, preferences, and priorities for medical treatment Narrative - Reported</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.subject" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">subject</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.subject.reference" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">reference</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Patient/bh-patient-example</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.subject.display" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">James Wolff</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.effectiveDateTime" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">effectiveDateTime</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">2024-02-01</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.performer" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">performer</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.performer.reference" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">reference</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Practitioner/pcp-provider-example-1</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.performer.display" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Dr. Doc Family</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.valueString" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">valueString</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">James made sure to let the staff know that he does NOT want morphine for his chest pain, citing a past struggle with opioids and other substances.</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+</div><div role="tabpanel" class="tab-pane " id="78377711-97c0-47a2-b009-dab7620c2868">
+    <div class="resource-validation-xml"><div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">Observation</a></span> <span class="attr">xmlns</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://hl7.org/fhir</span><span class="symbol">"</span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.id" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">id</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">no-morphine-preference-observation-example-1</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.meta" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">meta</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.meta.profile" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">profile</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://hl7.org/fhir/us/core/StructureDefinition/us-core-treatment-intervention-preference</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">meta</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.status" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">status</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">final</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.category" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">category</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.category.coding" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.category.coding.system" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://hl7.org/fhir/us/core/CodeSystem/us-core-category</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.category.coding.code" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">treatment-intervention-preference</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.category.coding.display" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Treatment Intervention Preference</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.category.text" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">text</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Treatment Intervention Preference</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">category</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.code" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">code</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.code.coding" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.code.coding.system" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://loinc.org</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.code.coding.code" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">75773-2</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.code.coding.display" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Goals, preferences, and priorities for medical treatment Narrative - Reported</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.code.text" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">text</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Goals, preferences, and priorities for medical treatment Narrative - Reported</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">code</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.subject" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">subject</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.subject.reference" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">reference</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Patient/bh-patient-example</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.subject.display" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">James Wolff</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">subject</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.effective" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">effectiveDateTime</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">2024-02-01</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.performer" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">performer</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.performer.reference" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">reference</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Practitioner/pcp-provider-example-1</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.performer.display" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Dr. Doc Family</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">performer</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-treatment-intervention-preference.json&amp;tab=details#Observation.value" title="US Core Treatment Intervention Preference Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-treatment-intervention-preference.json" target="_blank">valueString</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">James made sure to let the staff know that he does NOT want morphine for his chest pain, citing a past struggle with opioids and other substances.</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">Observation</span><span class="brace">&gt;</span></div>
+</div>
+</div><div role="tabpanel" class="tab-pane " id="80711ac6-9f1b-4b41-b6ba-8a902cdaeea1">
+    <div class="stu3-treetable" id="b13b5366def842469e7cd52d83feb06c" data-level="-1"><div class="treetable-wrapper"><div class="treetable-left-panel"><table class="treetable instance-tree"><tbody><tr data-id="153406f8f6c44ba0b64fedab66f3a91e"><td class="instance"><span class="baseIcon primitive"></span><b>Observation</b></td></tr><tr class="collapsed" data-id="e0c19cfdd2b84730b278e578930566e2" data-parentid="153406f8f6c44ba0b64fedab66f3a91e"><td class="instance"><span class="baseIcon primitive"></span><b>id : </b><span>no-morphine-preference-observation-example-1</span></td></tr><tr class="collapsed" data-id="7de402369dd842df95b6ef46c20db2f9" data-parentid="153406f8f6c44ba0b64fedab66f3a91e"><td class="instance"><span class="baseIcon primitive"></span><b>meta</b></td></tr><tr class="collapsed" data-id="3ed7edaac85c4e5a98ac06b818370f9a" data-parentid="7de402369dd842df95b6ef46c20db2f9"><td class="instance"><span class="baseIcon primitive"></span><b>profile : </b><span>http://hl7.org/fhir/us/core/StructureDefinition/us-core-treatment-intervention-preference</span></td></tr><tr class="collapsed" data-id="185e832e893a409d9382cf6eb647eab5" data-parentid="153406f8f6c44ba0b64fedab66f3a91e"><td class="instance"><span class="baseIcon primitive"></span><b>status : </b><span>final</span></td></tr><tr class="collapsed" data-id="61fccfa53e7e4be6bcc0e3e2ae0a3ca3" data-parentid="153406f8f6c44ba0b64fedab66f3a91e"><td class="instance"><span class="baseIcon primitive"></span><b>category</b></td></tr><tr class="collapsed" data-id="46549b09d49d49efac96dc34dea7f925" data-parentid="61fccfa53e7e4be6bcc0e3e2ae0a3ca3"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="9b49ccf9d4e147958fc8890bbf8fdcde" data-parentid="46549b09d49d49efac96dc34dea7f925"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://hl7.org/fhir/us/core/CodeSystem/us-core-category</span></td></tr><tr class="collapsed" data-id="173fe9297f84492a89778ef5ddcb8e45" data-parentid="46549b09d49d49efac96dc34dea7f925"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>treatment-intervention-preference</span></td></tr><tr class="collapsed" data-id="595383f0a7964044a2f75b2df49fbd97" data-parentid="46549b09d49d49efac96dc34dea7f925"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Treatment Intervention Preference</span></td></tr><tr class="collapsed" data-id="587234af1f2844eebf4fb3f55906bb46" data-parentid="61fccfa53e7e4be6bcc0e3e2ae0a3ca3"><td class="instance"><span class="baseIcon primitive"></span><b>text : </b><span>Treatment Intervention Preference</span></td></tr><tr class="collapsed" data-id="3ba8e37ecf5e4c7fa7cb785d1948978e" data-parentid="153406f8f6c44ba0b64fedab66f3a91e"><td class="instance"><span class="baseIcon primitive"></span><b>code</b></td></tr><tr class="collapsed" data-id="fa7e51ecb0ce4d9cb0964c5dd00d572c" data-parentid="3ba8e37ecf5e4c7fa7cb785d1948978e"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="148988b3d9b04c7d87d1a0346247ad25" data-parentid="fa7e51ecb0ce4d9cb0964c5dd00d572c"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://loinc.org</span></td></tr><tr class="collapsed" data-id="56d92cbf32bb457fbda383a1eff9b4c8" data-parentid="fa7e51ecb0ce4d9cb0964c5dd00d572c"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>75773-2</span></td></tr><tr class="collapsed" data-id="0cc82304559b4487bc6b82c8aa813f86" data-parentid="fa7e51ecb0ce4d9cb0964c5dd00d572c"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Goals, preferences, and priorities for medical treatment Narrative - Reported</span></td></tr><tr class="collapsed" data-id="b1b475bcce684202b1638ac58743c3ec" data-parentid="3ba8e37ecf5e4c7fa7cb785d1948978e"><td class="instance"><span class="baseIcon primitive"></span><b>text : </b><span>Goals, preferences, and priorities for medical treatment Narrative - Reported</span></td></tr><tr class="collapsed" data-id="74afb09c8fa144b5964259617b95b27f" data-parentid="153406f8f6c44ba0b64fedab66f3a91e"><td class="instance"><span class="baseIcon primitive"></span><b>subject</b></td></tr><tr class="collapsed" data-id="4f4c4c7bc0ad4e2e98305df35d2f0469" data-parentid="74afb09c8fa144b5964259617b95b27f"><td class="instance"><span class="baseIcon primitive"></span><b>reference : </b><span>Patient/bh-patient-example</span></td></tr><tr class="collapsed" data-id="982ed8a003444f058beb05a4e5cecb50" data-parentid="74afb09c8fa144b5964259617b95b27f"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>James Wolff</span></td></tr><tr class="collapsed" data-id="a2e324c2d5fb4cdbaba6e53251c972a5" data-parentid="153406f8f6c44ba0b64fedab66f3a91e"><td class="instance"><span class="baseIcon primitive"></span><b>effective : </b><span>2024-02-01</span></td></tr><tr class="collapsed" data-id="47d4cd3710524f1e9d4f51fb38ffd7a9" data-parentid="153406f8f6c44ba0b64fedab66f3a91e"><td class="instance"><span class="baseIcon primitive"></span><b>performer</b></td></tr><tr class="collapsed" data-id="2c9dd7c0729b4ba9a6db0963536ae03b" data-parentid="47d4cd3710524f1e9d4f51fb38ffd7a9"><td class="instance"><span class="baseIcon primitive"></span><b>reference : </b><span>Practitioner/pcp-provider-example-1</span></td></tr><tr class="collapsed" data-id="268ea739045e4649b82becab241b3db8" data-parentid="47d4cd3710524f1e9d4f51fb38ffd7a9"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Dr. Doc Family</span></td></tr><tr class="collapsed" data-id="36347100a526451f97ac748b205b9e17" data-parentid="153406f8f6c44ba0b64fedab66f3a91e"><td class="instance"><span class="baseIcon primitive"></span><b>value : </b><span>James made sure to let the staff know that he does NOT want morphine for his chest pain, citing a past struggle with opioids and other substances.</span></td></tr></tbody></table></div></div></div><script type="text/javascript">
+(function() {
+var isTreetableVisible = document.querySelector(".treetable") != null;
+if (isTreetableVisible) {
+var resourceTreeTableb13b5366def842469e7cd52d83feb06c = new InstanceTree();
+resourceTreeTableb13b5366def842469e7cd52d83feb06c.init("b13b5366def842469e7cd52d83feb06c");
+}
+})();
+</script>
+</div><div role="tabpanel" class="tab-pane " id="999fe58d-bb22-4e9a-8dcb-327bad464168">
+    <div class="path"><table><tbody><tr><td>Observation.<span class="field">id[0]</span></td><td>no-morphine-preference-observation-example-1</td></tr><tr><td>Observation.meta[0].<span class="field">profile[0]</span></td><td>http://hl7.org/fhir/us/core/StructureDefinition/us-core-treatment-intervention-preference</td></tr><tr><td>Observation.<span class="field">status[0]</span></td><td>final</td></tr><tr><td>Observation.category[0].coding[0].<span class="field">system[0]</span></td><td>http://hl7.org/fhir/us/core/CodeSystem/us-core-category</td></tr><tr><td>Observation.category[0].coding[0].<span class="field">code[0]</span></td><td>treatment-intervention-preference</td></tr><tr><td>Observation.category[0].coding[0].<span class="field">display[0]</span></td><td>Treatment Intervention Preference</td></tr><tr><td>Observation.category[0].<span class="field">text[0]</span></td><td>Treatment Intervention Preference</td></tr><tr><td>Observation.code[0].coding[0].<span class="field">system[0]</span></td><td>http://loinc.org</td></tr><tr><td>Observation.code[0].coding[0].<span class="field">code[0]</span></td><td>75773-2</td></tr><tr><td>Observation.code[0].coding[0].<span class="field">display[0]</span></td><td>Goals, preferences, and priorities for medical treatment Narrative - Reported</td></tr><tr><td>Observation.code[0].<span class="field">text[0]</span></td><td>Goals, preferences, and priorities for medical treatment Narrative - Reported</td></tr><tr><td>Observation.subject[0].<span class="field">reference[0]</span></td><td>Patient/bh-patient-example</td></tr><tr><td>Observation.subject[0].<span class="field">display[0]</span></td><td>James Wolff</td></tr><tr><td>Observation.<span class="field">effective[0]</span></td><td>2024-02-01</td></tr><tr><td>Observation.performer[0].<span class="field">reference[0]</span></td><td>Practitioner/pcp-provider-example-1</td></tr><tr><td>Observation.performer[0].<span class="field">display[0]</span></td><td>Dr. Doc Family</td></tr><tr><td>Observation.<span class="field">value[0]</span></td><td>James made sure to let the staff know that he does NOT want morphine for his chest pain, citing a past struggle with opioids and other substances.</td></tr></tbody></table></div>
+</div>
+  </div>
+</div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a name="bottom"> </a>
+
+    <!-- FOOTER -->
+
+    <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+        <div class="container">  <!-- container -->
+        <div class="inner-wrapper">
+            <p>
+            IG © <span>2026</span> <a style="color:var(--footer-hyperlink-text-color)" href=""></a>.  Package package:fhir.onc.bhp@0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="https://hl7.org/fhir/R4">FHIR R4</a>. Generated
+            <span title="&lt;time datetime='2026-10-12T12:11:42.4784895+00:00'&gt;10/12/2026 12:11:42 PM +00:00&lt;/time&gt;">
+                <span>2026-10-12</span>
+            </span>
+            <br/>
+            <span style="color: var(--footer-highlight-text-color)">
+                Links: 
+                <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                <!-- FROM HL7 FHIR BASE TEMPLATE -->
+                <a style="color:var(--footer-hyperlink-text-color)" href="https://fhir.org/guides/onc/bhp/history.html">Version History</a> |
+                <a style="color:var(--footer-hyperlink-text-color)" target="_blank" href="https://github.com/HL7/us-behavioral-health-profiles/issues/new">Propose a change</a>
+            </span>
+            </p>
+        </div>  <!-- /inner-wrapper -->
+        </div>  <!-- /container -->
+    </div>  <!-- /segment-footer -->
+
+    <div id="segment-post-footer" class="segment hidden">
+        <div class="container">
+
+        </div>
+    </div>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+
+    <script src="static/styles/dependencies/prism@1.21.0/prism.min.js"></script>
+    <script src="static/styles/dependencies/anchorjs@4.1.0/anchor.min.js"></script>
+    <script src="static/styles/dependencies/clipboard@2.0.0/clipboard.min.js"></script>
+
+    <script type="text/javascript">
+        anchors.options.visible = 'hover'
+        anchors.add()
+
+        // IP statements' "Show Usage" (scripts/build_ip_statements.py): Simplifier
+        // strips inline onClick from page content, so the handler lives here.
+        $(document).on('click', '[id^="ipp_"]', function () {
+            $('#ipp2_' + this.id.slice(4)).show();
+            $(this).hide();
+        });
+    </script>
+
+    <!-- HL7 BASE TEMPLATE CUSTOM JS + FIXES FOR COLLISIONS WITH SIMPLIFIER STYLE -->
+    <script src="static/styles/dependencies/hl7-custom/custom.js"></script>
+
+
+    <!-- IMAGES REFERENCED FROM CSS -->
+    <style>
+
+        a[href$=".sch"]:after, a[href$=".xlsx"]:after, a[href$=".zip"]:after, a[href$=".tgz"]:after, a[href$=".xml"]:not([no-download^="true"]):after, a[href$=".json"]:not([no-download^="true"]):after, a[href$=".csv"]:after, a[href$=".ttl"]:not([no-download^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/download.png);
+        }
+
+        p a[href^="http://"]:not([no-external^="true"]):after, p a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        li a[href^="http://"]:not([no-external^="true"]):after, li a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        .btn-copy {
+            background-image: url('static/styles/custom-simplifier-hl7-fhir/images/noun_copy to clipboard_1669410.png');
+        }
+
+        .watermark {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/watermark.png);
+        }
+
+        li.nselected {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/strip.png);
+        }
+
+        .dragon::before {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/dragon.png);
+        }
+
+        a.to-top {
+            background: url(static/styles/custom-simplifier-hl7-fhir/images/theme/up.png) no-repeat;
+        }
+
+    </style>
+
+</body>
+</html>

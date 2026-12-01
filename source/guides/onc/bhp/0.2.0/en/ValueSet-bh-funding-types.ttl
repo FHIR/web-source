@@ -1,0 +1,79 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/ValueSet/bh-funding-types> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "bh-funding-types"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet bh-funding-types</b></p><a name=\"bh-funding-types\"> </a><a name=\"hcbh-funding-types\"> </a><ul><li>Include these codes as defined in <a href=\"ig-technical_artifacts-artifacts-codesystem-bh-funding-type-codes.html\"><code>http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes</code></a><span title=\"Version is explicitly stated to be 0.2.0\"> version ?0.2.0</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td><a href=\"ig-technical_artifacts-artifacts-codesystem-bh-funding-type-codes.html#bh-funding-type-codes-discretionary\">discretionary</a></td><td>Discretionary Funding</td><td>Discretionary Funding</td></tr><tr><td><a href=\"ig-technical_artifacts-artifacts-codesystem-bh-funding-type-codes.html#bh-funding-type-codes-grant-funding-type\">grant-funding-type</a></td><td>Grant Funding Type</td><td>Grant Funding Type</td></tr><tr><td><a href=\"ig-technical_artifacts-artifacts-codesystem-bh-funding-type-codes.html#bh-funding-type-codes-funding-program-info\">funding-program-info</a></td><td>Program Funding Information</td><td>Program Funding Information</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.org/guides/onc/bhp/ValueSet/bh-funding-types"] ;
+  fhir:ValueSet.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.840.1.113883.4.642.40.1001.48.1" ]
+  ] ;
+  fhir:ValueSet.version [ fhir:value "0.2.0"] ;
+  fhir:ValueSet.name [ fhir:value "BehavioralHealthProgramFundingTypes"] ;
+  fhir:ValueSet.title [ fhir:value "Behavioral Health Program Funding Types"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-01T21:31:53+11:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "ONC"] ;
+  fhir:ValueSet.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "ONC" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.healthit.gov/" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "info@healthit.gov" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "This ValueSet defines coded concepts pertaining to a Behavioral Health program/grant."] ;
+  fhir:ValueSet.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "US" ] ;
+       fhir:Coding.display [ fhir:value "United States of America" ]
+     ]
+  ] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes" ] ;
+       fhir:ValueSet.compose.include.version [ fhir:value "0.2.0" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "discretionary" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Discretionary Funding" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "grant-funding-type" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Grant Funding Type" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "funding-program-info" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Program Funding Information" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/ValueSet/bh-funding-types.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,1832 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>package:fhir.onc.bhp@0.2.0 | scope_and_usage - FHIR R4</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <!-- FAVICONS -->
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-144.png" sizes="144x144"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-114.png" sizes="114x114"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-72.png" sizes="72x72"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="static/styles/custom-simplifier-hl7-fhir/images/favicon.png"/>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+    <link href="static/styles/dependencies/bootstrap@3.4.1/bootstrap-fhir.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/jqueryui@1.11.1/jquery-ui.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/prism@1.21.0/prism.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/rendering/rendering.min.css" rel="stylesheet"/>
+
+    <script src="static/styles/dependencies/jquery@3.7.0/jquery.min.js"></script>
+    <script src="static/styles/dependencies/bootstrap@3.4.1/bootstrap.min.js"></script>
+    <script src="static/styles/dependencies/rendering/stu3TreeTable.min.js"></script>
+    <script src="static/styles/dependencies/rendering/baseTreetable.min.js"></script>
+     
+    <!-- HL7 BASE TEMPLATE THEME + FIXES FOR COLLISION WITH SIMPLIFIER STYLE -->
+    <link href="static/styles/custom-simplifier-hl7-fhir/style.css?v=1dd5a428a8fb880" rel="stylesheet"/>
+
+</head>
+
+<body onload="document.body.style.opacity='1'">
+
+    <!-- HEADER -->
+    <div id="segment-header" class="segment">
+        <div class="container">
+
+            <div id="hl7-nav">
+                <a id="hl7-logo" no-external="true" href="http://hl7.org">
+                    <img height="50" alt="Visit the HL7 website" src="static/styles/custom-simplifier-hl7-fhir/images/ONC_Primary-Vertical_Full_Color@4x.png"/>
+                </a>
+            </div>
+
+            <div id="family-nav">
+                <a id="family-logo" no-external="true" href="http://hl7.org/fhir"><img height="50" alt="Visit the FHIR website" src="static/styles/custom-simplifier-hl7-fhir/images/fhir-logo-www.png"/> </a>
+            </div>
+
+            <div id="ig-status">
+                <p>
+                    <span style="font-size:12pt;font-weight:bold">US Behavioral Health Profiles Implementation Guide</span>
+                    <br/>
+                    <span style="display:inline-block;">
+                        0.2.0
+                        <!-- <img alt="TODO:jurisdiction-name" flag" src="static/styles/custom-simplifier-hl7-fhir/images/nl.svg" height="16" title="TODO:jurisdiction-name"/> -->
+                    </span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-navbar" class="segment">
+        <div id="stripe"> </div>
+        <div class="container">
+            <div class="header" role="banner" aria-label="Header">
+                
+
+<nav class="navbar navbar-default" role="navigation">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+
+        </div>
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav">
+
+
+                    <li>
+                        <a href="ig.html">
+                            Table of Contents
+                        </a>
+                    </li>
+
+                        <li>
+                            <a href="ig-home.html">
+                                IG Home
+                            </a>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Background <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-background-uscdi_bh_elements.html">
+                                            USCDI+ BH Elements
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                User Story <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-user_story-summary_story.html">
+                                            Summary Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-full_story.html">
+                                            Full Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-quick_facts.html">
+                                            Quick Facts
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Technical Artifacts <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_examples.html">
+                                            +BH to FHIR Examples
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_profiles.html">
+                                            +BH to FHIR Profiles
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-artifacts.html">
+                                            Artifact Index
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="ig-downloads.html">
+                                Downloads
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-change_log.html">
+                                Change Log
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-license.html">
+                                License
+                            </a>
+                        </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-breadcrumb" class="segment">
+        <div class="container">
+            <ul class="breadcrumb">
+                
+
+<ol class="breadcrumb">
+
+            <li><a href="ig.html">Table of Contents</a></li>
+
+    <li class="active">scope_and_usage</li>
+
+</ol>
+
+
+            </ul>
+        </div>
+    </div>
+
+    <a name="top"> </a>
+
+    <!-- MAIN CONTENT -->
+
+    <div id="segment-content" class="segment">
+        <div class="container">
+            <div class="row">
+                <div class="inner-wrapper">
+                    <div class="col-12">
+                        <!--ReleaseHeader--><p id="publish-box">This page is part of the US Behavioral Health Profiles (v0.2.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version in its permanent home (it will always be available at this URL).  For a full list of available versions, see the <a data-no-external="true" href="http://fhir.org/guides/onc/bhp/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+                        
+
+<h1 id="scope-and-usage">Scope and Usage</h1>
+<p>The USCDI+ Behavioral Health (BH) initiative is designed to facilitate the seamless integration and exchange of behavioral health data across various healthcare settings. By harmonizing and advancing a core list of standardized interoperable data elements, the initiative aims to capture comprehensive treatment data for adults with mental health and substance use disorders. This effort is aligned with the reporting requirements of the Substance Abuse and Mental Health Services Administration (SAMHSA) for Substance Use and Mental Health Block Grants, thus supporting funding, reporting, monitoring outcomes, and developing performance measures.</p>
+<h2 id="behavioral-health-use-cases">Behavioral Health Use Cases</h2>
+<h2 id="cross-walk-table-working-draft">Cross walk table working draft</h2>
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
+  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
+.tg .tg-0lax{text-align:left;vertical-align:top}
+</style>
+<table class="tg"><thead>
+  <tr>
+    <th class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:white;background-color:#156082">USCDI+   BH </span><br/><span style="font-weight:700;text-decoration:none;color:white;background-color:#156082">     Data Class</span></th>
+    <th class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:white;background-color:#156082">USCDI + BH </span><br/><span style="font-weight:700;text-decoration:none;color:white;background-color:#156082">     Data Element</span></th>
+    <th class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:white;background-color:#156082">USCDI+ BH Data Element Description</span></th>
+    <th class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:white;background-color:#CAEDFB">Column1</span></th>
+    <th class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:white;background-color:#156082">Proposed FHIR profile</span></th>
+    <th class="tg-0lax">Suggested FHIR data element <br/>     (if applicable)</th>
+    <th class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:white;background-color:#156082">Behavioral Health FHIR</span>  <span style="font-weight:700;text-decoration:none;color:white;background-color:#156082">Example</span></th>
+    <th class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:white;background-color:#156082">Example description</span></th>
+    <th class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:white;background-color:#156082">User Story Narrative/RWE</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Adverse   Event</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Adverse Event</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">An event that may be related to unintended effects on a   patient or research participant.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><a href="https://www.hl7.org/fhir/adverseevent.html">Adverse Event -Base FHIR</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/AdverseEvent-fall-adverse-event-example-1.html">fall-adverse-event-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a fall adverse event</span> </td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Allergies and Intolerances</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Reaction</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Harmful or undesired physiologic response   following exposure to a pharmacologic agent or class of agents.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><a href="https://www.hl7.org/fhir/adverseevent.html"><span style="text-decoration:none;color:black">US Core AllergyIntolerance   Profile</span></a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">allergyIntolerance.reaction.manifestation</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/AllergyIntolerance-peanut-allergy-example-1.html">peanut-allergy-example-1</a><br/><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/AllergyIntolerance-peanut-allergy-example-1.html">     penicillin-allergy-example-1</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Examples of allergic   response to peanuts and penciliin</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Allergies and Intolerances</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Substance (Medication)</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Pharmacologic agent believed to cause a harmful   or undesired physiologic response following exposure.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><a href="https://www.hl7.org/fhir/adverseevent.html"><span style="text-decoration:none;color:black">US Core AllergyIntolerance   Profile</span></a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">allergyIntolerance.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/AllergyIntolerance-peanut-allergy-example-1.html">peanut-allergy-example-1</a><br/><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/AllergyIntolerance-peanut-allergy-example-1.html">     penicillin-allergy-example-1</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of allergy to   penicillin</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Allergies and Intolerances</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Substance (Non-Medication)</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Non-pharmacologic agent believed to cause a   harmful or undesired physiologic response following exposure.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to latex, eggs, pollen, and peanuts.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><a href="https://www.hl7.org/fhir/adverseevent.html"><span style="text-decoration:none;color:black">US Core AllergyIntolerance   Profile</span></a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">allergyIntolerance.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/AllergyIntolerance-peanut-allergy-example-1.html">peanut-allergy-example-1</a><br/><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/AllergyIntolerance-peanut-allergy-example-1.html">     penicillin-allergy-example-1</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of allergy to   peanuts</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Care Team Member(s)</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Care Team Member Role</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Responsibility of an individual within the care   team. Examples include but are not limited to primary care physician and   caregiver.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><a href="https://www.hl7.org/fhir/adverseevent.html"><span style="text-decoration:none;color:black">US Core Care Team Profile</span></a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">careTeam.participant.role</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/CareTeam-bh-care-team-example-1.html">Care Team Example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a mental   health counselor as part of the care team</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Care Team Member(s)</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Care Team Member Telecom</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Phone or email contact information for a care   team member.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Care Practitioner Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">practitioner.telecom</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Practitioner-ed-physician-example-1.html">ed-physician-example	</a><br/><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Practitioner-ed-physician-example-1.html">     pcp-provider-example	</a><br/><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Practitioner-ed-physician-example-1.html">     mental-health-provider-examplee</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Examples of a patient's   emeergency room provider, Primary care provider and mental health provider   telecom</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Care Team Member(s)</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Care Team Member Identifier</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Sequence of characters used to uniquely refer   to a member of the care team. Examples include but are not limited to   National Provider Identifier (NPI) and National Council of State Boards of   Nursing Identifier (NCSBN ID).</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Care Practitioner Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">practitioner.identifier</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Practitioner-ed-physician-example-1.html">ed-physician-example	</a><br/><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Practitioner-ed-physician-example-1.html">     pcp-provider-example	</a><br/><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Practitioner-ed-physician-example-1.html">     mental-health-provider-examplee</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Examples of a patient's   emeergency room provider, Primary care provider and mental health provider   identifiers</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Clinical Notes</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Mental Health Consultation Note</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Response to request from a mental health   clinician for an opinion, advice, or service from another clinician.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:black">US Behavioral Health Mental Health   Clinical Notes Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">documentReference.type</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/DocumentReference-mental-health-consult-note-example-1.html">mental-health-consult-note-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Example of a mental health consult note. </span>Clinical   details of note content are encoded (base64)</td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Clinical Notes</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Mental health Discharge summary</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Synopsis of a patient’s admission and mental   health course in a hospital or post-acute care setting.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Usage note: Must contain admission and discharge dates and locations,   discharge instructions, and reason(s) for hospitalization.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:black">US Behavioral Health Mental Health   Clinical Notes Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">documentReference.type</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/DocumentReference-mental-health-discharge-summary-example-1.html">mental-health-discharge-summary-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Example of a Mental health Discharge summary. </span>Clinical details of note content are encoded (base64)</td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Clinical Notes</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Mental Health History &amp; Physical</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Summary of current and past mental health   conditions and observations used to inform an episode of care. Examples   include but are not limited to admissions, surgeries, and other procedures.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:black">US Behavioral Health Mental Health   Clinical Notes Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">documentReference.type</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/DocumentReference-mental-health-hx-physical-example-1.html">mental-health-hx-physical-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Example of a mental health history and physical note.   Clinical details of note content are encoded (base64)</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Clinical Notes</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Mental Health Procedure Note</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Synopsis of non-operative mental health   procedure.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:black">US Behavioral Health Mental Health   Clinical Notes Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">documentReference.type</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/DocumentReference-mental-health-procedure-example-1.html">mental-health-procedure-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a mental   health procedure note. Clinical details of note content are encoded (base64)</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Clinical Notes</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Mental Health Progress Note</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Summary of a patient’s mental health interval   status during an encounter.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to hospitalization, outpatient visit,   and treatment with a post-acute care provider, or other healthcare encounter.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:black">US Behavioral Health Mental Health   Clinical Notes Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">documentReference.type</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/DocumentReference-mental-health-progress-example-1.html">mental-health-progress-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a mental   health progress note. Clinical details of note content are encoded (base64)</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Clinical Tests</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Clinical Test</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Non-imaging or non-laboratory test.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to electrocardiogram (ECG), visual   acuity exam, macular exam, and graded exercise testing (GXT).</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Clinical Result   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-ekg-observation-example-1.html">ekg-observation-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of   electocardiagram test</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Clinical Tests</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Clinical Test Result/Report</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Findings of clinical tests.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Clinical Result   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.value</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-ekg-observation-example-1.html">ekg-observation-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of   electocardiagram with normal sinus rthym</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Consent</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Consent</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow">Consent   related to the release of information to non-HIPAA covered organizations</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/fhir-sdoh-clinicalcare/StructureDefinition-SDOHCC-Consent.html">SDOH Clinical Care Consent Profile</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Consent-SDOHCC-ConsentInformationDisclosure-example-1.html">SDOHCC-ConsentInformationDisclosure-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a consent   for information disclosure</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Diagnostic Imaging</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Diagnostic Imaging Report</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Interpreted results of imaging tests.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Usage Note: Includes both structured and unstructured (narrative)   components.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Diagnostic Report</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">diagnosticReport.result</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/DiagnosticReport-ekg-impression-report-example-1.html">ekg-impression-report-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of EKG   impression report</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Diagnostic Imaging</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Diagnostic Imaging Test</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Tests that generate visual images and require   interpretation by qualified professionals.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to radiographic, photographic, and   video images.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Diagnostic Report</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">diagnosticReport.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/DiagnosticReport-ekg-impression-report-example-1.html">ekg-impression-report-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of EKG test   report</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Encounter Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Diagnosis Rank</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Ranking of the diagnosis relevent to the   encounter</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Encounter Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">encounter.diagnosis.rank</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Encounter-discharge-encounter-example-3.html">discharge-encounter-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow">Example of the ranking of diagnosis in the discharge   encounter.</span> </td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Encounter Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Encounter Diagnosis</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Coded diagnoses associated with an episode of   care.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Encounter Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">encounter.diagnosis</span> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">discharge-encounter-example</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow">Example of encounter diagnosis</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Encounter Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Encounter Disposition</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Place or setting to which the patient left a   hospital or encounter.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Encounter Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">encounter.hospitalization.dischargeDisposition</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">discharge-encounter-example</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow">Example of encounter disposition</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Encounter Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Encounter Location</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Place where a patient’s care is delivered.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Encounter Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">encounter.location</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">discharge-encounter-example</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow">Example of encounter location</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Encounter Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Encounter Time</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Date/times related to an encounter.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to scheduled appointment time, check   in time, and start and stop times.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Encounter Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">encounter.period</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">discharge-encounter-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     pcp-encounter-example</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow">Example of encoutner time</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Encounter Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Encounter Type</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Category of health care service. Examples   include but are not limited to office visit, telephone assessment, and home   visit.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Encounter Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">encounter.type</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">discharge-encounter-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     pcp-encounter-example</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow">Example of encoutner type</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Facility Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Facility Type</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Category describing available services or   resources. Examples include but are not limited to laboratory, pharmacy,   hospital, ambulatory providers, long-term and post-acute care, and pharmacy.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">US   Core Location Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">location.type</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Location-ed-location-example-1.html">obs-location-example</a><br/><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Location-ed-location-example-1.html">     ed-location-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Examples of facility   locations</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Family Health History</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Family Health History</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Family Health History is an element of patient   health data capturing relevant coded health data of a patient's family.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:black">US Behavioral Health Mental Health   Clinical Notes Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/DocumentReference-mental-health-progress-example-1.html">mental-health-progress-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of clinical   note that contains family health history</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Federal/State Grants Reporting Requirements</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Grant Number</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">A unique identifier for a grant.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:black">US Behavioral Health Grant Information   Observation Profle</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-bh-grant-info-observation-example-1.html">bh-grant-info-observation-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a grant with   a unique identifier</span> </td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Federal/State Grants Reporting Requirements</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Grant Program ID</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">The grant program identifier provides more   granular detail about the funded program.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:black">US Behavioral Health Grant Information   Observation Profle</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.extension</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-bh-grant-info-observation-example-1.html">bh-grant-info-observation-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a grant   program ID</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Federal/State Grants Reporting Requirements</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Grant/Funding Type</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">The specific program or project funded by a   grant/fund.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:black">US Behavioral Health Grant Information   Observation Profle</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.category</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-bh-grant-info-observation-example-1.html">bh-grant-info-observation-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of an   identified grant funding type</span> </td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Goals and Preferences</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Care Experience Preference</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Person's goals, preferences, and priorities for   overall experiences during their care and treatment.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to religious beliefs, dislikes and   fears, and thoughts and feelings to be shared.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Care Experience Preference Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-provider-preference-observation-example-2.html">provider-preference-observation-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a care   experience preference for female providers</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Goals and Preferences</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Patient Goals</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Desired outcomes of patient’s care.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Goal Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">goal.description</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Goal-social-connection-example-1.html">social-connection-example-1</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of an improving   patient goal improve toward adequate social participation</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Goals and Preferences</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">SDOH Goals</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Desired future states for an identified Social   Determinants of Health-related health concern, condition, or diagnosis.   Examples include but are not limited to food security, transportation   security, and ability to access health care.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Goal Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">goal.description</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Goal-food-insecurity-example-1.html">food-insecurity-example</a><br/><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Goal-food-insecurity-example-1.html">     housing-insecurity-example</a><br/><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Goal-food-insecurity-example-1.html">     transportation-insecurity-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Examples of food,   housing, and transportation SDOH goals</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Goals and Preferences</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Treatment Intervention Preference</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Person's goals, preferences, and priorities for   care and treatment in case that person is unable to make medical decisions   because of a serious illness or injury.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Treatment   Intervention Preference Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-no-morphine-preference-observation-example-1.html">no-morphine-preference-observation-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a treatment   intervention preference to avoid morphine based on past history of substance   abuse.</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Insurance Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Plan Category</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Coverage Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Coverage-medicare-coverage-example-1.html">medicare-coverage-example</a></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Insurance Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Plan Name</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Coverage Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">coverage.payor.name</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Coverage-medicare-coverage-example-1.html">medicare-coverage-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of health insurance coverage name</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Insurance Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Coverage Status</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Presence or absence of health care insurance.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Coverage Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">coverage.status</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Coverage-medicare-coverage-example-1.html">medicare-coverage-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of health   insurance coverage status</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Insurance Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Coverage Type</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Category of health care payers, insurance   products, or benefits.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to Medicaid, commercial, HMO, Medicare   Part D, and dental.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Coverage Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">coverage.type</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Coverage-medicare-coverage-example-1.html">medicare-coverage-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of health   insurance coverage type</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Insurance Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Group Identifier</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Sequence of characters used to uniquely refer   to a specific health insurance plan.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Coverage Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">coverage.class:group</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Coverage-medicare-coverage-example-1.html">medicare-coverage-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of health   insurance group identifier</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Insurance Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Member Identifier</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Sequence of characters used to uniquely refer   to an individual with respect to their insurance.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Coverage Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">coverage.memberID</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Coverage-medicare-coverage-example-1.html">medicare-coverage-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of health   insurance member identifier</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Insurance Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Payer Identifier</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Sequence of characters used to uniquely   refer to an insurance payer.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Coverage Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">coverage.payor.identifier</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Coverage-medicare-coverage-example-1.html">medicare-coverage-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of health   insurance payer identifier</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Insurance Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Relationship to Subscriber</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Relationship of a patient to the primary   insured person.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Coverage Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">coverage.relationship</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Coverage-medicare-coverage-example-1.html">medicare-coverage-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of health   insurance relationship to subscriber</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Insurance Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Subscriber Identifier</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Sequence of characters used to uniquely refer   to the individual that selects insurance benefits.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Coverage Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">coverage.subscriberID</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Coverage-medicare-coverage-example-1.html">medicare-coverage-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of health   insurance subscriber ID</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Depression Assessment</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core QuestionnaireResponse</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/QuestionnaireResponse-phq-9-example-1.html">phq-9-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of a depression assessment/screening - PHQ-9</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Mental/Cognitive Status</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Assessment or screening for the presence of a   mental or behavioral problem. Examples include but are not limited to   alertness, orientation, comprehension, concentration, and immediate memory   for simple commands.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-cognitive-status-observation-example-3.html">cognitive-status-observation-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of a mental/cognitive health status   assessment</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Anxiety Assesment</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">anxiety-assessment-observation-example-1</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of an anxiety assessment/screening</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Alcohol Use</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Evaluation of a patient's consumption of   alcohol. Examples include but are not limited to history of alcohol use,   alcohol use disorder identification test and alcohol intake assessment.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:yellow">are we missing an example of   alcohol assessment? AUDIT-c</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of alchol abuse health status assessment</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Disability Status</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Assessments of a patient’s physical, cognitive,   intellectual, or psychiatric disabilities.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to- vision, hearing, memory, and   activities of daily living.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-disability-status-observation-example-1.html">disability-status-observation-example-1</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of disability status healh status assessment</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Food Insecurity</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Uncertain, limited, or unstable access to food   that is: adequate in quantity and in nutritional quality; culturally   acceptable; safe and acquired in socially acceptable ways.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/QuestionnaireResponse-BHP-QuestionnaireResponsePRAPAREExample-1.html">PRAPARE-QuestionnaireResponse-Example-1</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of SDOH food assessment/screening</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Functional Status</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Assessment of a person’s ability to perform   activities of daily living and activities across other situations and   settings.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to bathing, ambulation, and preparing   a light meal.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-barthel-index-functional-status-example-1.html">barthel-index-functional-status-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of functional helath status   assessment/screening</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Housing Instability</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Currently consistently housed but experiencing   any of the following circumstances in the last 12 months: behind on rent or   mortgage, 3 or more relocations, housing cost burden, homelessness, or risk   of eviction.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/QuestionnaireResponse-BHP-QuestionnaireResponsePRAPAREExample-1.html">PRAPARE-QuestionnaireResponse-Example-1</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of SDOH housing assessment/screening</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Pregnancy Status</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">State or condition of being pregnant or intent   to become pregnant.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to pregnant, not pregnant, and   unknown.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Pregnancy Status Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.value</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-pregnancy-status-example-1.html">pregnancy-status-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of pregnancy status health status assessment</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">SDOH Assessment</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Screening questionnaire-based, structured   evaluation for a Social Determinants of Health- related risk.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to food, housing, and transportation   security.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/QuestionnaireResponse-BHP-QuestionnaireResponsePRAPAREExample-1.html">PRAPARE-QuestionnaireResponse-Example-1</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of SDOH health status assessment</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Smoking Status</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Assessment of a patient’s smoking behaviors.   Examples include but are not limited to pack- years and current use.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Smoking Status Observation Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.value</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-non-smoker-example-1.html">non-smoker-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of smoking health status assessment</span> </td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Substance Use</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Evaluation of a patient's reported use of drugs   or other substances for non-medical purposes or in excess of a valid   prescription. Examples include but are not limited to substance use disorder   score, and substance use knowledge assessment.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Condition Problems and Health   Concerns Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Condition-substance-abuse-condition-example-1.html">substance-abuse-condition-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of substance use health status assessment</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Transportation Insecurity</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">A condition in which one is regularly   unable to move from place to place in a safe and timely manner because one   lacks the material, economic or social resources necessary for   transportation.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">PRAPARE-QuestionnaireResponse-Example-1</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of SDOH transportation assessment/screening</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Suicide Risk Assessment</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">An evaluation to identify individuals that   require further suicide safety assessment.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/QuestionnaireResponse-C-SSRS-example-1.html">c-sses-9-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of Suicide Risk assessment/screening</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Interpersonal Violence</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Violence between individuals, subdivided into   family and intimate partner violence and community violence.</span> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/QuestionnaireResponse-hark-example-1.html">hark-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of Interpersonal Violence   assessment/screening</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Mental Health Status Screen</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">An evaluation of an individual's mental   well-being to identify signs of potential mental health disorders that   indicate a need for a more comprehensive assessment.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-cognitive-status-observation-example-3.html">cognitive-status-observation-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of a behavioral health focused mental health   status screening</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Health Status Assessments</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Mental Trauma and PTSD Assessment</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Evaluation of the presence of trauma history   and the severity of PTSD symptoms.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Screening Assessment   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/QuestionnaireResponse-ace-example-1.html">ace-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of a mental trauma or PTSD   assessment/screening</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Immunizations</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Immunizations</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Vaccine product administered, planned, or   reported.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Immunization Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">immunization.vaccineCode</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Immunization-flu-vaccine-example-1.html">flu-vaccine-example - US Behavioral Health Profiles   Implementation Guide v0.2.0 (fhir.org)</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of immunization   - flu</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Laboratory</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Tests</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Analysis of specimens derived from humans which   provide information for the diagnosis, prevention, treatment of disease, or   assessment of health.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Clinical Result   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:yellow">missing lab result example</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of laboratory   test</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Laboratory</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Values/Results</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Documented findings of a tested specimen   including structured and unstructured components.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Laboratory Result Observation   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.value</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:yellow">missing lab result example</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of laboratory   test result</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Medications</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Discharge Medications</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Indication that a medication should be taken by   or given to the patient after being discharged from an encounter.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Medication Request Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black"> </span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/MedicationRequest-paroxetine-discharge-med-example-1.html">paroxetine-discharge-med-example - US Behavioral   Health Profiles Implementation Guide v0.2.0 (fhir.org)</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext"> </span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Medications</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Dose</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Amount of a medication for each administration.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Medication Request Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black"> </span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/MedicationRequest-paroxetine-discharge-med-example-1.html">paroxetine-discharge-med-example - US Behavioral   Health Profiles Implementation Guide v0.2.0 (fhir.org)</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext"> </span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Medications</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Dose Unit of Measure</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Units of measure of a medication.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to milligram (mg) and milliliter (mL).</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Medication Request Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black"> </span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/MedicationRequest-paroxetine-discharge-med-example-1.html">paroxetine-discharge-med-example - US Behavioral   Health Profiles Implementation Guide v0.2.0 (fhir.org)</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext"> </span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Medications</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Medications</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Pharmacologic agent used in the diagnosis,   cure, mitigation, treatment, or prevention of disease.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Medication Request Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black"> </span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/MedicationRequest-paroxetine-discharge-med-example-1.html">paroxetine-discharge-med-example - US Behavioral   Health Profiles Implementation Guide v0.2.0 (fhir.org)</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext"> </span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Medications</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Medication Adherence</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Statement of whether a medication has been   consumed according to instructions.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to taking as directed, taking less   than directed, and not taking.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Medication Request Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:yellow">need to add to a medication example</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext"> </span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Medications</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Medication Instructions</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Directions for administering or taking a   medication.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to prescription directions for taking   a medication, and package instructions for over-the-counter   medications.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Usage notes: May include route, quantity, timing/frequency, and special   instructions (PRN, sliding scale, taper).</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Medication Request Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black"> </span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/MedicationDispense-bupropion-dispense-example-1.html">https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/MedicationDispense-bupropion-dispense-example-1.html</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext"> </span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Medications</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Medication Quantity</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">The amount of medication, including the   unit of measure, that is prescribed or dispensed.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Medication Request Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black"> </span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/MedicationDispense-bupropion-dispense-example-1.html">https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/MedicationDispense-bupropion-dispense-example-1.html</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext"> </span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Medications</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Medications Dispensed</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Description/ list of medications supplied   to a patient with the intention that it is subsequently consumed by the   patient.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Medication Dispense Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black"> </span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/MedicationDispense-bupropion-dispense-example-1.html">https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/MedicationDispense-bupropion-dispense-example-1.html</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext"> </span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Name to Use</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Name that should be used when addressing   or referencing a person.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.name.use</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Patient-bh-patient-example.html">James Wolff - Patient</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of patient with   a preferred name of James</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Current Address</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Place where a person is located or may be   contacted. Includes street name, number, city/town, state, and zip code.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.address</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Patient-bh-patient-example.html">James Wolff - Patient</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of patient   address</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Date of Birth</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Known or estimated year, month, and day of the   patient's birth.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.birthDate</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Patient-bh-patient-example.html">James Wolff - Patient</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of date of   birth</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Email Address</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Unique identifier of an individual's email   account that is used to send and receive email messages.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black"> </span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Patient-bh-patient-example.html">James Wolff - Patient</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of address</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Ethnicity</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Patient's self-identification as Hispanic/   Latino or Non- Hispanic/ Non-Latino.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.ethnicity</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Patient-bh-patient-example.html">James Wolff - Patient</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of ethnicity</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">First Name</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">A personal name used before a family name.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.name.given</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Patient-bh-patient-example.html">James Wolff - Patient</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of first name,   born Jennifer</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Gender Identity</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">A person’s internal sense of being a man,   woman, both, or neither.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.genderIdentity</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Patient-bh-patient-example.html">James Wolff - Patient</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of gender   identify of ...</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Last Name</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Portion of one's personal name indicating   familial or communal ties.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.name.family</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Patient-bh-patient-example.html">James Wolff - Patient</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of last name</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Name Suffix</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Name component following family name that may   be used to describe a person's position in a family.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.name.suffix</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Patient-bh-patient-example.html">James Wolff - Patient</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of name suffix</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Phone Number</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Numbers and symbols to contact an individual   when using a phone.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.telecom</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Patient-bh-patient-example.html">James Wolff - Patient</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of prhone number</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Preferred Language</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Documented language that the patient would like   to use when discussing health care.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.communication.language</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">James   Wolff - Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow">Example of preferred language - English</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Race</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">An individual’s response to the race question   based upon self-identification.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.race</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">James   Wolff - Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of race</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Related Person's Name</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Name of a person with a legal or familial   relationship to a patient.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core RelatedPerson Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">relatedPerson.name</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/RelatedPerson-adult-child-relatedperson-example-1.html">adult-child-relatedperson-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of related   person's name</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Relationship Type</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Relationship of a person to a patient.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to parent, next-of-kin, guardian, and   custodian.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core RelatedPerson Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">relatedPerson.relationship</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/RelatedPerson-adult-child-relatedperson-example-1.html">adult-child-relatedperson-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of related   person's relationship of adult child</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Sex</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Documentation of a specific instance of sex   and/or gender information.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.sex</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">James   Wolff - Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of sex</span> </td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Sexual Orientation</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">A person’s identification of their emotional,   romantic, sexual, or affectional attraction to another person.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Observation Sexual Orientation   Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.value</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">sexual-orientation-example-1</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of sexual   orienation - bisexual</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Tribal Affiliation</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Tribe or band with which an individual   associates.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.tribalAffiliation</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">James   Wolff - Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of tribal   affiliation</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Date of Death</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Known or estimated year, month, and day of the   patient's death.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.deceased</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">James   Wolff - Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of not dead</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Identifier</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">An identifier for the patient.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">patient.identifier</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">James Wolff - Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of patient   identifier</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Demographics</span>  </td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Pronoun</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Words that can replace   a person’s name when addressing or referring to a person</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:yellow">patient.name.use</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">James Wolff - Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of preferred   pronouns</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Patient Summary and Plan</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Assessment and Plan of Treatment</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Health professional’s conclusions and   working assumptions that will guide treatment of the patient.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Document Reference</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">n/a</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/DocumentReference-mental-health-progress-example-1.html">mental-health-progress-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of assessment   and plan of treatment recorded within a note.</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Problems</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Problems/Conditions</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Condition, diagnosis, or reason for seeking   medical attention.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Condition Problems and Health   Concerns Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">condition.code</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">panic-attack-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     chest-pain-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     grief-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     substance-abuse-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     diabetes-condition-example</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Examples of diagnosis</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Problems</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">SDOH Problems/Health Concerns</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Social Determinants of Health-related health   concerns, conditions, or diagnoses.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to homelessness and food insecurity.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Condition Problems and Health   Concerns Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">condition.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Condition-substance-abuse-condition-example-1.html">substance-abuse-condition-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of an SDOH   health concern</span>  <span style="font-weight:400;text-decoration:none;color:windowtext">-</span>  <span style="font-weight:400;text-decoration:none;color:windowtext">history of substance abuse</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Problems</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Date of Diagnosis</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Date of first determination by a qualified   professional of the presence of a problem or condition affecting a patient.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Condition Problems and Health   Concerns Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">condition.onset</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">panic-attack-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     chest-pain-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     grief-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     substance-abuse-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     diabetes-condition-example</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of diagnosis</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Problems</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Date of Onset</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Date when a problem/ condition started.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Condition Problems and Health   Concerns Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">condition.onset</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">panic-attack-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     chest-pain-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     grief-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     substance-abuse-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     diabetes-condition-example</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of diagnosis   onset</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Problems</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Date of Resolution</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Date of subsiding or termination of a symptom,   problem or condition.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Condition Problems and Health   Concerns Profile</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">condition.abatement</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:underline;color:#467886">panic-attack-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     chest-pain-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     grief-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     substance-abuse-condition-example</span><br/><span style="font-weight:400;text-decoration:underline;color:#467886">     diabetes-condition-example</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of diagnosis   resolution - resolve chest pain</span> </td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Harm Reduction Activities</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:yellow"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">procedure.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Procedure-harm-reduction-example-1.html">harm-reduction-activities-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of harm   reduction activities</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Performance Time</span></td>
+    <td class="tg-0lax"> <span style="font-weight:400;text-decoration:none;color:black">Time   and/or date a procedure is performed</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">procedure.performed</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Procedure-alcohol-prevetion-education-example-1.html">alcohol-prevetion-education-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a documented   time when alcohol prevention information was provided</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Activity performed for or on a patient as part   of the provision of care.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">procedure.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Procedure-alcohol-prevetion-education-example-1.html">alcohol-prevetion-education-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a provision   of alcohol prevention education</span> </td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Reason for Referral</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Explanation or justification for a referral or   consultation.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">serviceRequest.reasonReference</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/ServiceRequest-ServiceRequest-peer-mentoring-example-1.html">Social Connection SDOH Referral</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a referral   for peer support with reason of depression</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">SDOH Interventions</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Actions or services to address an identified   Social Determinants of Health-related health concern, condition, or   diagnosis.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to education about food pantry program   and referral to non- emergency medical transportation program.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">US   Core Service Request</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">serviceRequest.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/ServiceRequest-ServiceRequest-peer-mentoring-example-1.html">Social Connection SDOH Referral</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of social   connection intervention</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Peer Coaching or Mentoring</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">A one-on-one relationship in which a peer   leader with more recovery experience than the person served encourages,   motivates, and supports a peer who is seeking to establish or strengthen his   or her recovery.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">US   Core Service Request</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:white">serviceRequest.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/ServiceRequest-ServiceRequest-peer-mentoring-example-1.html">Social Connection SDOH Referral</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of a referral   for peer support or mentoring</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Recovery Planning</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">A personalized client-centered approach to   empower clients to take an active role on their journey towards recovery.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Procedures</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">procedure.code</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:yellow">track as procedure</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:white">Example of recovery planning services</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Vital Signs</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Body Height</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">The vertical measurement of an individual's   stature from the feet to the top of the head when standing upright.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Body Height</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-height-example-1.html">height-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of body height</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Vital Signs</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Body Temperature</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Temperature is a measure of the patient's   ability to generate and get rid of heat.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Body Temperature</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-temperature-example-1.html">temperature-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of body   temperature</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Vital Signs</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Body Weight</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">The measurement of weight without heavy items   located on the person.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Body Weight</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-weight-example-1.html">weight-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of body weight</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Vital Signs</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Diastolic Blood Pressure</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Diastolic blood pressure, the bottom number,   measures the force the heart exerts on the walls of the arteries in between   beats.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Diastolic Blood Pressure</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-blood-pressure-example-1.html">blood-pressure-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of diastolic   blood pressure</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Vital Signs</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Heart Rate</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Number of times the heart beats each minute.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Heart Rate</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-heart-rate-example-1.html">heart-rate-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of heart rate</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Vital Signs</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Pulse Oximetry</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Pulse oximetry is a test used to measure the   oxygen level (oxygen saturation) of the blood.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Pulse Oximetry</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-oxygen-saturation-example-1.html">oxygen-saturation-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of pulse   oximetry</span> </td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Vital Signs</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Respiratory Rate</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">The respiration rate is the number of breaths a   person takes per minute.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Respiratory Rate</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-respiratory-rate-example-1.html">respiratory-rate-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of respiratory   rate</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Vital Signs</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Systolic Blood Pressure</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Systolic blood pressure, the top number,   measures the force the heart exerts on the walls of the arteries each time it   beats.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Systolic Blood Pressure</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-blood-pressure-example-1.html">blood-pressure-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of systolic   blood pressure</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Vital Signs</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Average Blood Pressure</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Arithmetic average of systolic and diastolic   components of two of more blood pressure readings in a specified time period   or according to a specified algorithm or protocol.</span><br/><span style="font-weight:400;text-decoration:none;color:black">     Examples include but are not limited to 3-day morning and evening home monitoring,   clinical encounter repeat average, and 24-hour ambulatory measurement.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Average Blood Pressure (v7)</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-average-blood-pressure-example-1.html">average-blood-pressure-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of average   blood pressure</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"> </td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext;background-color:#CAEDFB"> </span></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Work Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Farmworker Status</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Data element capturing seasonal or migrant farm   work status.</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core Occupation Observation</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">observation.code</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Observation-usual-work-example-1.html">history-of-occupation-example</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of migrant   farm/citrus farmer</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Work Information</span></td>
+    <td class="tg-0lax"><span style="font-weight:700;text-decoration:none;color:windowtext">Veteran Status</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">Military service in the armed forces of the   United States or other nations, including the length and branch of service,   the military occupation, the location and type of duty (e.g., in the United   States or abroad with combat, combat support, or noncombat duties), and any   ongoing illness, injury, limitation, or disability that began during military   service (Institute of Medicine, Capturing Social and Behavioral Domains in   Electronic Health Records, Phase 2, p. 297 (2014)).</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black;background-color:#CAEDFB"> </span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:black">US Core   Patient</span></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:#467886">extension</span></td>
+    <td class="tg-0lax"><a href="https://build.fhir.org/ig/HL7/us-behavioral-health-profiles/Patient-bh-patient-example.html">James Wolff - Patient</a></td>
+    <td class="tg-0lax"><span style="font-weight:400;text-decoration:none;color:windowtext">Example of patient with   a veteran status equals true</span></td>
+    <td class="tg-0lax"></td>
+  </tr>
+</tbody></table>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a name="bottom"> </a>
+
+    <!-- FOOTER -->
+
+    <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+        <div class="container">  <!-- container -->
+        <div class="inner-wrapper">
+            <p>
+            IG © <span>2026</span> <a style="color:var(--footer-hyperlink-text-color)" href=""></a>.  Package package:fhir.onc.bhp@0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="https://hl7.org/fhir/R4">FHIR R4</a>. Generated
+            <span title="&lt;time datetime='2026-10-12T12:11:42.4784895+00:00'&gt;10/12/2026 12:11:42 PM +00:00&lt;/time&gt;">
+                <span>2026-10-12</span>
+            </span>
+            <br/>
+            <span style="color: var(--footer-highlight-text-color)">
+                Links: 
+                <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                <!-- FROM HL7 FHIR BASE TEMPLATE -->
+                <a style="color:var(--footer-hyperlink-text-color)" href="https://fhir.org/guides/onc/bhp/history.html">Version History</a> |
+                <a style="color:var(--footer-hyperlink-text-color)" target="_blank" href="https://github.com/HL7/us-behavioral-health-profiles/issues/new">Propose a change</a>
+            </span>
+            </p>
+        </div>  <!-- /inner-wrapper -->
+        </div>  <!-- /container -->
+    </div>  <!-- /segment-footer -->
+
+    <div id="segment-post-footer" class="segment hidden">
+        <div class="container">
+
+        </div>
+    </div>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+
+    <script src="static/styles/dependencies/prism@1.21.0/prism.min.js"></script>
+    <script src="static/styles/dependencies/anchorjs@4.1.0/anchor.min.js"></script>
+    <script src="static/styles/dependencies/clipboard@2.0.0/clipboard.min.js"></script>
+
+    <script type="text/javascript">
+        anchors.options.visible = 'hover'
+        anchors.add()
+
+        // IP statements' "Show Usage" (scripts/build_ip_statements.py): Simplifier
+        // strips inline onClick from page content, so the handler lives here.
+        $(document).on('click', '[id^="ipp_"]', function () {
+            $('#ipp2_' + this.id.slice(4)).show();
+            $(this).hide();
+        });
+    </script>
+
+    <!-- HL7 BASE TEMPLATE CUSTOM JS + FIXES FOR COLLISIONS WITH SIMPLIFIER STYLE -->
+    <script src="static/styles/dependencies/hl7-custom/custom.js"></script>
+
+
+    <!-- IMAGES REFERENCED FROM CSS -->
+    <style>
+
+        a[href$=".sch"]:after, a[href$=".xlsx"]:after, a[href$=".zip"]:after, a[href$=".tgz"]:after, a[href$=".xml"]:not([no-download^="true"]):after, a[href$=".json"]:not([no-download^="true"]):after, a[href$=".csv"]:after, a[href$=".ttl"]:not([no-download^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/download.png);
+        }
+
+        p a[href^="http://"]:not([no-external^="true"]):after, p a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        li a[href^="http://"]:not([no-external^="true"]):after, li a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        .btn-copy {
+            background-image: url('static/styles/custom-simplifier-hl7-fhir/images/noun_copy to clipboard_1669410.png');
+        }
+
+        .watermark {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/watermark.png);
+        }
+
+        li.nselected {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/strip.png);
+        }
+
+        .dragon::before {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/dragon.png);
+        }
+
+        a.to-top {
+            background: url(static/styles/custom-simplifier-hl7-fhir/images/theme/up.png) no-repeat;
+        }
+
+    </style>
+
+</body>
+</html>

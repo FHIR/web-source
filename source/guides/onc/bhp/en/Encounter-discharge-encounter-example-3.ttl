@@ -1,0 +1,139 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Encounter/discharge-encounter-example-3> a fhir:Encounter ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "discharge-encounter-example-3"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.org/fhir/us/core/StructureDefinition/us-core-encounter|6.1.0" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.org/fhir/us/core/StructureDefinition/us-core-encounter|6.1.0>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Encounter discharge-encounter-example-3</b></p><a name=\"discharge-encounter-example-3\"> </a><a name=\"hcdischarge-encounter-example-3\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/us/core/STU6.1/StructureDefinition-us-core-encounter.html\">US Core Encounter Profile</a> version: 6.1.0</p></div><p><b>identifier</b>: <code>urn:oid:2.16.840.1.113883.19.5.1.698.8</code>/40005104253 (use: usual)</p><p><b>status</b>: Finished</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/7.5.0/CodeSystem-v3-ActCode.html#v3-ActCode-OBSENC\">ActCode: OBSENC</a> (observation encounter)</p><p><b>type</b>: <span title=\"Codes:{http://snomed.info/sct 448951000124107}\">Observation bed</span></p><p><b>subject</b>: <a href=\"ig-technical_artifacts-artifacts-example-bh-patient-example.html\">James Wolff</a></p><p><b>period</b>: 2024-02-01 21:02:00+0000 --&gt; 2024-02-02 17:00:00+0000</p><blockquote><p><b>diagnosis</b></p><p><b>condition</b>: <a href=\"ig-technical_artifacts-artifacts-example-panic-attack-condition-example-1.html\">Panic Attack</a></p><p><b>rank</b>: 1</p></blockquote><blockquote><p><b>diagnosis</b></p><p><b>condition</b>: <a href=\"ig-technical_artifacts-artifacts-example-chest-pain-condition-example-1.html\">Chest Pain</a></p><p><b>rank</b>: 2</p></blockquote><blockquote><p><b>diagnosis</b></p><p><b>condition</b>: <a href=\"ig-technical_artifacts-artifacts-example-diabetes-condition-example-1.html\">Diabetes (II)</a></p><p><b>rank</b>: 3</p></blockquote><h3>Hospitalizations</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>DischargeDisposition</b></td></tr><tr><td style=\"display: none\">*</td><td><span title=\"Codes:{https://www.nubc.org/CodeSystem/PatDischargeStatus 01}\">Discharged to Home</span></td></tr></table><blockquote><p><b>location</b></p><p><b>location</b>: <a href=\"ig-technical_artifacts-artifacts-example-ed-location-example-1.html\">Emergency Dept.</a></p><p><b>physicalType</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/location-physical-type wa}\">Ward</span></p><p><b>period</b>: 2024-02-01 21:02:00+0000 --&gt; 2024-02-02 03:02:00+0000</p></blockquote><blockquote><p><b>location</b></p><p><b>location</b>: <a href=\"ig-technical_artifacts-artifacts-example-obs-location-example-1.html\">Hospital bed - OBSERVATION</a></p><p><b>physicalType</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/location-physical-type wa}\">Ward</span></p><p><b>period</b>: 2024-02-01 21:02:00+0000 --&gt; 2024-02-02 03:00:00+0000</p></blockquote></div>"
+  ] ;
+  fhir:Encounter.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.use [ fhir:value "usual" ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:2.16.840.1.113883.19.5.1.698.8" ] ;
+     fhir:Identifier.value [ fhir:value "40005104253" ]
+  ] ;
+  fhir:Encounter.status [ fhir:value "finished"] ;
+  fhir:Encounter.class [
+     fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-ActCode" ] ;
+     fhir:Coding.code [ fhir:value "OBSENC" ] ;
+     fhir:Coding.display [ fhir:value "observation encounter" ]
+  ] ;
+  fhir:Encounter.type [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a sct:448951000124107 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.version [ fhir:value "http://snomed.info/sct/731000124108" ] ;
+       fhir:Coding.code [ fhir:value "448951000124107" ] ;
+       fhir:Coding.display [ fhir:value "Admission to observation unit (procedure)" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Observation bed" ]
+  ] ;
+  fhir:Encounter.subject [
+     fhir:link <http://fhir.org/guides/onc/bhp/Patient/bh-patient-example> ;
+     fhir:Reference.reference [ fhir:value "Patient/bh-patient-example" ] ;
+     fhir:Reference.display [ fhir:value "James Wolff" ]
+  ] ;
+  fhir:Encounter.period [
+     fhir:Period.start [ fhir:value "2024-02-01T21:02:00+00:00"^^xsd:dateTime ] ;
+     fhir:Period.end [ fhir:value "2024-02-02T17:00:00+00:00"^^xsd:dateTime ]
+  ] ;
+  fhir:Encounter.diagnosis [
+     fhir:index -1 ;
+     fhir:Encounter.diagnosis.condition [
+       fhir:link <http://fhir.org/guides/onc/bhp/Condition/panic-attack-condition-example-1> ;
+       fhir:Reference.reference [ fhir:value "Condition/panic-attack-condition-example-1" ] ;
+       fhir:Reference.display [ fhir:value "Panic Attack" ]
+     ] ;
+     fhir:Encounter.diagnosis.rank [ fhir:value "1"^^xsd:positiveInteger ]
+  ], [
+     fhir:index -1 ;
+     fhir:Encounter.diagnosis.condition [
+       fhir:link <http://fhir.org/guides/onc/bhp/Condition/chest-pain-condition-example-1> ;
+       fhir:Reference.reference [ fhir:value "Condition/chest-pain-condition-example-1" ] ;
+       fhir:Reference.display [ fhir:value "Chest Pain" ]
+     ] ;
+     fhir:Encounter.diagnosis.rank [ fhir:value "2"^^xsd:positiveInteger ]
+  ], [
+     fhir:index -1 ;
+     fhir:Encounter.diagnosis.condition [
+       fhir:link <http://fhir.org/guides/onc/bhp/Condition/diabetes-condition-example-1> ;
+       fhir:Reference.reference [ fhir:value "Condition/diabetes-condition-example-1" ] ;
+       fhir:Reference.display [ fhir:value "Diabetes (II)" ]
+     ] ;
+     fhir:Encounter.diagnosis.rank [ fhir:value "3"^^xsd:positiveInteger ]
+  ] ;
+  fhir:Encounter.hospitalization [
+     fhir:Encounter.hospitalization.dischargeDisposition [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "https://www.nubc.org/CodeSystem/PatDischargeStatus" ] ;
+         fhir:Coding.code [ fhir:value "01" ] ;
+         fhir:Coding.display [ fhir:value "Discharged to Home" ]
+       ] ;
+       fhir:CodeableConcept.text [ fhir:value "Discharged to Home" ]
+     ]
+  ] ;
+  fhir:Encounter.location [
+     fhir:index -1 ;
+     fhir:Encounter.location.location [
+       fhir:link <http://fhir.org/guides/onc/bhp/Location/ed-location-example-1> ;
+       fhir:Reference.reference [ fhir:value "Location/ed-location-example-1" ] ;
+       fhir:Reference.display [ fhir:value "Emergency Dept." ]
+     ] ;
+     fhir:Encounter.location.physicalType [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/location-physical-type" ] ;
+         fhir:Coding.code [ fhir:value "wa" ] ;
+         fhir:Coding.display [ fhir:value "Ward" ]
+       ]
+     ] ;
+     fhir:Encounter.location.period [
+       fhir:Period.start [ fhir:value "2024-02-01T21:02:00+00:00"^^xsd:dateTime ] ;
+       fhir:Period.end [ fhir:value "2024-02-02T03:02:00+00:00"^^xsd:dateTime ]
+     ]
+  ], [
+     fhir:index -1 ;
+     fhir:Encounter.location.location [
+       fhir:link <http://fhir.org/guides/onc/bhp/Location/obs-location-example-1> ;
+       fhir:Reference.reference [ fhir:value "Location/obs-location-example-1" ] ;
+       fhir:Reference.display [ fhir:value "Hospital bed - OBSERVATION" ]
+     ] ;
+     fhir:Encounter.location.physicalType [
+       fhir:CodeableConcept.coding [
+         fhir:index -1 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/location-physical-type" ] ;
+         fhir:Coding.code [ fhir:value "wa" ] ;
+         fhir:Coding.display [ fhir:value "Ward" ]
+       ]
+     ] ;
+     fhir:Encounter.location.period [
+       fhir:Period.start [ fhir:value "2024-02-01T21:02:00+00:00"^^xsd:dateTime ] ;
+       fhir:Period.end [ fhir:value "2024-02-02T03:00:00+00:00"^^xsd:dateTime ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Encounter/discharge-encounter-example-3.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

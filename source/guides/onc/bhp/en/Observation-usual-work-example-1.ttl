@@ -1,0 +1,63 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix loinc: <http://loinc.org/rdf#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Observation/usual-work-example-1> a fhir:Observation ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "usual-work-example-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-occupation" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-occupation>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation usual-work-example-1</b></p><a name=\"usual-work-example-1\"> </a><a name=\"hcusual-work-example-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/us/core/STU7/StructureDefinition-us-core-observation-occupation.html\">US Core Observation Occupation Profile</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 11341-5}\">History of Occupation</span></p><p><b>subject</b>: <a href=\"ig-technical_artifacts-artifacts-example-bh-patient-example.html\">James Wolff</a></p><p><b>effective</b>: 2018-03-01 --&gt; (ongoing)</p><p><b>performer</b>: <a href=\"ig-technical_artifacts-artifacts-example-mental-health-provider-example-1.html\">Dr. Lazslo Cravensworth</a></p><p><b>value</b>: <span title=\"Codes:{urn:oid:2.16.840.1.114222.4.5.327 45-2092.02.015820}\">Farm Worker [Farmworkers and Laborers, Crop]</span></p></div>"
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       a loinc:11341-5 ;
+       fhir:Coding.system [ fhir:value "http://loinc.org" ] ;
+       fhir:Coding.code [ fhir:value "11341-5" ] ;
+       fhir:Coding.display [ fhir:value "History of Occupation" ]
+     ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://fhir.org/guides/onc/bhp/Patient/bh-patient-example> ;
+     fhir:Reference.reference [ fhir:value "Patient/bh-patient-example" ] ;
+     fhir:Reference.display [ fhir:value "James Wolff" ]
+  ] ;
+  fhir:Observation.effectivePeriod [
+     fhir:Period.start [ fhir:value "2018-03-01"^^xsd:date ]
+  ] ;
+  fhir:Observation.performer [
+     fhir:index -1 ;
+     fhir:link <http://fhir.org/guides/onc/bhp/Practitioner/mental-health-provider-example-1> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/mental-health-provider-example-1" ] ;
+     fhir:Reference.display [ fhir:value "Dr. Lazslo Cravensworth" ]
+  ] ;
+  fhir:Observation.valueCodeableConcept [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "urn:oid:2.16.840.1.114222.4.5.327" ] ;
+       fhir:Coding.code [ fhir:value "45-2092.02.015820" ] ;
+       fhir:Coding.display [ fhir:value "Farm Worker [Farmworkers and Laborers, Crop]" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Observation/usual-work-example-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

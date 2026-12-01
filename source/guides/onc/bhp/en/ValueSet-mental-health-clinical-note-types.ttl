@@ -1,0 +1,86 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/ValueSet/mental-health-clinical-note-types> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "mental-health-clinical-note-types"] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet mental-health-clinical-note-types</b></p><a name=\"mental-health-clinical-note-types\"> </a><a name=\"hcmental-health-clinical-note-types\"> </a><ul><li>Include these codes as defined in <a href=\"http://loinc.org\"><code>http://loinc.org</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td></tr><tr><td><a href=\"https://loinc.org/34785-6/\">34785-6</a></td><td>Mental Health Consult Note</td></tr><tr><td><a href=\"https://loinc.org/78263-1/\">78263-1</a></td><td>Mental health Discharge summary</td></tr><tr><td><a href=\"https://loinc.org/78306-8/\">78306-8</a></td><td>Mental Health History and Physical Note</td></tr><tr><td><a href=\"https://loinc.org/78472-8/\">78472-8</a></td><td>Mental Health Procedure Note</td></tr><tr><td><a href=\"https://loinc.org/34904-3/\">34904-3</a></td><td>Mental Health Progress Note</td></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "http://fhir.org/guides/onc/bhp/ValueSet/mental-health-clinical-note-types"] ;
+  fhir:ValueSet.identifier [
+     fhir:index -1 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:oid:2.16.840.1.113883.4.642.40.1001.48.2" ]
+  ] ;
+  fhir:ValueSet.version [ fhir:value "0.2.0"] ;
+  fhir:ValueSet.name [ fhir:value "MentalHealthClinicalNoteTypes"] ;
+  fhir:ValueSet.title [ fhir:value "Mental Health Clinical Note Types"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-01T21:34:22+11:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "ONC"] ;
+  fhir:ValueSet.contact [
+     fhir:index -1 ;
+     fhir:ContactDetail.name [ fhir:value "ONC" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.healthit.gov/" ]
+     ], [
+       fhir:index -1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "info@healthit.gov" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "This ValueSet defines the LOINC codes for Mental Health Clinical Note types."] ;
+  fhir:ValueSet.jurisdiction [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "US" ] ;
+       fhir:Coding.display [ fhir:value "United States of America" ]
+     ]
+  ] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index -1 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "http://loinc.org" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34785-6" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Mental Health Consult Note" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "78263-1" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Mental health Discharge summary" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "78306-8" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Mental Health History and Physical Note" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "78472-8" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Mental Health Procedure Note" ]
+       ], [
+         fhir:index -1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "34904-3" ] ;
+         fhir:ValueSet.compose.include.concept.display [ fhir:value "Mental Health Progress Note" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/ValueSet/mental-health-clinical-note-types.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

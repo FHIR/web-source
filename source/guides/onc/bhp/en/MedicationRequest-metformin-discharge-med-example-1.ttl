@@ -1,0 +1,63 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/MedicationRequest/metformin-discharge-med-example-1> a fhir:MedicationRequest ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "metformin-discharge-med-example-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://hl7.org/fhir/us/core/StructureDefinition/us-core-medicationrequest|6.1.0" ;
+       fhir:index -1 ;
+       fhir:link <http://hl7.org/fhir/us/core/StructureDefinition/us-core-medicationrequest|6.1.0>
+     ]
+  ] ;
+  fhir:Resource.language [ fhir:value "en"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: MedicationRequest metformin-discharge-med-example-1</b></p><a name=\"metformin-discharge-med-example-1\"> </a><a name=\"hcmetformin-discharge-med-example-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"http://hl7.org/fhir/us/core/STU6.1/StructureDefinition-us-core-medicationrequest.html\">US Core MedicationRequest Profile</a> version: 6.1.0</p></div><p><b>status</b>: Completed</p><p><b>intent</b>: Order</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/medicationrequest-category discharge}\">Discharge</span></p><p><b>medication</b>: <span title=\"Codes:{http://www.nlm.nih.gov/research/umls/rxnorm 1043563}\">24 HR metformin hydrochloride 1000 MG / saxagliptin 2.5 MG Extended Release Oral Tablet</span></p><p><b>subject</b>: <a href=\"ig-technical_artifacts-artifacts-example-bh-patient-example.html\">James Wolff</a></p><p><b>encounter</b>: <a href=\"ig-technical_artifacts-artifacts-example-ed-encounter-example-1.html\">Emergency Department</a></p><p><b>requester</b>: <a href=\"ig-technical_artifacts-artifacts-example-ed-physician-example-1.html\">Wise Owl (http://hl7.org/fhir/sid/us-npi#United States National Provider Identifier#9941339100)</a></p></div>"
+  ] ;
+  fhir:MedicationRequest.status [ fhir:value "completed"] ;
+  fhir:MedicationRequest.intent [ fhir:value "order"] ;
+  fhir:MedicationRequest.category [
+     fhir:index -1 ;
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/medicationrequest-category" ] ;
+       fhir:Coding.code [ fhir:value "discharge" ] ;
+       fhir:Coding.display [ fhir:value "Discharge" ]
+     ]
+  ] ;
+  fhir:MedicationRequest.medicationCodeableConcept [
+     fhir:CodeableConcept.coding [
+       fhir:index -1 ;
+       fhir:Coding.system [ fhir:value "http://www.nlm.nih.gov/research/umls/rxnorm" ] ;
+       fhir:Coding.code [ fhir:value "1043563" ] ;
+       fhir:Coding.display [ fhir:value "24 HR metformin hydrochloride 1000 MG / saxagliptin 2.5 MG Extended Release Oral Tablet" ]
+     ]
+  ] ;
+  fhir:MedicationRequest.subject [
+     fhir:link <http://fhir.org/guides/onc/bhp/Patient/bh-patient-example> ;
+     fhir:Reference.reference [ fhir:value "Patient/bh-patient-example" ] ;
+     fhir:Reference.display [ fhir:value "James Wolff" ]
+  ] ;
+  fhir:MedicationRequest.encounter [
+     fhir:link <http://fhir.org/guides/onc/bhp/Encounter/ed-encounter-example-1> ;
+     fhir:Reference.reference [ fhir:value "Encounter/ed-encounter-example-1" ] ;
+     fhir:Reference.display [ fhir:value "Emergency Department" ]
+  ] ;
+  fhir:MedicationRequest.requester [
+     fhir:link <http://fhir.org/guides/onc/bhp/Practitioner/ed-physician-example-1> ;
+     fhir:Reference.reference [ fhir:value "Practitioner/ed-physician-example-1" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/MedicationRequest/metformin-discharge-med-example-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

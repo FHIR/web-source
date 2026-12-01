@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>package:fhir.onc.bhp@0.2.0 | example-average-blood-pressure-example-1 - FHIR R4</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <!-- FAVICONS -->
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-144.png" sizes="144x144"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-114.png" sizes="114x114"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-72.png" sizes="72x72"/>
+    <link rel="fhir-logo" href="static/styles/custom-simplifier-hl7-fhir/images/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="static/styles/custom-simplifier-hl7-fhir/images/favicon.png"/>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+    <link href="static/styles/dependencies/bootstrap@3.4.1/bootstrap-fhir.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/jqueryui@1.11.1/jquery-ui.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/prism@1.21.0/prism.css" rel="stylesheet"/>
+    <link href="static/styles/dependencies/rendering/rendering.min.css" rel="stylesheet"/>
+
+    <script src="static/styles/dependencies/jquery@3.7.0/jquery.min.js"></script>
+    <script src="static/styles/dependencies/bootstrap@3.4.1/bootstrap.min.js"></script>
+    <script src="static/styles/dependencies/rendering/stu3TreeTable.min.js"></script>
+    <script src="static/styles/dependencies/rendering/baseTreetable.min.js"></script>
+     
+    <!-- HL7 BASE TEMPLATE THEME + FIXES FOR COLLISION WITH SIMPLIFIER STYLE -->
+    <link href="static/styles/custom-simplifier-hl7-fhir/style.css?v=1dd5a428a8fb880" rel="stylesheet"/>
+
+</head>
+
+<body onload="document.body.style.opacity='1'">
+
+    <!-- HEADER -->
+    <div id="segment-header" class="segment">
+        <div class="container">
+
+            <div id="hl7-nav">
+                <a id="hl7-logo" no-external="true" href="http://hl7.org">
+                    <img height="50" alt="Visit the HL7 website" src="static/styles/custom-simplifier-hl7-fhir/images/ONC_Primary-Vertical_Full_Color@4x.png"/>
+                </a>
+            </div>
+
+            <div id="family-nav">
+                <a id="family-logo" no-external="true" href="http://hl7.org/fhir"><img height="50" alt="Visit the FHIR website" src="static/styles/custom-simplifier-hl7-fhir/images/fhir-logo-www.png"/> </a>
+            </div>
+
+            <div id="ig-status">
+                <p>
+                    <span style="font-size:12pt;font-weight:bold">US Behavioral Health Profiles Implementation Guide</span>
+                    <br/>
+                    <span style="display:inline-block;">
+                        0.2.0
+                        <!-- <img alt="TODO:jurisdiction-name" flag" src="static/styles/custom-simplifier-hl7-fhir/images/nl.svg" height="16" title="TODO:jurisdiction-name"/> -->
+                    </span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-navbar" class="segment">
+        <div id="stripe"> </div>
+        <div class="container">
+            <div class="header" role="banner" aria-label="Header">
+                
+
+<nav class="navbar navbar-default" role="navigation">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+
+        </div>
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav">
+
+
+                    <li>
+                        <a href="ig.html">
+                            Table of Contents
+                        </a>
+                    </li>
+
+                        <li>
+                            <a href="ig-home.html">
+                                IG Home
+                            </a>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Background <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-background-uscdi_bh_elements.html">
+                                            USCDI+ BH Elements
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                User Story <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-user_story-summary_story.html">
+                                            Summary Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-full_story.html">
+                                            Full Story
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-user_story-quick_facts.html">
+                                            Quick Facts
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                                Technical Artifacts <span class="caret"></span>
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_examples.html">
+                                            +BH to FHIR Examples
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-bh_to_fhir_profiles.html">
+                                            +BH to FHIR Profiles
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ig-technical_artifacts-artifacts.html">
+                                            Artifact Index
+                                        </a>
+                                    </li>
+
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="ig-downloads.html">
+                                Downloads
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-change_log.html">
+                                Change Log
+                            </a>
+                        </li>
+                        <li>
+                            <a href="ig-license.html">
+                                License
+                            </a>
+                        </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="segment-breadcrumb" class="segment">
+        <div class="container">
+            <ul class="breadcrumb">
+                
+
+<ol class="breadcrumb">
+
+            <li><a href="ig.html">Table of Contents</a></li>
+            <li><span>Technical Artifacts</span></li>
+            <li><a href="ig-technical_artifacts-artifacts.html">Artifact Index</a></li>
+
+    <li class="active">example-average-blood-pressure-example-1</li>
+
+</ol>
+
+
+            </ul>
+        </div>
+    </div>
+
+    <a name="top"> </a>
+
+    <!-- MAIN CONTENT -->
+
+    <div id="segment-content" class="segment">
+        <div class="container">
+            <div class="row">
+                <div class="inner-wrapper">
+                    <div class="col-12">
+                        <!--ReleaseHeader--><p id="publish-box">This page is part of the US Behavioral Health Profiles (v0.2.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version in its permanent home (it will always be available at this URL).  For a full list of available versions, see the <a data-no-external="true" href="http://fhir.org/guides/onc/bhp/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+                        
+
+<h2 id="example-observation-average-blood-pressure-example">Example Observation: average-blood-pressure-example</h2>
+<p></p><div class="cool-tabs">
+  <ul class="nav nav-tabs" role="tablist">
+    <li role="presentation" class="active">
+    <a href="#c725f4c5-99ae-4fe4-a184-3860d0d58e50" aria-controls="c725f4c5-99ae-4fe4-a184-3860d0d58e50" role="tab" data-toggle="tab">JSON view</a>
+</li><li role="presentation" class="">
+    <a href="#a7c0a90c-c43a-4677-b28c-c6dcd87314ec" aria-controls="a7c0a90c-c43a-4677-b28c-c6dcd87314ec" role="tab" data-toggle="tab">XML view</a>
+</li><li role="presentation" class="">
+    <a href="#39016d41-5eb2-419a-88b5-acd1b1895787" aria-controls="39016d41-5eb2-419a-88b5-acd1b1895787" role="tab" data-toggle="tab">Tree view</a>
+</li><li role="presentation" class="">
+    <a href="#a7a72045-0055-4d8f-a4bb-0d35916111c9" aria-controls="a7a72045-0055-4d8f-a4bb-0d35916111c9" role="tab" data-toggle="tab">Table view</a>
+</li>
+  </ul>
+  <div class="tab-content">
+    <div role="tabpanel" class="tab-pane active" id="c725f4c5-99ae-4fe4-a184-3860d0d58e50">
+    <div class="resource-validation-xml"><div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.resourceType" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">resourceType</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Observation</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.id" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">id</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">average-blood-pressure-example-1</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.meta" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">meta</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.meta.profile" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">profile</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="string">"</span><span class="string">http://hl7.org/fhir/us/core/StructureDefinition/us-core-average-blood-pressure|7.0.0</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.status" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">status</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">final</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.category" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">category</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.category.coding" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.category.coding.system" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://terminology.hl7.org/CodeSystem/observation-category</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.category.coding.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">vital-signs</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.category.coding.display" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Vital Signs</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.category.text" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">text</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Vital Signs</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.code.coding" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.code.coding.system" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://loinc.org</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.code.coding.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">96607-7</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.code.coding.display" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Blood pressure panel mean systolic and mean diastolic</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.code.text" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">text</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Avg Blood pressure systolic and diastolic</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.subject" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">subject</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.subject.reference" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">reference</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Patient/bh-patient-example</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.subject.display" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">James Wolff</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.effectivePeriod" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">effectivePeriod</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.effectivePeriod.start" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">start</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">2024-02-01T01:06:52.48Z</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.effectivePeriod.end" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">end</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">2024-02-01T13:07:01.166Z</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.performer" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">performer</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.performer.reference" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">reference</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Practitioner/pcp-provider-example-1</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.performer.display" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Dr. Doc Family</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">component</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding.system" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://loinc.org</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">96608-5</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding.display" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Systolic blood pressure mean</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.text" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">text</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Average systolic blood pressure</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.valueQuantity" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">valueQuantity</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.valueQuantity.value" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">value</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">157</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.valueQuantity.unit" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">unit</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">mm[Hg]</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.valueQuantity.system" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://unitsofmeasure.org</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.valueQuantity.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">mm[Hg]</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">coding</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">[</span></div>
+<div class="indent">
+<div class="line"><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding.system" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://loinc.org</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">96609-3</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding.display" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">display</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Diastolic blood pressure mean</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.text" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">text</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">Average diastolic blood pressure</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.valueQuantity" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">valueQuantity</a></span><span class="element">"</span><span class="symbol">: </span><span class="brace">{</span></div>
+<div class="indent">
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.valueQuantity.value" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">value</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">92</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.valueQuantity.unit" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">unit</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">mm[Hg]</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.valueQuantity.system" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">system</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">http://unitsofmeasure.org</span><span class="string">"</span><span class="symbol">,</span></div>
+<div class="line"><span class="element">"</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.valueQuantity.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span><span class="element">"</span><span class="symbol">: </span><span class="string">"</span><span class="string">mm[Hg]</span><span class="string">"</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+<div class="line"><span class="brace">]</span></div>
+</div>
+<div class="line"><span class="brace">}</span></div>
+</div>
+</div><div role="tabpanel" class="tab-pane " id="a7c0a90c-c43a-4677-b28c-c6dcd87314ec">
+    <div class="resource-validation-xml"><div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">Observation</a></span> <span class="attr">xmlns</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://hl7.org/fhir</span><span class="symbol">"</span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.id" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">id</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">average-blood-pressure-example-1</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.meta" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">meta</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.meta.profile" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">profile</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://hl7.org/fhir/us/core/StructureDefinition/us-core-average-blood-pressure|7.0.0</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">meta</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.status" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">status</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">final</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.category" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">category</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.category.coding" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.category.coding.system" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://terminology.hl7.org/CodeSystem/observation-category</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.category.coding.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">vital-signs</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.category.coding.display" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Vital Signs</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.category.text" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">text</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Vital Signs</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">category</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.code.coding" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.code.coding.system" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://loinc.org</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.code.coding.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">96607-7</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.code.coding.display" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Blood pressure panel mean systolic and mean diastolic</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.code.text" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">text</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Avg Blood pressure systolic and diastolic</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">code</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.subject" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">subject</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.subject.reference" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">reference</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Patient/bh-patient-example</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.subject.display" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">James Wolff</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">subject</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.effective" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">effectivePeriod</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.effective.start" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">start</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">2024-02-01T01:06:52.48Z</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.effective.end" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">end</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">2024-02-01T13:07:01.166Z</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">effectivePeriod</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.performer" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">performer</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.performer.reference" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">reference</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Practitioner/pcp-provider-example-1</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.performer.display" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Dr. Doc Family</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">performer</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">component</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding.system" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://loinc.org</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">96608-5</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding.display" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Systolic blood pressure mean</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.text" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">text</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Average systolic blood pressure</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">code</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.value" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">valueQuantity</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.value.value" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">value</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">157</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.value.unit" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">unit</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">mm[Hg]</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.value.system" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://unitsofmeasure.org</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.value.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">mm[Hg]</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">valueQuantity</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">component</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">component</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">coding</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding.system" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://loinc.org</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">96609-3</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.coding.display" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">display</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Diastolic blood pressure mean</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">coding</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.code.text" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">text</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">Average diastolic blood pressure</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">code</span><span class="brace">&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.value" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">valueQuantity</a></span><span class="brace">&gt;</span></div>
+<div class="indent">
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.value.value" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">value</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">92</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.value.unit" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">unit</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">mm[Hg]</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.value.system" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">system</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">http://unitsofmeasure.org</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+<div class="line"><span class="brace">&lt;</span><span class="element"><a href="https://simplifier.net/resolve?scope=package:hl7.fhir.us.core@7.0.0&amp;filepath=package/StructureDefinition-us-core-average-blood-pressure.json&amp;tab=details#Observation.component.value.code" title="US Core Average Blood Pressure Profile&#10;hl7.fhir.us.core 7.0.0&#10;StructureDefinition-us-core-average-blood-pressure.json" target="_blank">code</a></span> <span class="attr">value</span><span class="symbol">=</span><span class="symbol">"</span><span class="string">mm[Hg]</span><span class="symbol">"</span><span class="brace"> /&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">valueQuantity</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">component</span><span class="brace">&gt;</span></div>
+</div>
+<div class="line"><span class="brace">&lt;/</span><span class="element">Observation</span><span class="brace">&gt;</span></div>
+</div>
+</div><div role="tabpanel" class="tab-pane " id="39016d41-5eb2-419a-88b5-acd1b1895787">
+    <div class="stu3-treetable" id="be63f0e26c214c118910a881ec708ba8" data-level="-1"><div class="treetable-wrapper"><div class="treetable-left-panel"><table class="treetable instance-tree"><tbody><tr data-id="08ef128dbfef4fdd89035c60a1940316"><td class="instance"><span class="baseIcon primitive"></span><b>Observation</b></td></tr><tr class="collapsed" data-id="fade6d0d7c19446f8437378469b2edc6" data-parentid="08ef128dbfef4fdd89035c60a1940316"><td class="instance"><span class="baseIcon primitive"></span><b>id : </b><span>average-blood-pressure-example-1</span></td></tr><tr class="collapsed" data-id="170fa8586c294fff9fcf1632c831da46" data-parentid="08ef128dbfef4fdd89035c60a1940316"><td class="instance"><span class="baseIcon primitive"></span><b>meta</b></td></tr><tr class="collapsed" data-id="02757a4571c64b7bb0b72726319b0b4c" data-parentid="170fa8586c294fff9fcf1632c831da46"><td class="instance"><span class="baseIcon primitive"></span><b>profile : </b><span>http://hl7.org/fhir/us/core/StructureDefinition/us-core-average-blood-pressure|7.0.0</span></td></tr><tr class="collapsed" data-id="d53bc053362b4964bc4c9cf862ea3692" data-parentid="08ef128dbfef4fdd89035c60a1940316"><td class="instance"><span class="baseIcon primitive"></span><b>status : </b><span>final</span></td></tr><tr class="collapsed" data-id="e9fec201f8134da4bb3b5e95d8120990" data-parentid="08ef128dbfef4fdd89035c60a1940316"><td class="instance"><span class="baseIcon primitive"></span><b>category</b></td></tr><tr class="collapsed" data-id="099c77fb68d94f9b85237195e2658606" data-parentid="e9fec201f8134da4bb3b5e95d8120990"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="703da590391b41928a6116e2442097b0" data-parentid="099c77fb68d94f9b85237195e2658606"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://terminology.hl7.org/CodeSystem/observation-category</span></td></tr><tr class="collapsed" data-id="19e0b95933774ba486969f6380f7d351" data-parentid="099c77fb68d94f9b85237195e2658606"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>vital-signs</span></td></tr><tr class="collapsed" data-id="166b096f13c54706982bfbf531f6c150" data-parentid="099c77fb68d94f9b85237195e2658606"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Vital Signs</span></td></tr><tr class="collapsed" data-id="7bc990d794fe44549f9c0d226707b5f1" data-parentid="e9fec201f8134da4bb3b5e95d8120990"><td class="instance"><span class="baseIcon primitive"></span><b>text : </b><span>Vital Signs</span></td></tr><tr class="collapsed" data-id="a8b2b0ac11ad410cb3d7f5263ed24f3b" data-parentid="08ef128dbfef4fdd89035c60a1940316"><td class="instance"><span class="baseIcon primitive"></span><b>code</b></td></tr><tr class="collapsed" data-id="044167168f124c6abf42b74eefe007c3" data-parentid="a8b2b0ac11ad410cb3d7f5263ed24f3b"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="1e503d240f854b5d9a6dfd44f5712b4d" data-parentid="044167168f124c6abf42b74eefe007c3"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://loinc.org</span></td></tr><tr class="collapsed" data-id="138bb5a507324c56b5df1bb6df526277" data-parentid="044167168f124c6abf42b74eefe007c3"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>96607-7</span></td></tr><tr class="collapsed" data-id="e43f2ffdb2b54eae80e22f9b4f105cc7" data-parentid="044167168f124c6abf42b74eefe007c3"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Blood pressure panel mean systolic and mean diastolic</span></td></tr><tr class="collapsed" data-id="0fc72d9719d94e459e2392bcdb78cae8" data-parentid="a8b2b0ac11ad410cb3d7f5263ed24f3b"><td class="instance"><span class="baseIcon primitive"></span><b>text : </b><span>Avg Blood pressure systolic and diastolic</span></td></tr><tr class="collapsed" data-id="898424d7761943fab5462be03c7a5f8d" data-parentid="08ef128dbfef4fdd89035c60a1940316"><td class="instance"><span class="baseIcon primitive"></span><b>subject</b></td></tr><tr class="collapsed" data-id="0577dbcdd7684038a621013ca7533851" data-parentid="898424d7761943fab5462be03c7a5f8d"><td class="instance"><span class="baseIcon primitive"></span><b>reference : </b><span>Patient/bh-patient-example</span></td></tr><tr class="collapsed" data-id="9cc46569a75c4d96b0cd8ee696ccf3ef" data-parentid="898424d7761943fab5462be03c7a5f8d"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>James Wolff</span></td></tr><tr class="collapsed" data-id="eb6559db3bf44a2a8b2388394f999204" data-parentid="08ef128dbfef4fdd89035c60a1940316"><td class="instance"><span class="baseIcon primitive"></span><b>effective</b></td></tr><tr class="collapsed" data-id="eb6d3cc0f1144a1f82d6d9d6fe5547d3" data-parentid="eb6559db3bf44a2a8b2388394f999204"><td class="instance"><span class="baseIcon primitive"></span><b>start : </b><span>2024-02-01T01:06:52.48Z</span></td></tr><tr class="collapsed" data-id="6204e94dee89412a881de340ea2c7590" data-parentid="eb6559db3bf44a2a8b2388394f999204"><td class="instance"><span class="baseIcon primitive"></span><b>end : </b><span>2024-02-01T13:07:01.166Z</span></td></tr><tr class="collapsed" data-id="431f770c3cb545618317ea32706c0a46" data-parentid="08ef128dbfef4fdd89035c60a1940316"><td class="instance"><span class="baseIcon primitive"></span><b>performer</b></td></tr><tr class="collapsed" data-id="af5057e34091493db1a36b8a6186a176" data-parentid="431f770c3cb545618317ea32706c0a46"><td class="instance"><span class="baseIcon primitive"></span><b>reference : </b><span>Practitioner/pcp-provider-example-1</span></td></tr><tr class="collapsed" data-id="7edd2d1ab60a447390e7c53c84f3432b" data-parentid="431f770c3cb545618317ea32706c0a46"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Dr. Doc Family</span></td></tr><tr class="collapsed" data-id="abfc5369fc8b4d6b82814a364d2c3bc6" data-parentid="08ef128dbfef4fdd89035c60a1940316"><td class="instance"><span class="baseIcon primitive"></span><b>component</b></td></tr><tr class="collapsed" data-id="601928d4aadd445790b56d8577343fd4" data-parentid="abfc5369fc8b4d6b82814a364d2c3bc6"><td class="instance"><span class="baseIcon primitive"></span><b>code</b></td></tr><tr class="collapsed" data-id="a17e004e17b049fe832ec87345fbb7e5" data-parentid="601928d4aadd445790b56d8577343fd4"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="ff50202728924a23bf4a3bf4d6b3e504" data-parentid="a17e004e17b049fe832ec87345fbb7e5"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://loinc.org</span></td></tr><tr class="collapsed" data-id="ad978d1cc0fc4641b25e17c4f41d3ec2" data-parentid="a17e004e17b049fe832ec87345fbb7e5"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>96608-5</span></td></tr><tr class="collapsed" data-id="defc16b2836c4d1ba018d5c303335994" data-parentid="a17e004e17b049fe832ec87345fbb7e5"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Systolic blood pressure mean</span></td></tr><tr class="collapsed" data-id="f8d621085fff47ec83f66c7bd35cbe3d" data-parentid="601928d4aadd445790b56d8577343fd4"><td class="instance"><span class="baseIcon primitive"></span><b>text : </b><span>Average systolic blood pressure</span></td></tr><tr class="collapsed" data-id="76d33fdcfef64c53b14a8211c0e214ff" data-parentid="abfc5369fc8b4d6b82814a364d2c3bc6"><td class="instance"><span class="baseIcon primitive"></span><b>value</b></td></tr><tr class="collapsed" data-id="cd69e15405b74833a0fd4d803585cb48" data-parentid="76d33fdcfef64c53b14a8211c0e214ff"><td class="instance"><span class="baseIcon primitive"></span><b>value : </b><span>157</span></td></tr><tr class="collapsed" data-id="48a5e75eaeba4343837ed69dc39421f5" data-parentid="76d33fdcfef64c53b14a8211c0e214ff"><td class="instance"><span class="baseIcon primitive"></span><b>unit : </b><span>mm[Hg]</span></td></tr><tr class="collapsed" data-id="5bcf2bd6f2524ac0966e2d7f82fc6a3a" data-parentid="76d33fdcfef64c53b14a8211c0e214ff"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://unitsofmeasure.org</span></td></tr><tr class="collapsed" data-id="7f2e7f14583f43ff939d773bf8057ddd" data-parentid="76d33fdcfef64c53b14a8211c0e214ff"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>mm[Hg]</span></td></tr><tr class="collapsed" data-id="ad8c0065bcb74bbd81fefe2164e7b2bd" data-parentid="08ef128dbfef4fdd89035c60a1940316"><td class="instance"><span class="baseIcon primitive"></span><b>component</b></td></tr><tr class="collapsed" data-id="7f239c5b0a50418e9087348a13739c72" data-parentid="ad8c0065bcb74bbd81fefe2164e7b2bd"><td class="instance"><span class="baseIcon primitive"></span><b>code</b></td></tr><tr class="collapsed" data-id="aa7eb0d81cae423185097fa1fcb36f62" data-parentid="7f239c5b0a50418e9087348a13739c72"><td class="instance"><span class="baseIcon primitive"></span><b>coding</b></td></tr><tr class="collapsed" data-id="3cef57c60c6a4f1ca73bfe5289f4ee60" data-parentid="aa7eb0d81cae423185097fa1fcb36f62"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://loinc.org</span></td></tr><tr class="collapsed" data-id="9b8906aebe1f41d287f10b295be3d33e" data-parentid="aa7eb0d81cae423185097fa1fcb36f62"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>96609-3</span></td></tr><tr class="collapsed" data-id="6a8f19286d78462da9923908d1054060" data-parentid="aa7eb0d81cae423185097fa1fcb36f62"><td class="instance"><span class="baseIcon primitive"></span><b>display : </b><span>Diastolic blood pressure mean</span></td></tr><tr class="collapsed" data-id="6f7b2298335b44eb818211f9f544ece5" data-parentid="7f239c5b0a50418e9087348a13739c72"><td class="instance"><span class="baseIcon primitive"></span><b>text : </b><span>Average diastolic blood pressure</span></td></tr><tr class="collapsed" data-id="6164605d3a6c4dccb34d903d4ce189b9" data-parentid="ad8c0065bcb74bbd81fefe2164e7b2bd"><td class="instance"><span class="baseIcon primitive"></span><b>value</b></td></tr><tr class="collapsed" data-id="20e228de6d5e450aa4fc264c392a7479" data-parentid="6164605d3a6c4dccb34d903d4ce189b9"><td class="instance"><span class="baseIcon primitive"></span><b>value : </b><span>92</span></td></tr><tr class="collapsed" data-id="9e7dc5c5f23a47c7a7acb50b41a439a3" data-parentid="6164605d3a6c4dccb34d903d4ce189b9"><td class="instance"><span class="baseIcon primitive"></span><b>unit : </b><span>mm[Hg]</span></td></tr><tr class="collapsed" data-id="763cd16c6edb4a50b76f1faaf9cfae6f" data-parentid="6164605d3a6c4dccb34d903d4ce189b9"><td class="instance"><span class="baseIcon primitive"></span><b>system : </b><span>http://unitsofmeasure.org</span></td></tr><tr class="collapsed" data-id="1e839fafb2af468dba41a6be8bd49481" data-parentid="6164605d3a6c4dccb34d903d4ce189b9"><td class="instance"><span class="baseIcon primitive"></span><b>code : </b><span>mm[Hg]</span></td></tr></tbody></table></div></div></div><script type="text/javascript">
+(function() {
+var isTreetableVisible = document.querySelector(".treetable") != null;
+if (isTreetableVisible) {
+var resourceTreeTablebe63f0e26c214c118910a881ec708ba8 = new InstanceTree();
+resourceTreeTablebe63f0e26c214c118910a881ec708ba8.init("be63f0e26c214c118910a881ec708ba8");
+}
+})();
+</script>
+</div><div role="tabpanel" class="tab-pane " id="a7a72045-0055-4d8f-a4bb-0d35916111c9">
+    <div class="path"><table><tbody><tr><td>Observation.<span class="field">id[0]</span></td><td>average-blood-pressure-example-1</td></tr><tr><td>Observation.meta[0].<span class="field">profile[0]</span></td><td>http://hl7.org/fhir/us/core/StructureDefinition/us-core-average-blood-pressure|7.0.0</td></tr><tr><td>Observation.<span class="field">status[0]</span></td><td>final</td></tr><tr><td>Observation.category[0].coding[0].<span class="field">system[0]</span></td><td>http://terminology.hl7.org/CodeSystem/observation-category</td></tr><tr><td>Observation.category[0].coding[0].<span class="field">code[0]</span></td><td>vital-signs</td></tr><tr><td>Observation.category[0].coding[0].<span class="field">display[0]</span></td><td>Vital Signs</td></tr><tr><td>Observation.category[0].<span class="field">text[0]</span></td><td>Vital Signs</td></tr><tr><td>Observation.code[0].coding[0].<span class="field">system[0]</span></td><td>http://loinc.org</td></tr><tr><td>Observation.code[0].coding[0].<span class="field">code[0]</span></td><td>96607-7</td></tr><tr><td>Observation.code[0].coding[0].<span class="field">display[0]</span></td><td>Blood pressure panel mean systolic and mean diastolic</td></tr><tr><td>Observation.code[0].<span class="field">text[0]</span></td><td>Avg Blood pressure systolic and diastolic</td></tr><tr><td>Observation.subject[0].<span class="field">reference[0]</span></td><td>Patient/bh-patient-example</td></tr><tr><td>Observation.subject[0].<span class="field">display[0]</span></td><td>James Wolff</td></tr><tr><td>Observation.effective[0].<span class="field">start[0]</span></td><td>2024-02-01T01:06:52.48Z</td></tr><tr><td>Observation.effective[0].<span class="field">end[0]</span></td><td>2024-02-01T13:07:01.166Z</td></tr><tr><td>Observation.performer[0].<span class="field">reference[0]</span></td><td>Practitioner/pcp-provider-example-1</td></tr><tr><td>Observation.performer[0].<span class="field">display[0]</span></td><td>Dr. Doc Family</td></tr><tr><td>Observation.component[0].code[0].coding[0].<span class="field">system[0]</span></td><td>http://loinc.org</td></tr><tr><td>Observation.component[0].code[0].coding[0].<span class="field">code[0]</span></td><td>96608-5</td></tr><tr><td>Observation.component[0].code[0].coding[0].<span class="field">display[0]</span></td><td>Systolic blood pressure mean</td></tr><tr><td>Observation.component[0].code[0].<span class="field">text[0]</span></td><td>Average systolic blood pressure</td></tr><tr><td>Observation.component[0].value[0].<span class="field">value[0]</span></td><td>157</td></tr><tr><td>Observation.component[0].value[0].<span class="field">unit[0]</span></td><td>mm[Hg]</td></tr><tr><td>Observation.component[0].value[0].<span class="field">system[0]</span></td><td>http://unitsofmeasure.org</td></tr><tr><td>Observation.component[0].value[0].<span class="field">code[0]</span></td><td>mm[Hg]</td></tr><tr><td>Observation.component[1].code[0].coding[0].<span class="field">system[0]</span></td><td>http://loinc.org</td></tr><tr><td>Observation.component[1].code[0].coding[0].<span class="field">code[0]</span></td><td>96609-3</td></tr><tr><td>Observation.component[1].code[0].coding[0].<span class="field">display[0]</span></td><td>Diastolic blood pressure mean</td></tr><tr><td>Observation.component[1].code[0].<span class="field">text[0]</span></td><td>Average diastolic blood pressure</td></tr><tr><td>Observation.component[1].value[0].<span class="field">value[0]</span></td><td>92</td></tr><tr><td>Observation.component[1].value[0].<span class="field">unit[0]</span></td><td>mm[Hg]</td></tr><tr><td>Observation.component[1].value[0].<span class="field">system[0]</span></td><td>http://unitsofmeasure.org</td></tr><tr><td>Observation.component[1].value[0].<span class="field">code[0]</span></td><td>mm[Hg]</td></tr></tbody></table></div>
+</div>
+  </div>
+</div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a name="bottom"> </a>
+
+    <!-- FOOTER -->
+
+    <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+        <div class="container">  <!-- container -->
+        <div class="inner-wrapper">
+            <p>
+            IG © <span>2026</span> <a style="color:var(--footer-hyperlink-text-color)" href=""></a>.  Package package:fhir.onc.bhp@0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="https://hl7.org/fhir/R4">FHIR R4</a>. Generated
+            <span title="&lt;time datetime='2026-10-12T12:11:42.4784895+00:00'&gt;10/12/2026 12:11:42 PM +00:00&lt;/time&gt;">
+                <span>2026-10-12</span>
+            </span>
+            <br/>
+            <span style="color: var(--footer-highlight-text-color)">
+                Links: 
+                <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                <!-- FROM HL7 FHIR BASE TEMPLATE -->
+                <a style="color:var(--footer-hyperlink-text-color)" href="https://fhir.org/guides/onc/bhp/history.html">Version History</a> |
+                <a style="color:var(--footer-hyperlink-text-color)" target="_blank" href="https://github.com/HL7/us-behavioral-health-profiles/issues/new">Propose a change</a>
+            </span>
+            </p>
+        </div>  <!-- /inner-wrapper -->
+        </div>  <!-- /container -->
+    </div>  <!-- /segment-footer -->
+
+    <div id="segment-post-footer" class="segment hidden">
+        <div class="container">
+
+        </div>
+    </div>
+
+    <!-- HL7 BASE TEMPLATE DEPENDENCIES -->
+
+    <script src="static/styles/dependencies/prism@1.21.0/prism.min.js"></script>
+    <script src="static/styles/dependencies/anchorjs@4.1.0/anchor.min.js"></script>
+    <script src="static/styles/dependencies/clipboard@2.0.0/clipboard.min.js"></script>
+
+    <script type="text/javascript">
+        anchors.options.visible = 'hover'
+        anchors.add()
+
+        // IP statements' "Show Usage" (scripts/build_ip_statements.py): Simplifier
+        // strips inline onClick from page content, so the handler lives here.
+        $(document).on('click', '[id^="ipp_"]', function () {
+            $('#ipp2_' + this.id.slice(4)).show();
+            $(this).hide();
+        });
+    </script>
+
+    <!-- HL7 BASE TEMPLATE CUSTOM JS + FIXES FOR COLLISIONS WITH SIMPLIFIER STYLE -->
+    <script src="static/styles/dependencies/hl7-custom/custom.js"></script>
+
+
+    <!-- IMAGES REFERENCED FROM CSS -->
+    <style>
+
+        a[href$=".sch"]:after, a[href$=".xlsx"]:after, a[href$=".zip"]:after, a[href$=".tgz"]:after, a[href$=".xml"]:not([no-download^="true"]):after, a[href$=".json"]:not([no-download^="true"]):after, a[href$=".csv"]:after, a[href$=".ttl"]:not([no-download^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/download.png);
+        }
+
+        p a[href^="http://"]:not([no-external^="true"]):after, p a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        li a[href^="http://"]:not([no-external^="true"]):after, li a[href^="https://"]:not([no-external^="true"]):after {
+            content: url(static/styles/custom-simplifier-hl7-fhir/images/external.png);
+        }
+
+        .btn-copy {
+            background-image: url('static/styles/custom-simplifier-hl7-fhir/images/noun_copy to clipboard_1669410.png');
+        }
+
+        .watermark {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/watermark.png);
+        }
+
+        li.nselected {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/strip.png);
+        }
+
+        .dragon::before {
+            background-image: url(static/styles/custom-simplifier-hl7-fhir/images/dragon.png);
+        }
+
+        a.to-top {
+            background: url(static/styles/custom-simplifier-hl7-fhir/images/theme/up.png) no-repeat;
+        }
+
+    </style>
+
+</body>
+</html>

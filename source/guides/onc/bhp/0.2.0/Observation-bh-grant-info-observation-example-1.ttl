@@ -1,0 +1,83 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Observation/bh-grant-info-observation-example-1> a fhir:Observation ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "bh-grant-info-observation-example-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://fhir.org/guides/onc/bhp/StructureDefinition/bh-grant-info" ;
+       fhir:index 0 ;
+       fhir:link <http://fhir.org/guides/onc/bhp/StructureDefinition/bh-grant-info>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation bh-grant-info-observation-example-1</b></p><a name=\"bh-grant-info-observation-example-1\"> </a><a name=\"hcbh-grant-info-observation-example-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"ig-technical_artifacts-artifacts-structuredefinition-bh-grant-info.html\">Behavioral Health Grant Funding Information</a></p></div><blockquote><p><b>Grant Program ID and Number</b></p><ul><li>program-id: SP-23-004</li><li>grant-number: SP083783-01</li></ul></blockquote><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes funding-program-info}\">Program Funding Information</span></p><p><b>code</b>: <span title=\"Codes:{http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes grant-funding-type}\">Behavioral Health Grant Funding Type</span></p><p><b>subject</b>: <a href=\"ig-technical_artifacts-artifacts-example-bh-patient-example.html\">James Wolff</a></p><p><b>effective</b>: 2024-02-01</p><p><b>performer</b>: <a href=\"ig-technical_artifacts-artifacts-example-mh-provider-example-1.html\">Florida Mental Health Provider Associates</a></p><p><b>value</b>: <span title=\"Codes:{http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes discretionary}\">Discretionary Grant Funding</span></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "program-id" ] ;
+       fhir:Extension.valueString [ fhir:value "SP-23-004" ]
+     ], [
+       fhir:index 1 ;
+       fhir:Extension.url [ fhir:value "grant-number" ] ;
+       fhir:Extension.valueString [ fhir:value "SP083783-01" ]
+     ] ;
+     fhir:Extension.url [ fhir:value "http://fhir.org/guides/onc/bhp/StructureDefinition/program-info" ]
+  ] ;
+  fhir:Observation.status [ fhir:value "final"] ;
+  fhir:Observation.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes" ] ;
+       fhir:Coding.code [ fhir:value "funding-program-info" ] ;
+       fhir:Coding.display [ fhir:value "Program Funding Information" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Program Funding Information" ]
+  ] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes" ] ;
+       fhir:Coding.code [ fhir:value "grant-funding-type" ] ;
+       fhir:Coding.display [ fhir:value "Grant Funding Type" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Behavioral Health Grant Funding Type" ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:link <http://fhir.org/guides/onc/bhp/Patient/bh-patient-example> ;
+     fhir:Reference.reference [ fhir:value "Patient/bh-patient-example" ] ;
+     fhir:Reference.display [ fhir:value "James Wolff" ]
+  ] ;
+  fhir:Observation.effectiveDateTime [ fhir:value "2024-02-01"^^xsd:date] ;
+  fhir:Observation.performer [
+     fhir:index 0 ;
+     fhir:link <http://fhir.org/guides/onc/bhp/Organization/mh-provider-example-1> ;
+     fhir:Reference.reference [ fhir:value "Organization/mh-provider-example-1" ] ;
+     fhir:Reference.display [ fhir:value "Florida Mental Health Provider Associates" ]
+  ] ;
+  fhir:Observation.valueCodeableConcept [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://fhir.org/guides/onc/bhp/CodeSystem/bh-funding-type-codes" ] ;
+       fhir:Coding.code [ fhir:value "discretionary" ] ;
+       fhir:Coding.display [ fhir:value "Discretionary Funding" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Discretionary Grant Funding" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.org/guides/onc/bhp/Observation/bh-grant-info-observation-example-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+
